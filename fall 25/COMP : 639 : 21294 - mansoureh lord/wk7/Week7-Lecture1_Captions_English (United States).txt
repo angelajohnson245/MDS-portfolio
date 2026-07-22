@@ -1,0 +1,391 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Regression. Imagine we have such a data set that.
+
+It's x and y and b have some values here.
+
+For example, X is your high school GPA and Y is your season GPA.
+
+And we gather this data for all students of the class. And we want to see if there is any relationship between X and Y.
+
+And um, we may think that the people have high um, the high school GPA, they may end up with, uh, a high season GPA.
+
+Um, you want to create a model to see if this is true or not?
+
+Therefore, in this case, I may define my model as such a line.
+
+And this is my model because I can define it as y equal to to zero hat plus 2 to 1 hat x.
+
+Therefore, for each value of x there is a value of one in this case.
+
+And that will be end up to have those classes that there are data points, um,
+
+that this will tell us, um, based on the data set, those small stars will cross over.
+
+You see. Then we can define a model that, um, can fit our data set and show relationship between X and Y.
+
+Of course, that we have some errors here and we can refine this as a residual, um, for example, here.
+
+If you see. This amount.
+
+For example, I can define as y1 is data zero hat minus theta one has x1 and this is the residual value.
+
+Therefore, in a lot of words, we have a data set.
+
+That we have. X1 y1 x2 y2 to x n y n.
+
+These are our values and we can define the model for our data set.
+
+Us y almost is 2 to 0 plus two of one x, and in this case x is on high school GPA for example.
+
+And Y stand for season and GPA and for each data zero and t to one.
+
+We will um. Let's keep it to.
+
+For, as I said, for each data zero and data one, we will get a certain, um, you know, line and we can make prediction.
+
+Now, um, we can move the line a little upper or lower to lower.
+
+And by doing that, we can define that we can find the best model with minimum error.
+
+Right. Therefore we want a line that and predictions are as or as good as possible.
+
+And we look at prediction error that our model makes.
+
+And we want to have the minimum error.
+
+Now in this case the minimum error will be the error of the sigma from one to n y I -2 to 0, minus two to 1XI to the power of two.
+
+And we find this minimum with respect to theta 0 to 2 one.
+
+Therefore um, this is this term will give us the sum of, um, prediction errors.
+
+Let's um, make um probabilistic model that takes us to that minimum signal error.
+
+We can pick a model for certain Y, uh, is.
+
+Defined as this as y I.
+
+This is why I is spiff specific probabilistic model that we can define it as 2 to 0 plus two to 1XI plus that is you I, that is you.
+
+I is standing for random noise. However you create an outputs that output it depends on x, I enter zero instead of one.
+
+Anyway, you will end up with some random noise and that W are standing for uh, random noise.
+
+Therefore, usually random noise is going to be um um run.
+
+Uh, w I is going to be a random variable that is standing for noise, and we take it as a normal,
+
+uh, normal distribution that has zero for mean and sigma two for variance.
+
+No, based on whatever we have, we can do and find max maximum likelihood estimation for the model.
+
+And. In this case I need to write the likelihood that we have of uh have observed that for.
+
+A particular W know has a likelihood of this is the likelihood, uh, likelihood of uh c times E to the power of negative omega.
+
+Uh w to w two over to sigma two.
+
+Therefore, the probability of likelihood of searching Y is the same as the likelihood of this data.
+
+You the for. This is. Um.
+
+This is a particular debut. Um, with such a, um, likelihood and that has such a likelihood.
+
+Now we can expand this, um, and write it for that.
+
+Why therefore, um, if we have y -2 to 0.
+
+Um, and -2 to 1 x by that term, we have the other side in the block to the power of two.
+
+If we have such a value. So the likelihood of y for such a value will be.
+
+C times E to the power of a right exponential.
+
+Same meaning negative one over two to the power of sigma two.
+
+And then I need to do this for all the variable I equal one to n to all errors u I -2 to 0, -2 to 1, x y to the power of two.
+
+Therefore, if you have multiply multiple or, um, data, you um, multiply wise as well.
+
+That is, you are independent, therefore wise or independent.
+
+Also, the likelihood of y vector is the product of likelihood of individual wise.
+
+And you want to maximize this value with respect to theta zero instead of one to maximize this value.
+
+Um, if you look you can work with uh, logarithm.
+
+And the maximum logarithm, the value is in total is negative because you have negative one over two sigma to the power of two.
+
+Put negative aside and it without negatively should minimize the z value.
+
+To be minimize the c value. Then because that negative is on the plane, it will end up to the answer.
+
+Therefore, we should minimize that circle and minimize sigma I from one to n y I -2 to 0, minus two to 1XI to the power of two.
+
+In this case, we need to set derivatives with respect to theta zero and 2 to 1.
+
+And then um put um equal uh the derivatives to zero, and then the end up to formulas that these formulas are important.
+
+In general, if you end up to x bar as x one to uh, to all 2XN over n and y bar will be one to of y n over n.
+
+Also, this will give us 2 to 1 hat as a formula like this sigma I from one to n x I minus x bar to the no sorry doesn't have power.
+
+And then y I minus y bar over sigma I one to n x I minus x bar.
+
+Here I have to the power of two.
+
+That will be to to hat one and also to to zero hat hat is standing for predict will be y bar minus y one hat times x bar.
+
+Therefore we can define all terms, especially 2 to 1 and t to zero.
+
+Bought hat means predicted. Now we can define this better and see how we end up to such a value, especially for data in the title zero and 2 to 1 hat.
+
+If I want to to show you more specific, um.
+
+And more details, we'll go to next page. Okay.
+
+I assume you have a model as one equal to two zero plus state of one x plus static that w standing in noise x will be input.
+
+Why not put it into to zero to the one that is u independent of x?
+
+Because it's noise and we assume um zero mean for W because um, we assume um, normal normal distribution for w for noise.
+
+Therefore, by knowing these things, I can find the expected value of this expected y is going to be 2 to 0 plus 2 to 1 expected value of x.
+
+And as I said, the expected value for w is zero because is mean is zero.
+
+Therefore, I don't need to continue to write any term for that in this case.
+
+Now we want to estimate and see how can we make this better.
+
+Um, and find an estimate and value for theta zero.
+
+Let's bring it to 0 in 1 side and the rest to the other side.
+
+Give it a zero will be equal to e y -2 to 1 if x.
+
+Okay. That's from the previous line.
+
+And now we estimate I estimate for double potatoes zero to to zero.
+
+Hence that estimate predict equal for every I put y bar -2 to 1 hat and then x bar.
+
+Because instead of x I put average of x is the value I put average of five.
+
+And then for 2 to 0 and 2 to 1 I estimate them as 2 to 0 hat and 2 to 1 hats.
+
+Okay. Therefore that's the formula. That I put I wrote for you in the previous page.
+
+But now I show you how we got that as well as 2 to 0 hat for 2 to 1 hat is a little bit more work, more complicated maybe, but it's not impossible.
+
+Well, we got this exactly the same way as theta zero plus theta one x plus w.
+
+Okay, in this case, because we want to make it simple.
+
+We assume. X equals e w.
+
+In this case, both are zero. We assume both are zero.
+
+Therefore we end up. Um. We can multiply first both sides to x y and up to y x equal to zero x plus 2 to 1 x to the power of two plus x w.
+
+No. Um, because the average for x and w is zero.
+
+I'm going. Okay, I'm going to estimate in this case as make it simpler as let's say, um, make it simpler, uh, by taking,
+
+um, expectation of um, expected value of both sides, the expected value of y x will be covariance.
+
+The expected value of y x. The first side would be covariance of x y right equal not for theta zero x because average is zero.
+
+Therefore, I do not need to write anything for that.
+
+The next term is 2 to 1 x to the power of two.
+
+But for this one I would end up 2 to 1.
+
+The variance of x. And for the last term x that is you.
+
+Because the expected value for w is zero. I don't need to write anything for this.
+
+Therefore I end up to such a thing. Let's find 2 to 1 from this data.
+
+One will be covariance x y over the variance of x.
+
+Now if you go and substitute base of right covariance and variance of x,
+
+and then based on the expected value for both and right formula and simplify it, you will end up to such a thing.
+
+E x minus e x m times y minus e y.
+
+Expected value over expected of x minus e x to the power of two here.
+
+And that that would be um that's that's will be 2 to 1 value.
+
+Okay. Okay, let's go to the next page.
+
+And. Well.
+
+We mostly talked about linear regression so far.
+
+Hopefully. Linear regression.
+
+For linear regression, we have the model. Us.
+
+Why? 2 to 0 plus to two on things.
+
+And then here we have error right. For this model we have below.
+
+And we want to find the minimum amount of error. Therefore minimum and it's respect to 2 to 0 and 2 to 1.
+
+Minimum value of.
+
+Signal by one to n, y or z -2 to 0.
+
+Minus two to 1XI to the convert.
+
+That was for simple linear regression.
+
+Then we have only um one x.
+
+Therefore, let's go back to our example. If x is the and GPA for high school and y is GPA for season, right.
+
+Um, therefore we want to know if GPA of system is related to GPA of high school students.
+
+But in the maybe GPA of season is not only and has relation or dependent to GPA of high school.
+
+Maybe depended to so many other factors, right?
+
+In that case I am going to have.
+
+Multi multiple linear regression.
+
+Okay. Therefore, for that case, my data is going to be.
+
+I have a data. I have a model. And my data is going to be not only one x several x's right there for x I x y prime x y and y I.
+
+And in this case I can be any value from one to n,
+
+because I want to find that for all the student up to season I from one to it, and then my model will be y.
+
+Theta zero plus theta x.
+
+Um, to to prove this fine and for all terms.
+
+Therefore, in this case I need to minimize.
+
+With respect to all titles. And I'm going to minimize the sigma.
+
+The sum of all, um, errors that only gets by I listed to zero.
+
+Um, but. Yeah. I need to show some.
+
+Uh. So. To the power of two.
+
+Therefore, we choose all the different titles to have minimum square.
+
+And again, to find. And to get this we should find derivatives with respect to value of all the thetas, and then equal that to zero.
+
+And you get linear equation and then find the value for total parameters.
+
+No not always. It's linear regression or multiple linear regression.
+
+Sometimes it's not. You cannot find any linear answer right.
+
+Therefore in that case let's give you an example.
+
+First. Therefore I must say nonlinear.
+
+For nonlinear regression. I may have such a data set.
+
+Um, you can know, but I should I should not put it this much more than I.
+
+But yes, that's okay. You cannot find any line for such a data set.
+
+That defined this data set. Therefore, I cannot define any linear model for it, but you can define it.
+
+It's the power of two model. Let's.
+
+Let me show you. Therefore, in this case you can take x2 instead of x.
+
+Because I is said, there is no way that you can find them in a linear model for this.
+
+There I can write my model for this minus y is two times zero plus 2 to 1.
+
+H thinks that x is a function of x can be x to the power of two, or can be any degree of x.
+
+For example, in our case it is 2 to 0 plus 2 to 1 x to the power of two.
+
+Therefore, in this case we work with data points.
+
+Therefore worked with data points.
+
+That they are y and not x, but a function of x h x.
+
+And in this case you should minimize again the expected tipped to the error sigma I from one to uh 2NY -2 to 0.
+
+-2 to 1. Not x but h x I.
+
+To the power of two. No.
+
+It's really important that you you define the right x, the right function for x.
+
+In this case. If for example here you can see degree two.
+
+It's perfect model for that data set. But you somebody may come and say oh I want define this one, this model.
+
+You know such a model for this.
+
+This is better model because I eat cobbler.
+
+And if I want to make it better, you should actually go to all these.
+
+Let's do that. Go to all these data points.
+
+And connect all of them to each other.
+
+These are all data points. This is better model.
+
+Maybe somebody said this is better model because this is for example degree of 15 or 12 or ten whatever.
+
+Um and can fit perfectly and can cover all um data set.
+
+And um, actually this make um zero error or very close to zero error.
+
+But this is not useful model. This is kind of garbage.
+
+The red color. Therefore choosing the correct model.
+
+Very very important. You should define the model somehow that you can estimate very easily later based on that model, not by just looking, but x.
+
+Find the value for a specific, you know, memorize the specific specific y for its specific x.
+
+No, that's not a good model. Therefore, if you have ten data points, specially when you do not have enough data points, not too many.
+
+Like here a small data set. If you have ten, for example ten data points,
+
+you should not have ten parameters like created to zero to wanted to two to the three to whatever data ten.
+
+That's not a good idea, although it fit your data perfectly.
+
+Probably be to minimum with almost the zero error, but you cannot use it for future,
+
+uh, information, and you cannot, um, do a good prediction based on that.
+
+Therefore, for few data, set the data for a small dataset.
+
+You should not have too many parameters.
+
+And you probably see this with much more details that how you should find the best model for, um, linear regression.
+
+This. Sorry.
+
+You probably see this much better with much more details that how can you find the best model for, uh, uh, your data set in machine learning class?
+
+And there is so many techniques that once you find the best model and tested and and choose the best one.
+
+But for this class, you at least you need to have this this much information for linear regression, multiple linear regression and non linear.
+
+Let's name this non-linear. No.
+
+In here. No linear regression.
+

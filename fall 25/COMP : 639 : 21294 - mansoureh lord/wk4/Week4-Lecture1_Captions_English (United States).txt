@@ -1,0 +1,677 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Limits Tyrion's.
+
+Terms. If we have a big data set, we can get the average of all data to find the expectation.
+
+And. Also, we can randomly choose some data like x1, x2 to x n and find their average.
+
+So. This is an estimate of expected value.
+
+And we name this sample mean.
+
+Sample mean is an average over small samples that you measured, and find expected value for sample mean over all the population.
+
+Therefore. Expected value is a number.
+
+Sample mean is a random variable because the sample was random.
+
+Let's go through this. Therefore, we said we can use.
+
+Uh, a sample for uh data set like x one to x n.
+
+And then for this sample we can find m n.
+
+That is the average of all the values.
+
+Being named this. Sample mean?
+
+Mean is sample mean. Now.
+
+If here n goes to infinity.
+
+It is possible that this sample mean get close to actual expected value for the whole data set.
+
+Now we know the limit area. Um, as a section one, we go to section two, that is Markov.
+
+An inequality of inequality, we can say for.
+
+X random variable x that is bigger equal to zero.
+
+We can have. X.
+
+Expected value. For that random variable is coming from this formula.
+
+You're familiar with this from previous chapter, right?
+
+No. If I choose X only bigger than a certain amount, like a, then the result will be smaller value.
+
+X. Is sigma x x p x, I would write it.
+
+This is bigger. Right. Because it's for whole data set.
+
+Then if I said no, I choose X to be bigger or equal to a certain value, not a.
+
+Then I'm going to have. This.
+
+And this is bigger than Sigma. I can say instead of x a p x x.
+
+And this is the same as a the probability of x bigger equal than a.
+
+Right? Nuh. Can I use these and modify it to kind of for variance e x minus mu to the power of two.
+
+No this is this term is variance.
+
+Right. Um, expectation for that price is going to be be here equal to e to the power of two.
+
+I'm just using that x from the bottom of E to the power of two, because I have x minus mu to the power of two.
+
+That constant e from here will be also to the power of two here for variance.
+
+And then probability of um, well I want to use this probability formula.
+
+Therefore look at this one probability of.
+
+X. Mhm.
+
+No, actually I use this one. It was a power of two probability of um x minus.
+
+You know, to the power of to be here equal to a to.
+
+Okay. Here.
+
+Then. New Year's X.
+
+Then can I say. The variance of X is going to be h.
+
+The power of £0.02. X minus mu b are equal to eight.
+
+In another word I'm going to say here, I'm saying.
+
+This is probability. This is probability of being far away from mean.
+
+Okay. Therefore, if Vermes is small, then the probability of being far away from mean is also small.
+
+Okay? No. Let's go to the next section.
+
+Section three is about. Cherish it.
+
+So in equality, whatever you saw in the previous page, we can use that for continuous random variable x.
+
+Right. Therefore, here we're talking about.
+
+For continuous. Random variable.
+
+X width. Finite mean.
+
+Mean and variance. Sigma two.
+
+I can say sigma two is equal.
+
+Integral is to sigma I have integral. X minus mu to the power of two.
+
+F x. T x.
+
+That this is figure equal to negative infinity to mu minus c.
+
+X minus mu to the power of two. F x x dx plus integral nu plus c.
+
+To finite x minus mu to the power of 2FXXDX.
+
+That were here. This is just the constant value C2.
+
+Here in this range. The same thing here.
+
+This is like a C2 for this range. Therefore.
+
+This portion. The first integral is x is actually saying x of being for foreign v from nine to the left,
+
+and for this one is X of being far away from mean to the right.
+
+That's the meaning. Um, this is going to be b here equal to c two.
+
+Times probability of x minus mu b is equal to c.
+
+Therefore, here I have Sigma square of two.
+
+I can say sigma to the power of two is bigger than C two times probability of x minus mu bigger equal to c.
+
+From this if you divide both sides to, um, c2.
+
+Then you will end up to the formula that's showing you the probability of x minus mu bigger equal to c smaller equal to sigma two over c to.
+
+That's the formula for. Two bishops in equality and another were here.
+
+You see, if C is a big number, then the probability of.
+
+Um. Having a, b c, um, weakness, probability of being bigger, you know, far away from mean as far as the C is a small value.
+
+Therefore this. See if this sees a larger value.
+
+The probability of um being bigger than C,
+
+I should say the probability of being bigger than C for a mean is smaller is a smaller value, because to see is large.
+
+Here is CS in the denominator. It means this term is small.
+
+This term is actually small because says large but serious.
+
+The power of two is in the denominator to it. This term is going to be um.
+
+Some of the value. Okay.
+
+That's the minute. So one more time.
+
+If C is a big number, the probability of being bigger than C from mean is a small value as sigma to the power of two over C2.
+
+It means when variance is small, the distribution is not that much wide.
+
+Therefore. Here if I use.
+
+See equal k sigma.
+
+In another word I use standard deviation.
+
+That's sigma is standard deviation. Then I'm going to have probability of x minus mu where equal to k.
+
+Sigma is going to be smaller equal to.
+
+Um. The substance of c, k, sigma and simplify it.
+
+You will end up to this value. He's telling you that here you can signal away from me.
+
+Therefore, if you want to use this phone is also, uh, based on standard deviation.
+
+Okay. Now we'll go to the next section.
+
+Section four is about the terror, meanness, stitch limits.
+
+If we have a sequence of numbers. When does a sequence convergence to a number?
+
+That's the question. For example here.
+
+I have a two other. This. And.
+
+This is okay. And as you can see, these dots are far from, um.
+
+Okay. Uh, these dots actually are sequins.
+
+Um, that they're getting closer to a.
+
+Therefore we call this a n is r a n sequence of a.
+
+No. If you choose a bond, you know, kind of boundary.
+
+If you choose a. Plus Epsilon and the.
+
+Let's choose it a little bit better. Not that much for.
+
+Okay a plus epsilon a minus epsilon.
+
+Okay. Better. As I said, if you choose a minus epsilon and a plus epsilon, you see the dots will stay inside that boundary.
+
+Convergence means given a bond of positive lent around a, then the value of sequence.
+
+Sorry. Get eventually inside that boundary.
+
+And inside. Stay inside. Therefore, if I want to write it for you.
+
+Unzip for sequence. And and.
+
+Number A.
+
+In. Converges to a limit an equal to a and go to infinity.
+
+An average yearly. If that gets and stays.
+
+Close to a.
+
+Now I can say for every epsilon bigger than zero.
+
+There exists. In zero.
+
+Such that. For every in B equal in zero, they have the.
+
+Absolute of a and minus a. Smaller.
+
+Equal to epsilon. Okay, now we know this.
+
+How about if instead of numbers we have random variables?
+
+It's certain distribution. We want the distribution.
+
+Get inside that point. In another word here.
+
+Um. If I have a random variable.
+
+It's certain distribution. Move on the distribution.
+
+Stay inside this pond. You another world.
+
+This area that is not inside the pond one.
+
+This area converges to zero. Therefore, I want the probability of outside of bond converges to zero.
+
+No, we know this. We can start the next section.
+
+Us. Section five. Infinite.
+
+Convergence. In.
+
+Probability. We say if we have.
+
+Sequence. Of random variable.
+
+Random variables Y in then.
+
+Convergence in probability.
+
+Two in number one.
+
+A. I should say almost all.
+
+Of the PMF or PDF.
+
+Of white in eventually.
+
+Gets consent to reach so close.
+
+Close to. In another world.
+
+We can have something like this. See.
+
+If this is a. I can have eight plus epsilon.
+
+Eight minus epsilon. Well if I have this.
+
+Um, probability. Like this.
+
+Yeah, it's all very well. All right.
+
+If you have this probability. Eventually you can have a better, you know, um.
+
+Um, another or something closer to a and or something that fit in this bond better like this one.
+
+You see, this area should converge to zero because this area here is much, much, much more than the second one.
+
+And ah, initially you should have something like this.
+
+That this area is almost zero or very close to zero.
+
+Therefore, I can say. For.
+
+Um. Epsilon bigger than zero.
+
+The limit of probability of y n minus a bigger equal to epsilon is going to be zero.
+
+Then and go to infinity.
+
+Therefore. It said the probability of falling outside bond converges to zero or limit to zero.
+
+That's the meaning of convergence in probability. Let's look at an example.
+
+Example. If y n x random variable.
+
+Um. If I have, my man is, um.
+
+Lots changes like this. If random variable y and.
+
+If random variable y and has below distribution.
+
+Distribution. Does it converges or does it converge to something?
+
+That's the question. Let's look at that. This graph.
+
+Here I have pmf of y n and here I have y n for zero.
+
+The value zero. I have this probability.
+
+Boy. Uh, one minus one. Over in.
+
+And for in, I have this probability one over.
+
+Okay. The question is asking me for random variable in that we have distribution here.
+
+Does it converge to something? Well, as you can see there is more probability of being at zero right.
+
+If we fix a bond around zero like this.
+
+We may put put it between negative negative epsilon and positive epsilon.
+
+He put a bond around it. Around zero.
+
+Then the probability to falling outside the bond is how much is one one in rate?
+
+Therefore. I mean I mean right it probability.
+
+To falling. Outside.
+
+The bond. He is point one over n because for n is one over n no in in.
+
+Go to infinity. Then.
+
+No. One over and we'll go to zero because and is in a denominator, a one over infinity will be zero.
+
+Therefore we have convergence.
+
+Because this will tell me that y n go to zero.
+
+The answer is yes. Uh, you should say y n converges to probability.
+
+Of zero and you prove it.
+
+Like this. Okay, now the next question is how much is expectation of light in?
+
+Well, the expectation of Y, and in this case is going to be only ten times one over.
+
+And that is going to be one. And so it's one.
+
+How much is expectation of? Buy in to the power of two.
+
+The answer is going to be zero.
+
+Well, here you can happily enter the power of two. They're going to say zero times one minus y n plus n to the power of two times one point.
+
+Um, and this term automatically is, you know, we didn't need to write it either, but I wrote it.
+
+And now I'm going to have in because into the power tour and will be in.
+
+No. The answer is n.
+
+But the thing is remember we are going to if we said if we say and go to infinity, well this.
+
+Expectation of Y into the power of two to infinity.
+
+Therefore, here is actually you see that random variable goes to zero.
+
+Right. It converges to zero, but expected value of it does not go to zero.
+
+Go to one and second moment of that that y into the power of two.
+
+Go to infinity. This is a good example.
+
+Okay. Let's see. Let's go to previous page.
+
+I check. The section.
+
+Route number four five. Okay. That was excellent.
+
+Now we go to new page. We go to section six.
+
+Section six is converges.
+
+Um. The sample. Mean.
+
+Remember we defined an as a sample mean. We're going forward with that.
+
+Therefore we have X1X2 to x n.
+
+If we have. Finite.
+
+Mean for them as a mu and.
+
+And. Variance.
+
+As Sigma two. Dan.
+
+Um, n we define it as the sample mean.
+
+Remember, add all of them over in.
+
+I want to know what's e expectation of and n in this case that's the first question.
+
+And also I want to know what's the variance of.
+
+And then. Well to find expectation of m n we say m m.
+
+There's going to be expectation of each of them x one plus expectation of x n over n,
+
+because the average of each one is mu and we have n of them will be new times n over in that you simplify it and you will end up to.
+
+The answer is mu. How about variance?
+
+The variance of m n is going to be uh, sum of the variances.
+
+The variance of each one is sigma two. Therefore the sum of the variances will be n sigma two over.
+
+Because we are working v2 variance over and to the power of two.
+
+Not in. Simplify this you get sigma two over n.
+
+Um. You can use Chevy.
+
+Chevy ships in equality here. Based on Chevy Schiff's inequality formula from before, we can define in minus new.
+
+Bigger equal to. Based on the formula C, the c u c c smaller equal to the variance of an over c2, that would.
+
+That is um Chevy shifts inequality that will end up to.
+
+Here variance of an is sigma to over n.
+
+Um. Over a C2.
+
+The answer would be Sigma two over in C2.
+
+In another word, this means for all.
+
+Uh. See? Bigger than zero.
+
+You have the probability of m n minus mu.
+
+Beer equal to C is going to be sigma two over in apnea in C and C two now here then.
+
+Um. When n goes to infinity, this term goes to zero because it was sigma to infinity, the numerator will be infinity, and then this will go to zero.
+
+It will converge to zero.
+
+Right. Therefore, this probability converges to the zero so.
+
+Let's go to the next page. We're going to talk finally.
+
+About section seven. The central.
+
+Limits. Tyrion.
+
+See, um. When we have.
+
+Sorry. When we have large number of independent distributed random variable one,
+
+to look up the sum of them and say something about distribution of sum as n goes to infinity.
+
+The is the distribution of the sum becomes very spread out, and it does not convert to limit distribution that we saw before.
+
+Um. Because of this, we need to take to some.
+
+Um, Sanders. It it means, um.
+
+We should subtract the value from the mean and divide to standard deviation.
+
+Therefore, the first thing we are going to see here is.
+
+Send. Devices to.
+
+Standardized. Standardization.
+
+That's the first thing you see. We say for x1 to extend which finite.
+
+Variance. Sigma two.
+
+When? Is and is x1 plus all term plus 2XN.
+
+Then I can define z n.
+
+That is a standard version that by s n the value of s n minus mean expected value of s n.
+
+That is mean over. Um.
+
+Standard deviation. Sigma spin.
+
+Now here I can say as n minus e of s in.
+
+We saw in the previous page that is going to be n x.
+
+Right. And then. Standard deviation of fs n is sigma.
+
+But we put radical in sigma because this is part of um rescaling.
+
+We use instead of n we use radical in sigma.
+
+Again sort part of rescaling to get better result. If we go to this rescaling we standardize data.
+
+Now we can say for this.
+
+The expected value for Zn is going to be zero, and the variance of Zn is going to be one.
+
+No worries is one and it does not matter how large the data is.
+
+Zn tells us how many standard deviation I am away from me.
+
+But finding Zen is hard. We use Z.
+
+That is a standard normal with zero number of zero mean and unit variance.
+
+And there is tables for them, if you remember, from previous um degree in maths or high school.
+
+They probably show you the tables that we can use for um.
+
+Normal. We call them normal tables that we use for Z, right?
+
+Therefore, in another word, the Tyrion is saying.
+
+Is same for every sea.
+
+Every scene you can see the probability of z n smaller equal to c.
+
+Become two probability of C small or equal, or then c and I.
+
+This said, finding this z is easier because this is available from normal tables.
+
+You get this from tables from normal.
+
+Uh, tables. Call them zee tables or.
+
+Standard normal tables. Okay.
+
+You will put standard. Get it from standard normal tables.
+
+Seal team. The central limit theorem.
+
+Is useful. Saints.
+
+First. It is universal. It means X can have any distribution as long as it has finite mean and variance.
+
+That's good. The only thing you need is mean and variance and can have any distribution.
+
+To. Um. It is very accurate.
+
+Um, accurate computations.
+
+Shortcuts. In another word, you can use standard.
+
+Normal that as I told you. You can use standard normal tables for standard normal variables.
+
+And it is a shortcut instead of getting a Z.
+
+And that is hard. You can look at the table and find z z tables.
+
+Now the third one is. Justification.
+
+Of normal. Models.
+
+If you have noises that created by lots of pieces of random variables that are independent from each other,
+
+the overall effect that you observe observe can, um, describe a normal variable also in general.
+
+Z. Zn is linear function of assign. Look at the other side of.
+
+It's blue collar. Xerneas in Zeon is a linear function of s n, and s n is also a linear function of Zn.
+
+They are normal. No.
+
+See what the central limit theorem tell us what happens when n goes to infinity.
+
+But in practice n is a number.
+
+Maybe in his 2015 or whatever can be used C of T even and is a small number.
+
+The answer is yes. It gives us very accurate answers for smaller values like 20 or 30 or 35 as well.
+
+Okay, let's go to next. You can apply CLT to binomial.
+
+To do that. You can do that because you have fixed P as probability that the value is always between 0 and 1.
+
+Zero and one. Also.
+
+You have independent. Excise.
+
+And you have a sin that is going to be x one plus all of delta x n.
+
+This is binomial. Of and p.
+
+For this you have mean as in p and variance.
+
+As in p times one minus p, not the CDF.
+
+Of this is going to be s n minus 9NP over radical NP1 minus p because we work with standard deviation.
+
+This is standard.
+
+Normal. That radical is because we work with standard deviation, not variance.
+
+Minus of mean over standard deviation.
+
+No. Let's look at example. In this example I want to say let's and is 36 for binomial and probability is 0.5.
+
+I want you to find the probability of um is n smaller equal to n of 21.
+
+Okay. To do that the first step is.
+
+Find. ESR.
+
+Expected. Expectation of this.
+
+That would be NP right. Has to mean and is 36 times 0.5 and 618.
+
+Then you need to find. Variance of own radiance is going to be in p times one minus p.
+
+It is going to be 36 times 0.5 times 0.5, because one minus p again is 0.5.
+
+Therefore this will be nine r workmate s and standard deviation.
+
+That will be trees. No.
+
+Four. S in smaller equal 21, but we need to standardize it.
+
+Standard set. This random variable.
+
+Therefore, what should we do? I should say s n minus min 18 over standard deviation.
+
+To read smaller equal the same thing the other side 21 -18 over two.
+
+In. Therefore this will give me as in -18 over three.
+
+Smaller record. Uh, one. 21 -18 three three over three one.
+
+No. The event. The probability of x and Y when the probability of x is more than equal to 21.
+
+The event of the interest is the same as even that standard normal.
+
+The random variable is less or equal to one.
+
+Therefore, I can say probability of s n smaller than or equal than 21 is almost the same as the probability of z smaller equal than one.
+
+Now I use the table that I put on a canvas and go to the table and find the value for z equal one.
+
+It should be something like this. 84.
+
+One. Two three. This is coming from table from Z table.
+
+And if you compare this answer to.
+
+Exact answer from binomial distribution.
+
+You actually see, this is very close.
+
+But there is techniques to make it better.
+
+But I think we are good for this section and that's it.
+

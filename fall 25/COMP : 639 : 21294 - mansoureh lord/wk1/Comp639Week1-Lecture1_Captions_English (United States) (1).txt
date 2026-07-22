@@ -1,0 +1,673 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Hello everyone. We are going to talk about probabilistic models today.
+
+Everything in your life is random.
+
+Therefore we have probability all around ourselves.
+
+For example, in engineering noise is random all subjects.
+
+Also in all sciences we have probabilities.
+
+Probability is dealing with some uncertain or random situation.
+
+We have an experiment like rolling the dice or flip a coin.
+
+Then we can write a list of all possible things that can happen.
+
+Therefore, we can have a set, and that set is our sample space.
+
+Therefore, if I flip a coin.
+
+Flip a coin. I am going to have.
+
+Head or tail. Therefore, I have a sit here and this sit in.
+
+This in general is said. Or in this case this sit has hidden tail is our sample space but in general is set is.
+
+Sample space. And visualize show sample space with omega here.
+
+This sample space that is a list of all possible things that they may happen must be.
+
+Therefore the least. Must be first.
+
+Mutually. Exclusive.
+
+Mutually exclusive. It means if one probability or one possibility happen, the others cannot happened.
+
+In other words, exactly one outcome will happen.
+
+Also, the list must be.
+
+Collectively. Exhaustive.
+
+Collectively exhaustive means no matter what happen, you will get one outcome of the set.
+
+No matter what happen, you will get one outcome of the set.
+
+Sometimes. You have some freedom about what's going to happen.
+
+About. I'm talking about sample space, for example.
+
+Then you flip a coin. You may end up with head or tail.
+
+Also, maybe some conditions are important to get.
+
+For example tail. Therefore, it may have I may have hit or I may have.
+
+Two plus, for example, the temperature of the room.
+
+Uh, if it's hot or not hot, you know.
+
+Therefore. T to applause hot or to applause?
+
+Not hot. Maybe. Is if it's too hot.
+
+Too humid. The result will be different for cats.
+
+The tip. Therefore you can. Define your sample space, base and condition.
+
+Based on many conditions, not only one based on many conditions.
+
+Okay. And you can put as many as details that they're important for sample space.
+
+They're. Let's look at another example.
+
+Here. Roll a dice.
+
+That dice has four sides just because we want.
+
+Uh, to have a simple example. We think the dice has four sides to be easier to show.
+
+We'll see what will happen if the dice has four sides.
+
+Therefore. In a first through.
+
+Unmake it. One, two, 3 or 4.
+
+And this is first room. In a second row.
+
+Also, I make it one, two, 3 or 4.
+
+Right. Therefore, we roll a dice two times and we look at it as one experiment.
+
+We have one experiment, but in that one experiment, we are rolling dice twice.
+
+No. Right. Sample space for it.
+
+Therefore, in this example. Roll.
+
+A dice. Wait.
+
+Four sites. Roll the dice fit for size two times.
+
+As I said. Because we are rolling a dice twice.
+
+We look at it as one experiment. No, I want to know what sample space.
+
+In another word, it means write all possible outcomes.
+
+As you can see, it will be 16 elements.
+
+It will be a finite set. The set for this sample space.
+
+Because. He can get one to 3 or 4 from first row, and also we can get one, two, three, four from the second.
+
+Also, we can show it not only by the table,
+
+but also by something like a tree that maybe is better for visualization and we call it sequential description.
+
+Let's do that. Therefore, in this case.
+
+From the first rule, I have one, two, three, four.
+
+And from the second rule, I make it one.
+
+I make it two. I make it two. Three. I make it four.
+
+The same for all of that. Therefore you can write them for the last one also.
+
+I may have fallen for 2 or 3 for four.
+
+Therefore, I have a set final set set that has 16 elements to it.
+
+That will be my sample space for these questions.
+
+But something is important is you should be careful because for one is different than one for.
+
+414 means you got one from the first row and you got four from the second row.
+
+Therefore, we'll be here one foot, but for one means you've got four from the second first row, and from the second you got one.
+
+This is four one. Therefore, these are different.
+
+Because we have two different stages here.
+
+I hope it's clear. Therefore, when I say article may mean the overall outcome at the end of experiment.
+
+But experiments maybe have several stages like here two stages.
+
+Therefore you get a result from the first stage and you get another result from the second stage.
+
+But you should be careful when you write the sample space.
+
+And as I said, you can show it as a table or you can show it as it actually is said.
+
+Or you can say to look at tree and put all those details down that will define your sample space.
+
+Okay. Now we're clear about the sample space.
+
+As for us. And then it just the numbers right.
+
+But not always will be like this. Maybe sometimes your sample space.
+
+Space is um, not like this question.
+
+Finite will be sometimes if or not.
+
+Let's look at an example of that. Okay.
+
+For example, you have. A sample space.
+
+I said, as I said, we should sample space with Omega.
+
+Omega. X y such that x and y are between zero.
+
+And one. It means they are real numbers, but X and Y are real numbers.
+
+And in this case this means our sample space is in finite.
+
+This is our sample space. Okay.
+
+Now, in this sample space. That is in finite sample space.
+
+What's the probability of getting an.
+
+Any individual dots in this sample space.
+
+For example, if I have this dot here, very small dot, what's the probability of getting this exactly outcome.
+
+The probability of this is going to be zero.
+
+Zero probability to get that small dots or small outcome differ.
+
+Here we have another option. Option.
+
+We can assign probability to subset of sample space and not to exactly each individual outcomes.
+
+In other word it means if this is my.
+
+Sample space. This is my Omega.
+
+Or maybe it's better I to write as the size of a bath.
+
+If this is my Omega, my sample space, I can create subset of sample space like this.
+
+This is sample space of a. Let me put this omega also inside.
+
+Okay. Subs with subs, uh, set of sample space.
+
+Is that a no? What's the probability for this subset?
+
+That I define it as a.
+
+We can, um. We can actually get a result for that.
+
+Because if outcome we can say if outcome is inside that subset A, then we say event A accurate.
+
+But if. Outcome is of such subset A, then we say event A did not occur.
+
+Therefore not always is going to be finite sample space.
+
+Sometimes you have infinite sample space.
+
+And in that case, we are going to create a subset of sample space and define probability for the subset of the sample space.
+
+Okay. Now we're clear about different kind of a sample space.
+
+Let's look at some rules for probability.
+
+The first rule of for the probability uh let me write them.
+
+Therefore, let's look at the rules.
+
+For. Probabilities.
+
+What have you called him? Asked you?
+
+Axioms. First one is.
+
+None. [INAUDIBLE] TVT.
+
+Non-negativity. It means the probability is always a positive number.
+
+In another board, PA is bigger, equal or equal to zero.
+
+That's the first rule. Probability is not a negative number.
+
+That's number one. Number two is. Normalization.
+
+Probability of omega. If you remember, omega was your sample space.
+
+Probability of entire sample space is one.
+
+And rule three. Additivity.
+
+Additivity means. If.
+
+A intersection would be. Is empty.
+
+Set fee then.
+
+Probability of a union which b is going to be.
+
+Probability of A plus probability of B.
+
+We have these strange rules for probabilities that we call them axioms.
+
+Let's look at the, um, the third one a little bit better.
+
+We may have two events.
+
+We have, um, or, you know, us.
+
+Asteroid this. We may have a.
+
+And B there are events that there are in both A and B.
+
+Therefore this area, it means that event will occur in both of them A and B.
+
+In this case we're saying A and B or a intersection with B.
+
+This is and also we may have.
+
+A or B that we call it union.
+
+In this case it means all the elements that are there or in a and the all the element that they are in B.
+
+Accurate. In other in all the event therefore this even maybe there are only any.
+
+Maybe there are only one B or maybe there both in and be.
+
+Okay. Additivity is saying that.
+
+Then you have. A and B somehow that they do not have.
+
+Anything in common. That's the meaning of a.
+
+Intersection with B is empty set. They're very individual from each other.
+
+In that case, if you want to know what's the probability of a union with B, you can say probability of A plus probability of B.
+
+That's as fun as number three. Let's look at number one a little better.
+
+Number one. Is talking about probability of.
+
+Um, a is bigger or equal to zero.
+
+In other words. It's not going to be negative.
+
+Proof that. Therefore we want prove that.
+
+Let's prove this.
+
+To prove. Probabilities.
+
+Are. Positive, but are always smaller.
+
+Ten one. Okay, well, we're going to prove this.
+
+Sorry. We start from one. We can say.
+
+In. So one I can use the normalization.
+
+And say one is equal to the probability of omega.
+
+Therefore I am using. Rule number two here.
+
+I am using rule number two. I can say one is equal p omega.
+
+Probability of omega. Now. In step omega I can write.
+
+A set union is set a union beat.
+
+The complement of the set. Probability of a union with a complement.
+
+Uh, to be clear, if I have sample space.
+
+Omega. And I have subset A here, whatever it is in Omega.
+
+But it's not in a that's going to be a complement.
+
+Okay. I hope it's clear. No I can use rule number three.
+
+And instead of. P probability of a union with a complement.
+
+I can say. Probability of a plus probability of a component.
+
+Okay. I used rule number three here.
+
+Okay. Let's see. So far. What do I have?
+
+I have. One from the beginning, one equal to probability of a plus probability of a complement.
+
+Sorry. Okay. Can I just write this equation like this?
+
+Probability of n equals one minus.
+
+Probability of a complement. Yes.
+
+No. Can I say, because this is a probability and this probability is not negative.
+
+Therefore one minus and not negative number for sure will be.
+
+Smaller, equal to one.
+
+Therefore I proved it. And that's coming.
+
+From, um, all the rules that you saw above.
+
+You can use them and throw that.
+
+Probability are smaller than one of these.
+
+In a best way. We'll be won. That's it.
+
+Okay. Therefore, if I want to put here, I can put here.
+
+This is coming from Bristol Road.
+
+Based on the first. Okay, let's go to next page.
+
+No, I want to know. What's union?
+
+Up. Two sets.
+
+For example, in this case ABC was the probability of.
+
+A. Union would be.
+
+We'd see what's the. You know, one of.
+
+Probability. To three sets.
+
+Okay. What is this? I can use all those rules that field around to find out I served this one.
+
+Let's do that. I can say.
+
+How about I write this like this.
+
+I use one more apprenticeship here. A union with B close print.
+
+C Union with C. Now in this case I look at this.
+
+First as a two different a. Union with B as one term and see another term.
+
+I can use the rule number three that we learned from previous page.
+
+And I can say this is the probability of a union with b plus probability of c.
+
+Therefore again I use that rule for this time.
+
+For this one. And I can write probability of a plus probability of b plus probability of c.
+
+Probabilities of three sets. Okay.
+
+Therefore, in general it is valid for union of any finite to see sense.
+
+If. A one, a two, an artist joint.
+
+Then remember here. I should mention for this question also a, B, c over this joint a, b and c this is omega only.
+
+If there is such a condition I can't prove this. Therefore, I can say if a1 a2 to an art is shown then I can write.
+
+Let's write it. If a1 a2 to an all of.
+
+These joins, then I can say probability of a1 union with a2 union to a and.
+
+Is the probability of A1 plus probability of a2 plus probability of A.
+
+Okay. Therefore, if I have finite set.
+
+Finite sets of outcomes, I can put them as a set and calculate the probabilities.
+
+Therefore, I can write this this way. The probability of the set that has is one is two.
+
+Two is k. As long as it's finite.
+
+I can see the probability of S1.
+
+Two. Probability of s k.
+
+And this is exactly the same as this.
+
+PES one to P is okay.
+
+The present. We can see if we have a sense.
+
+If you are, if you have a set and that's set for that set,
+
+I can find probability of each element and then find the sum of probability of individual element there.
+
+And that will be the answer. Okay, let's look at an example.
+
+We're going to talk about purity laws and where these supportability laws and, uh, we will going to talk more about it and see some examples.
+
+Let's see an example. This site.
+
+For example. Remember that, um, the first sample space.
+
+I show you an example. I said we have a, um, a dice that we can.
+
+It has four sides and we will be ruling twice.
+
+Remember we're going to look at that sample space here.
+
+And therefore in this case I have.
+
+First rule. Can be one, two, three, four.
+
+Second rule. Can be one, two, three, four.
+
+We know that our sample space here has 16 elements, is a set with 16 elements that the probability of each one is one over 16.
+
+Right now I want to know what is the probability.
+
+Uh, x and Y.
+
+Then. The heart. What's the probability of x y for one 1 or 1 two?
+
+One 1 or 1 two. What's the acid of this?
+
+Okay. Because in this case, we're looking at one world, one to.
+
+We can pack them with each other.
+
+Remember the, uh, the turtle?
+
+Uh uh uh, the tear. The rule put a probability when we have all we can add the probabilities of to, even to events.
+
+In this case, the probability of one one is one over 16, and the probability of one two is also 116.
+
+Therefore, we are looking at these two. The answer will be 116 plus 116.
+
+That's going to be 216. Next one.
+
+What's the probability of. X will be one.
+
+Okay, I may define this. I forgot to tell you that x is first rule.
+
+Y is second rule. Okay, here is saying what's the probability of x equals one.
+
+It means the first rule should be definitely one.
+
+If you look at the um. A drawing of the sample space.
+
+Is talking about. Excuse.
+
+Another caller is talking about probability of first call them.
+
+But maybe I draw it here. Separate. Very small.
+
+And. Okay x equal one.
+
+This is x. This is y is talking about this.
+
+The forecast 74 over 16.
+
+That's the privilege. Next one.
+
+What's the probability of x plus y?
+
+Then the answer is odd. Let's use another color.
+
+The answer is art. Therefore, I would do it one more time.
+
+The answer is odd for x plus y.
+
+Therefore here I have one two, three, four as x and y can be one, two, three, four.
+
+Then you add x and bar. The answer should be an odd number that will be one two, three three, one four, three five and 213 and 235.
+
+Here I have to read two, five and three for the odd number 741 create right.
+
+And for one create five and then for three also be seven.
+
+The for count the cells that are color for.
+
+You know 12345678.
+
+The answer will be eight over 16. Next one.
+
+What's the probability of minimum.
+
+X. Y. That is going to be equal to two.
+
+Okay for this one. Let's use another color.
+
+And right here. Always draw for yourself.
+
+Then that's, uh, finding the answer will be easier.
+
+Okay, is saying the minimum value between x and y.
+
+Should be two. Therefore the minimum.
+
+Should be two in this case. Is going to be this, uh.
+
+This. Uh, um, this. Also that's for x equal to.
+
+How about then Y is equal to then is going to put this and this.
+
+So as you can see I'm going to have five over 16 as answer.
+
+Okay now. Based on this example, I can define discrete uniform law.
+
+I'm going to write it here. Discrete.
+
+Uniform? No. Let all outcomes.
+
+Be equally. Likely.
+
+Then you can say the probability of A is going to be number.
+
+Of elements. Of a.
+
+Over. Total.
+
+Numbers of sample points.
+
+Okay. This means if we have any outcomes, you have n outcomes.
+
+That they are equally likely and or set A has Em element.
+
+Set a as in elements.
+
+Then I can see the probability of.
+
+An element. Is going to be, uh, let's put capital in here.
+
+The capital in here. The probability of him is going to be one over in times in.
+
+Because each element has probability of one over.
+
+And then I have in outcomes, and then the probability of that element m in the elements will be one over n times m.
+
+This is I don't want to confuse you. This is just defining the example that I put the other side.
+
+Let's do the same idea, the same thing.
+
+Okay. I hope it's not too bad.
+
+And it shouldn't because I just define whatever we saw in that example.
+
+Okay. We talked about discrete uniform law.
+
+How bad? Continuous and uniform law.
+
+Let's look at that. Continuous.
+
+Continuous, um. Uniform.
+
+Loss. Let's go through that example first.
+
+If you have. Two random numbers between 0 and 1.
+
+Put two random. Numbers.
+
+And zero. One between 0 and 1.
+
+If you remember, we saw sample space for that also.
+
+If I have x and Y11 here, and I have two random numbers here.
+
+What? I think we should assign one assign probability law here.
+
+As you remember, we, um. Just look at this.
+
+We said we should choose always to subset and check if those random numbers are this or in inside this subset.
+
+Therefore, in this case we can take probability of the ease area of subsets.
+
+Therefore, we take two samples that have equal areas.
+
+Equal area means equal probabilities. And if area are twice larger, it means probably will be twice bigger.
+
+Therefore, the conditional formula here is probability.
+
+Is equal to area. For example, if here I want to know for this example that.
+
+Exactly. For this example I want to know what's the probability of x y equal to 0.50.3.
+
+What's the probability of this? The probability of x, y that is equal to the point of 0.50.3.
+
+This. Just show me. Let me try it for you.
+
+Um. This is just saying in this area.
+
+You're looking only at. A small point.
+
+The probability of a point. Here, the probability of the point usually is zero because the area for that point is zero.
+
+But if I say what's the probability of x plus y smaller equal than half.
+
+Was the answer to this one. It means. In our sample space.
+
+You're looking for the. X and y.
+
+That if we add to him, the total number is equal.
+
+In a good way is equal to half or.
+
+Even is smaller. Therefore, if you find half here.
+
+Both sides and you connect them to each other.
+
+You end up with this area. What's the probability of this triangle?
+
+The probability of this triangle is going to be half times half to himself.
+
+That's going to be one over eight. Therefore been talking about continuation of from law the probabilities area.
+
+Remember this formula.
+

@@ -1,0 +1,365 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Conditional probabilities. When you get a new information about outcome, you should revise or change your beliefs.
+
+Conditional probabilities or probabilities apply after the revision of our beliefs.
+
+We're given some information. For example, if your initial beliefs about an outcome experiment is as this.
+
+This is just an example. Omega and you have set a and yet you have set B that the probability of this portion is one six, this portion is two six.
+
+And this is a that the probability of this portion is three six Na is that the probability of each section of these sets, you know,
+
+uh, the place they share, they, it's a, um, uh, intersection would be the probability of that sections 2 or 6 therefore now.
+
+If somebody told you that B occurred, then you should change your beliefs.
+
+This probably should change. And you usually write conditional probability like this.
+
+Probability of a slash B.
+
+And you should read it as this probability.
+
+Of a. Given. That.
+
+Be accurate.
+
+No AWS sample space is irrelevant.
+
+Then I say be already accurate. My sample space will change.
+
+Our new sample space is be. We are certain that be already happened.
+
+Therefore, in this case, for this example, probability of b slash b means probability of b given b occurred.
+
+It means b already happened is going to be one.
+
+Initially, probability of b was two over six and one over six, right.
+
+Therefore if you look at that initially.
+
+The probability. Of pea blossom.
+
+Two over six plus one over six.
+
+Half. But then B happen, the probability of B is going to be one.
+
+Therefore, we should keep the same portion for probability of set B.
+
+But somehow the total should be one.
+
+The total probability should be one.
+
+Therefore, instead of having, um, 2 or 6 and one over six, we change the new probabilities for uh two, 2 or 3, and one over three.
+
+Okay. Therefore, by definition.
+
+If you assume. Probability of B is not zero, then.
+
+Probability of A given B means B already occurred is going to be probability of A.
+
+Intersection with B. That means. What fraction?
+
+Of that B is also in A over probability of B.
+
+Therefore, in this example. Back to example, if you will, based on that formula.
+
+You are going to have. A intersection with B, the probability of that portion is 2 or 6 over probability of B the total de victory over six.
+
+Therefore, the answer is two over three.
+
+This is the same answer that I told you before, that we should change the probability of b something the set of B somehow the total would be one.
+
+Instead of having two over six and one over six, we should have two over three and one over three.
+
+And we got two over three for probability of A when B occurred already.
+
+That's correct. Therefore. Be careful if, um.
+
+Probability of b is zero, then. Probability of A given B is not defined.
+
+Therefore, probability of A given B not defined is not defined.
+
+If the probability of B is zero. You can use this formula.
+
+And write this equation. Probability of a intersection would be.
+
+Would be the probability of B times priority of A given b.
+
+Think properties like frequencies.
+
+And if I do experiments over and over, what fraction of time both A and B occur?
+
+There's a fraction of time when B occur.
+
+Out of those time, there is a fraction that also occur.
+
+Also, you can write um this formula this way as well because.
+
+Over there, we have probability of A given B.
+
+You can also have defined probability of B given A.
+
+As this probability of intersection would be over probability of a.
+
+In this case, we're going to have.
+
+I can definitely see this one from the intersection.
+
+B is property A. Multiplied the probability of B given A.
+
+Conditional. Probabilities satisfy all original properties also.
+
+That we learn. If.
+
+A intersection of these. Empty.
+
+It means A and B are disjoint. Then remember that the probability that in this case.
+
+We can say probability of a.
+
+Union rate fee will be. Probability of a plus.
+
+Probability of being. Okay.
+
+Therefore, in this case. I can see.
+
+Probability of a union between.
+
+Given. See? There are three sets.
+
+In this case, then I can say probability of a given C.
+
+Plus probability of B given C.
+
+Okay. Let's see an example.
+
+Example. Remember what you do not.
+
+Example. From before you have a.
+
+Those that rule it twice and it has four sides.
+
+Let's work with that problem again. X is standing for first row.
+
+And boy is standing for. Second.
+
+One, two, three, four. And here 1234.
+
+Not here. Probability of each cell is one over 16.
+
+I don't even know that. And this is our sample space.
+
+We want to know. Well, let's write it. Let's.
+
+Be. For the event.
+
+That it is minimum of x y equal to.
+
+Let m b max of x y.
+
+No. What's the probability of an equal one given b and j.
+
+Okay. Let's look at this. First of all let's look at our B because B already happened.
+
+B. Is the agent that minimum between x and voice to.
+
+Okay. Therefore. The minimum between for X and the minimum for y is two in these cells.
+
+Therefore. This is our.
+
+New events. That already occurred.
+
+No. M is saying that M is max between x and Y, and we want that max be one.
+
+Okay, that max between x and y, y x and y will be one only in this cell.
+
+Right? Because both are one. Max is one.
+
+Between X and Y. As you can see, there is no intersection between M and B that already occurred.
+
+Therefore, the answer for this will be zero.
+
+But how about this? What's the probability of an.
+
+Equal to. Given B. No.
+
+M is studied for max of x and y and marks of x and y is two.
+
+Let's see bits. Which of those cells have the max two?
+
+If you look, this one has max two.
+
+Because is. To one. Also, this one has max two and this one has max to.
+
+In this case. Are going to write the formula for conditional probability.
+
+That said, the probability of M equal to intersection with P over the probability of B.
+
+They both have one sill.
+
+You know. In comment that just one cell that you can see is kind of blue and green boats.
+
+Therefore, the probability of that cell, it will be one over 16.
+
+What's the probability of B. Probability of B of all those cell.
+
+The originally are put in green five over 16.
+
+And then you. If you simplify, this would be one over five.
+
+That will be the answer. Therefore, that's, uh, an example for.
+
+Conditional probability. Okay.
+
+Now we want to move to total probability terrorism.
+
+Total probability theory is based on divide and conquer algorithm.
+
+You partition. Mhm. You have a partition of sample space that the partition are for example a1 a2 a3.
+
+Let's cut this. You have sample space like this.
+
+Plus this sample space has partitions.
+
+That each partition has a name. A1 a2.
+
+80. No.
+
+You have the probability of um b when already one of these a1, a2, a3 happens.
+
+In another world here. Let me show you P.
+
+This is be. And in this case.
+
+You have probability of.
+
+Be then already one of. Does a happened in general say I?
+
+For. Every case.
+
+For every case of I. Every. I use a scenario or case.
+
+There is three different scenarios or cases, as you can see here, and there is event be of interest.
+
+We can draw this graph. We can draw a tree for this graph like this.
+
+A1, a2, a3.
+
+No. For a1, I have two cases that I can say a1.
+
+First intersection with B or A1.
+
+Uh, intersection with the complement.
+
+And you are clear about here. Uh, is Avon.
+
+That is even an intersection would be. And whatever is outside of this and is in A1.
+
+It will be intersection A1 with B complement the same thing for the.
+
+You have a2 with b and a2 b complement, you have A3 intersection b, a3 would be complement.
+
+Okay. Probability of B.
+
+Um. We can find probability of B when we have B intersection of A1 and b recession with A2B intersection of b a3.
+
+We need to add these three probability and then use multiplication rule for each one of.
+
+To find the answer in this case. First of all, we should use multiplication rule for each one and then add them.
+
+Sorry. Let's look at the formula. Probability of B is going to be based on that conditional probability formula that I put in a previous page.
+
+Probability of A1. Probability of b when a1 happened.
+
+Plus probability of a two times.
+
+Probability of B when. I've given a two and I've a 3 pounds get be given a to me.
+
+Okay. We know that probability of a1 plus probability of A2 plus probability of A3 is one.
+
+Be sure about that. Right. Therefore, just in case, if we have equally cases scenarios as far as a1, a2, a3 are equal,
+
+then the probability of B is the average of probability of B in three different scenarios.
+
+But not always. Not always. We have equally cases of scenarios for a1, a2, a3.
+
+Therefore, that's the way we can find the probability of b in this.
+
+In general that formula that we put here.
+
+Okay. We're going to expand this to base rules.
+
+Let's face. As we saw in a previous page, the model that we have has probabilities in different cases or scenarios.
+
+Therefore we have. Prior probabilities.
+
+Those are pay I. This is initial beliefs about each crisis or scenario occur.
+
+Now we know that.
+
+We know that the probability of be given AI for each AI.
+
+We wish to find to compute.
+
+Probability of a I given B.
+
+In another world. This is revised beliefs. Given that because.
+
+I want to know the probability of I win. Be accurate. Therefore, we can say the probability of I then be accurate is based on the formula.
+
+Is probability of I intersection with b over probability of b.
+
+We can write instead of that probability of a I times probability of.
+
+Beat them. I gave an over probability of B and then we can make this better.
+
+By saying instead of poverty, of be.
+
+From the previous page. Remember we wrote the formula.
+
+What's the probability of B? We had three different terms that we must find each one and then do addition between them.
+
+Therefore I can use sigma. For j probability of a j times probability of b.
+
+AJ. In another world we have.
+
+Model of cases. Model of um.
+
+Different cases, but we have a model of cause and effect for different cases.
+
+And if scenario A occurred, it may cause B to happened or may not.
+
+Therefore. In this case, if I happened, maybe even B happened.
+
+Maybe not. I want to know what's the probability in this case?
+
+What's the probability of B when I happen.
+
+No, it be a curse. We want to.
+
+Inference. Whether I occur or not.
+
+Therefore it's going to be opposite now, this time. By inference.
+
+Want to know if that happened or not.
+
+That's where the probability of R and B happen.
+
+Therefore. Here we do inference.
+
+To see, to see how likely the scenario is.
+
+I will happen when we observe be.
+
+Base report wants to know how can we get new knowledge?
+
+Based on previous knowledge. That's the whole idea of Bayes algorithm.
+
+Always learn more about Bayes.
+
+Naive Bayes or Bayes algorithm in another chapter.
+
+But as far as. Um, conditional probability.
+
+I brought this here to show you. How does Bayes rule work?
+

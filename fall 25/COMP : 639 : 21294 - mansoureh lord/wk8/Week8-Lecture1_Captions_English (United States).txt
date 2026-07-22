@@ -1,0 +1,665 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Markov chains. We look at Markov, uh, process first.
+
+Markov process is a general random process.
+
+Uh, for example, in um, the other subject, like physics, we usually say in no state.
+
+Is equal of the function of all state.
+
+You can find the new state based on all state and or predict answer.
+
+Markov process has also um noise to this therefore was say p have also some noise to this.
+
+Therefore a new state b some not only old state but also old state and some noise.
+
+For example, uh, if I want give you an example that of Markov chains, um, you and I can say, um, you may have several server.
+
+And jobs or have jobs, uh, arrive to server to a server and they get put in the sign of a kind of a queue and uh,
+
+and a server, um, process those jobs 1 to 1 at a time.
+
+Right. Therefore, this is kind of you have a chain here.
+
+Now let's look at something in finite state.
+
+Finite state Markov chain.
+
+We have a Karen state of and it are Karen stays a random variable in this case and we also have initial state.
+
+If our initial state is x zero um x zero is initial state.
+
+And x n is state.
+
+After her. In.
+
+Transitions. So not this.
+
+No. We may start from initial state after in transitions.
+
+It moves to X in, um, we may have the states one, two, three, four, two.
+
+I and J we assume is set of finite set.
+
+Therefore, here is and we have a finite set.
+
+This is a finite uh set. And uh uh that they stay for um states.
+
+And also um, time here is kind of discrete.
+
+Um, at each time, um, we're in a state, then after a certain, you know,
+
+and then kind of time we go to another random state, or we may stay on the same state that we are there for, for example.
+
+Example. If it is in a state three.
+
+Number three and B can go to state number four.
+
+To state two and to state I.
+
+Or they may have state j here as well.
+
+Therefore in this case we can move from state three.
+
+Go to state one or I or two.
+
+Or we may stay there. And when we do not go to J at all.
+
+Now here. For each of these we have a probability.
+
+We have probability of three one. It means we start the probability that we start at state three and we end up to state one.
+
+Here we can say probability of three I.
+
+In general we start at once. The other state is I.
+
+I cannot say general. But all this in general you select this, you start from that state that you are.
+
+And then when you you move to the other state, you put the number of that state after.
+
+Therefore that make probability of three I.
+
+Therefore, I am a state three and p3 r is the probability to go to state I from three.
+
+Therefore, these are transition probability that going from one state to the other state and they are on conditional probability in this case.
+
+Therefore, like because I am at state, I given I the what's probably needed to be at state, for example j next time.
+
+In general we can say p I j.
+
+Well this is just in general I'm writing not for that specific example, but the probability of j will be the probability of.
+
+X n plus one is equal to j given x and equal to I.
+
+This means. This is transition probability PJ to go from state I to state J.
+
+Because as you can see I am given x and equal I.
+
+And now I want to know what's the probability of next state at step n plus one.
+
+Then I go from I to j and usually write it as I said p I j.
+
+Well, we can assume this is kind of equal to probability of x n plus one j given x n
+
+equal to I x comma x n minus one comma to x zero if x zero is initial state here.
+
+In another word, you're just saying.
+
+If I have information about how do I get to state I like here these are the information about the past.
+
+All these are the information about the past.
+
+And these are not important about making the decision about future.
+
+The only important thing is there am I right now past is not important.
+
+Where am I right now and where do I want to go?
+
+Therefore, it's only important to know what kind of transition is going to happen in next.
+
+And, um, given the place that I am right now.
+
+But you need to have all the information that is relevant to the future.
+
+Um. The general process to come up with a Markov model is to first make this decision of what your state variable is going to be,
+
+then write the big kind of picture of different states and identify the possible transition like we did on that graph.
+
+And for each transition you should work with distribution to figure out the transition probability.
+
+Therefore, if I want to tell you briefly the steps for model, um I can set display.
+
+What? I can write this this way. I wrote it here.
+
+Steps. For modern.
+
+Specification. First step is identify.
+
+The possible. States.
+
+To identify the possible transitions.
+
+To re identify the transition.
+
+Probabilities. Know all these.
+
+After you create your models, you can predict with your mother, right?
+
+Let's look at in step. Transition and steps.
+
+Transition. Properties.
+
+We need to end up with the formula that we kind of mentioned it before, but I will write it here again.
+
+This is the probabilities. Then you have the initial state I.
+
+Initial state.
+
+I r I j and equal to probability of x n is j given x zero is I.
+
+Let's look at it later. Well here.
+
+Let's look at this term. X0 is I is saying that process started at state I that in this case, because it's x0 state ai is and you shall sit right.
+
+And then this term is saying let it run for and transitions then I want.
+
+Surely it will land at random state J.
+
+No. What's the probability?
+
+To state b UT, j.
+
+And in this side, this N is telling you how many steps and steps and in order RJ is standing for transition probabilities go from state I to J.
+
+Therefore, RJ means from I to j go from I to J.
+
+Therefore, no case is saying transition probability going from state I to j after n the steps
+
+is equal to the probability of um prior to the probability of given the process.
+
+Start at state I and run for n transition and eventually land at random.
+
+State j. That's the meaning of this equation.
+
+No. Sometimes is easy to know the answer.
+
+For example, if I write or, um, or I or I, j zero watts or RJ zero zero step right.
+
+Because n is equal equals zero here. Therefore it means zero transition.
+
+You start at um you or whatever.
+
+Wherever you start you are exactly. Um there that that's one case.
+
+If that's the case, I equal to J.
+
+Well, if I equal to j the that's um probability will be one.
+
+But also this can be zero if I is not J.
+
+That's when you have zero transition. How about or I g.
+
+Then you have one transition. If you have one transition it will read the probability of IJ.
+
+And you need to calculate that probability. And you just found that that's probability right.
+
+In another word if you want look at this graph.
+
+You have the state I and then you one end of the state J.
+
+And you may use some other state some different ways to get to J.
+
+For example, here I go from I to one, from one to J.
+
+Oh, you can choose this.
+
+Okay. And then in this case, if you start from I here, this is going to be or I want because you start from I you'll enter on and this is n minus one.
+
+You are n minus one steps. And then the last step will be p and probability of um one j.
+
+It means you get from one to j. But there is many different ways to get from I to one.
+
+And I don't know all of those, but I can write it as or O1 in mint, uh, in minus one and minus one steps.
+
+Maybe I should take until to get to one and then from one to J.
+
+The same idea is right here. Therefore.
+
+If at time zero we start at AI and we end up at two.
+
+This can happen in different ways and it may go by passing in state one and then J.
+
+Therefore we should have a formula for this that it group based on recursion.
+
+They say there's a key recursion.
+
+And there is a sum of probability of different scenarios.
+
+There is different scenarios for me to get from I to j.
+
+Therefore, r I, j n is going to be some of k from one to m or I k n minus one steps and then times probability of k j.
+
+This is general formula is getting from I to j.
+
+Um. But for example, if I want to get from I to j by one, we should multiply here or I one to P1J right.
+
+Therefore, in this case I can say the probability.
+
+Of x and equal to j means probability for time n be at state j is to sigma of one from I from one to m, the probability of x is zero equal to I.
+
+Probability of initial state times two or I j n times two.
+
+Probability that are also staying standing for probability, but probability of n steps in this case.
+
+Probability of n steps. Um.
+
+I guess that's it. But when we do to, for example, it probably would be more clear.
+
+Let's look at the example. If I have this graph.
+
+That's it for them. Okay.
+
+Let's look at this. We have two state with transition probabilities here.
+
+Right. Now for this I want to know how to calculate to get from 1 to 2 or different cases obviously.
+
+Okay. Because we have two state with transition probability on them like 0.50.5, 0.2 and 0.8.
+
+We can say that for example.
+
+Probability of getting from 1 to 1 after and transitions are one one in.
+
+Is going to be the probability of r one to getting from 1 to 2 n min I n minus one transitions times two.
+
+In another word I'm saying to get from 1 to 1 with n steps, you should um, go through n minus one steps at uh state.
+
+That's at the at state two. And then go from 2 to 1.
+
+Therefore, that's one possible way because you go from 1 to 2 and then here go from 2 to 1.
+
+In this case, the last transition is going from, um, 2 to 1.
+
+And that will be the number 0.2.
+
+The probabilities class.
+
+I may go. I'm at one.
+
+Um. I want to ride. Or one.
+
+One and minus one. It means n minus one steps.
+
+Go from 1 to 1. Times a stay at one.
+
+It means the last transition is also from 1 to 1.
+
+And that's the probability of 0.5 on a graph, you see.
+
+Therefore it even does I say or one one.
+
+It depends to all those steps that not only to a final state,
+
+but also to all those steps that I have taken before, the probability of those steps as well.
+
+You know, that's the reason you have r one to n minus one or 11N minus one.
+
+Therefore, um, in this case, going from 1 to 1 is going to be depends.
+
+How how do I want to go there? Maybe I go from 1 to 2.
+
+That will be ah one, two and minus one.
+
+And then from 2 to 1 that will be 0.2 or that's plus I go from 1 to 1 for n minus one steps and we stay there I stay there.
+
+And the last probability will be from 1 to 1 0.5.
+
+That's. That's what I don't want. Let's look at our one 2 or 1 two.
+
+I can calculate I can write the same kind of um probability equation for R12 after in steps.
+
+But all one two after in steps would be one minus R11 after it's steps based on the probability.
+
+Right. Because the maximum probabilities one here will be one minus R11, then that will be if I calculate R11.
+
+Finding R12 after that step is easy.
+
+Now if we want to know the value these values for the different values of the um after different steps for this graph,
+
+let's go through this table and you see what will happen.
+
+I want to know on one one after and steps are one to after in steps or two, one after in steps and or two, two after and steps.
+
+Okay. The first column is zinc and equals zero and equals zero means no.
+
+For example for this 1 or 1, one for n equals zero means start at one after zero transition.
+
+Still we are at the one right.
+
+Okay. In that case the probability is going to be one because I'm still at one.
+
+Not at two not in two. Therefore the probability from 1 to 2 will be zero.
+
+Also for this 1 or 2 in the same idea.
+
+Start at two. I look at this one, start at two.
+
+And um. After zero transition because end is zero.
+
+Still we are at two. Therefore that probability is one.
+
+Therefore I never go to from 2 to 1.
+
+This is will be zero. That's based on no transition because n is equal to zero.
+
+But how about now n equal one.
+
+Then n equal one. I have only one transition.
+
+And I want start from one and get to one.
+
+Well let's start. I'm looking at this 1 or 1.
+
+One. Start from one. Get to one with one transition just to look at the graph.
+
+That will be the 0.5. The second one.
+
+Ah look at this one. Ah. One two. And start at one.
+
+End up. After one transition you should end up to two.
+
+What's the probability for that 0.5. Right.
+
+Look at the graph. Getting from one to 2 or 2.
+
+1 or 2. One. Start a two.
+
+State two. And after one transition you should be at state one.
+
+Well look at the graph 2 to 1. The probability is 0.2 or 2 to start at two after one transition, because n is one.
+
+You should be at state two. Again.
+
+It should stay there. Look at the graph. The probability of that is 0.8.
+
+Therefore that was easy. When n is equal one it will be exact the probability reachability graph between the states.
+
+You know. No. How about when you go to that column that n is equal to.
+
+It means two transition two transition.
+
+Let's look at all these cases or some of these cases at least I'll write it another color.
+
+Write it with red. Let's look at the case 1 or 1 one.
+
+I am at state one. I want to take two transitions.
+
+After two transition transitions I end up to one again.
+
+Okay. Now look at the graph. I am at state one.
+
+I may, um, stay at that state one.
+
+And, uh. But this is satisfied.
+
+I'm not state one. I go to that loop that stay in state one twice.
+
+Right? I'm talking about this. In this case.
+
+What's that? What's our one? One is going to be whatever I have here, I should times it to 0.5 and I put it here.
+
+But that's not the only option going from 1 to 1.
+
+I have another option also with two transition I can go from 1 to 2.
+
+Right. And then well I can go from 1 to 2 and then from 2 to 1.
+
+That's another way getting from 1 to 1 by two transitions.
+
+In that case, whatever I have here, this is for the first one for getting from 1 to 2.
+
+Now I should multiply it to 0.2 because 0.2 is getting from 2 to 1.
+
+If I do multiplication, I add them to each other. I going based on this formula.
+
+Uh, will end up to. That's a 0.35. Let's do this for, um.
+
+Also R1 two and one end up to some kind of conclusion here.
+
+For all want two, we're looking at this R1 to.
+
+I am at state one uh one and up after two transition at state two.
+
+Okay. How can I go there. Well there is option.
+
+I can while I am at one I can stay at one once.
+
+Right. You agree with me that I can stay at this loop once.
+
+One, two, one. And then after that, I go from 1 to 2.
+
+I will be this one, this row. Therefore, in this case, whatever value I have here.
+
+Whatever I do I have here, I should times it to 0.5.
+
+Therefore, because I have 0.5 times 0.5.
+
+Plus, there is another way to go from 1 to 2 with two transitions.
+
+I can go from, um, 1 to 2.
+
+I can go to green. I can go from 1 to 2, and then I go from 2 to 2.
+
+I stay on that loop right there for, in this case, whatever value I have here, I should times it to 0.8.
+
+Therefore 0.5 times 0.5 plus 0.5 times zero eight.
+
+The answer should be 0.65.
+
+The final answer that's for r one to n.
+
+When n is equal to two, you should do the same technique, the same, you know, strategy for the others to find the answer as well.
+
+But I want end up with some conclusion, uh, from this table.
+
+Well, if you keep doing that for n equals three, you know,
+
+the same way that we did here times the previous what you have from previous to one more transitions.
+
+Plus do the same thing and find the answer for n equals three.
+
+And then for an equal to four and then five six, seven.
+
+But then and be it the large number you will end up to a constant.
+
+You know, my mean is well I should say you wouldn't, uh what?
+
+These are all constant. You will end up to just one value.
+
+Always. My mean is, what ever is still going to be here will be exact.
+
+Because this one is not going to change another in another word or 114.
+
+And then n is going to be a larger value is going to be kind of um,
+
+the same for 100 and 101 and 102 and 103 is not going to change the same thing for R1 two is going to be the same value when n is a large number.
+
+Well. The probabilities on the table I won't show will set us to a value.
+
+Uh, and. You will kind of end up to the same answer for all you know, all in, as I said, and is big value.
+
+But that's something else also is interesting you will end up to.
+
+But n is big. You will end up to have r one to, equal to or um to one.
+
+Kind of the same value you end up to have.
+
+Therefore, that's the meaning of Markov chain after chain run for a long time.
+
+It doesn't care about initial state and the probabilities set us to a value.
+
+Therefore it kind of be.
+
+Um, it constant uh, at a certain state that will be constant.
+
+But if you look here exactly at this example, you see that um, or uh, well, look at the graph,
+
+you see that, um, you have uh, you stay longer at stay at state, uh, two than one because.
+
+This value is 0.8. This value is 0.5.
+
+You stay longer at state state two than state one.
+
+And this make the all these are one to be kind of bigger than or one one.
+
+Because that value that probabilities larger.
+
+In some cases either said this or I g converge to something.
+
+Well, it depends on the graph, but not always.
+
+Let's look at another example. Now the question is is are I j after n states converge?
+
+To something. Let's look at an example for this.
+
+If I have this graph state 1223 and then I have transitions with their probabilities.
+
+Look at this graph. If you start at two.
+
+After. N step in steps.
+
+You see that? You go back to stage two.
+
+Because you're at stage 32. You can go from 2 to 1 or 2 to 3, and then from one to end three you can go back to one.
+
+Therefore, if I am at state to and I won't go back to state two.
+
+Well, it's very different. Four.
+
+What's the value of n is if n is even that or to two n will be one.
+
+But when n is even.
+
+Um, let's just don't put this here when it's even.
+
+But how about when? And the number of steps is odd?
+
+Well. Uh, I wanna make sure you know about the.
+
+Even my minutes go from 2 to 1. From 1 to 2.
+
+This is to defer and is to therefore go for go six.
+
+Then that probability is going to be one because you are going from both side.
+
+You can go from here or on here. Both side. The same idea.
+
+That's probability going to be one. But how about if.
+
+Anne is odd. Then and is odd.
+
+You cannot be. You cannot go back to two.
+
+You only go from two to 2 to 1 or to three.
+
+You cannot back to two. Therefore, it's impossible to have or to two.
+
+In another word. That probability is zero.
+
+Again if you start at two at or all times.
+
+Um. Let's see.
+
+Um, if you start at two after.
+
+Even times you will be back at two.
+
+But not for odd times. That's the whole idea?
+
+No. Can I say for n go to infinity?
+
+Or in, uh, in this case r2 r2 two n does not.
+
+Converge. To anything.
+
+Because it go back and forth between 0 and 1.
+
+Right? Therefore, I cannot say all of these converge to something.
+
+This examples show that. Now there is another question.
+
+Does the limits. Depend on initial.
+
+State. Let's answer to this question with also an example.
+
+Let's look at this example. Okay.
+
+Let's look at this example and answer to these questions.
+
+What are one and one in and what are three one in and worse are two one.
+
+And we want to answer this question.
+
+Let's look at the first of all one one.
+
+Start at one. Und well, you can stay there forever because you have such a loop.
+
+Right. Therefore, what's the probability for this case?
+
+You start from one. You should stay. You can stay there forever.
+
+That will be one. One, right? There's no way you can go from one to anywhere else.
+
+Therefore, that probabilities will be one. That's it?
+
+No. How about our three one?
+
+Well, you start at three.
+
+At state three. From three you can move to four.
+
+And also you can move to tree itself. Therefore, there is way frog tree to tree and from 3 to 4.
+
+But the question is asking me all three one. It's saying start at three and you should end up to one after in steps.
+
+There is no way I can get from 3 to 1.
+
+This probability is zero. No.
+
+How about the last one? Start at two.
+
+If you start at two, you may stay there.
+
+But I've made sure you may stay there because you have this loop.
+
+But eventually you can get out of two and go to one or go to three.
+
+But this is asking you are two one.
+
+All right. Look at the probabilities. When you are at two the probability going to from 2 to 1 or from 2 to 3 is equal.
+
+Right. Therefore you just have half half and half.
+
+You go that side or you go this side right. Therefore the probability of or to one.
+
+And if you want easily as it will be half there is half way.
+
+If there is half probability going from 2 to 1 and another half is going from 2 to 3.
+
+Right. Therefore, as I said, you start at the two.
+
+You may stay there, but eventually you want to go to one or to three.
+
+That will be probability of half. Um, is this probability going for any kind of in this going four and 1450.
+
+Because you always any value of n infinity that probability going to be half.
+
+Therefore, as you can see, the probability of being in a particular state is very much affected by.
+
+Where did you start from? Does it depend to initial state?
+
+Yes, it depends to initial states. And I repeat my last sentence one more time.
+
+Your probability of being in a particular state is very much affected by where did you start from?
+
+That's it.
+

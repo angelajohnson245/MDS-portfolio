@@ -1,0 +1,363 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Continuous random variables. Continuous random variables are random variable that take values over the continue.
+
+So the numerical value of a random variable can be any real number.
+
+Before we talk about, um, continuous random variable more, we will look at.
+
+Probability density functions. If you have a sample space and we take that sample space, um.
+
+To draw a function like this.
+
+Let's look at this. We have a sample space, for example.
+
+This is our sample space. Omega.
+
+Then. Based on this sample space, we can choose values from this sample space and create a function like this.
+
+Therefore here. We have density at the show.
+
+F capital x x.
+
+And for example, that the kid from.
+
+But from sample space we get variable.
+
+And to create this area the find the probability of those.
+
+Here. For example between A and B.
+
+We want to know what's the distribution of the random variable?
+
+Which value are more likely to happen than another?
+
+If you look at this carefully, you will see that.
+
+For example. This point.
+
+In general is sure probability density.
+
+Function that is possible to happen and usually the area is taller.
+
+It's more probability of that area happened compared to the one.
+
+They are shorter as far as the limit.
+
+Okay. Therefore, my goal is, for example, I want to know what's the probability of x?
+
+That the value, that random value can be any value between A and B.
+
+It's clear that based on Matt previous Matt courses that you had, this will be integral of A from A to B for ethics x d x.
+
+Again, I want to remind you that this f x is density.
+
+Therefore, as I said on Graph Effect six, when it is.
+
+Um, higher in some points than the others.
+
+It means that it's more likely to happen.
+
+Compared with the one is, um, not that much higher.
+
+Therefore, there is density here. And random variable x in this case is continuous.
+
+If it's described by density function, where by finding the area under the curve that sits on top of that intervals.
+
+That's the reason we use integrals. Now, before we talk more about this.
+
+Let's look at a very special case. I want to know, um.
+
+What's. Probability of x equal A, for example.
+
+Then. If x x is continuous.
+
+In this case, I should use this formula and say probability of x equal a is integral from me to a f x x v x.
+
+And if you look at this integral the answer is going to be zero.
+
+This means the area under the care for single point is zero.
+
+Therefore, probability of each point is zero.
+
+But then city tell you something different.
+
+Density. Is. Positive value.
+
+It's not negative at all. Therefore is in general, you should believe that.
+
+If x, x in general is a positive value that is bigger or equal to zero,
+
+and that equal to zero is when you want to know the probability of each individual.
+
+Points. No. Based on this, I want to know what's the probability of.
+
+X that is between negative infinity and positive infinity.
+
+Based on a formula. I should say the integral of negative infinity to positive infinity.
+
+If x x d x.
+
+But if you look at this carefully, especially this.
+
+X. You should see this probability should be one and this correct.
+
+Therefore this probability should be one.
+
+Because that's talking about the whole probability of x between negative one and plus one.
+
+That's the max max of that probabilities one.
+
+Okay now. I want to know what's the probability of x that.
+
+For example here. For the same graph.
+
+If I look at only a very small area.
+
+If here I have x. The next value is x plus.
+
+They also. What's the probability?
+
+Between, then x is between x and x plus delta.
+
+Based on formula. I should say integral X2X plus delta f x x dx x.
+
+Because this area is very. Small and young.
+
+Here. The area under this care.
+
+This portion of chair that is between x and x plus theta the area, because integral gives us the area.
+
+The added area under that chair is. Um, that I should put here.
+
+Ethics. X therefore is going to be f x x times delta.
+
+Because here is Delta and we can find from here to here.
+
+What's the value of f x. Therefore the area is for under that small cap that is between x and x plus delta is going to be f x x times.
+
+Delta. Well, that's the answer.
+
+It's going to be. F x x times delta.
+
+Now from this I want to end up to a formula.
+
+Can I say? Okay, let me write it one more time for you.
+
+Ten. What can I say if I divide both side?
+
+To that small delta I am going to end up to.
+
+I think this based on what we saw so far.
+
+This is density. I define it as density.
+
+Therefore the density and this will be like a formula for density.
+
+Density is probability per unit length.
+
+For interval of small length. We have a small land here.
+
+That's delta. Small delta. Therefore.
+
+Density is not probability, but it is a rate.
+
+Because you say density is probability here.
+
+You need to let. Let's look at mean and variance.
+
+In continuous. Random variable.
+
+What's expectation then? We work with continuous random variable.
+
+The expectation will be. Integral from negative infinity to infinity.
+
+Positive infinity x f x dx x.
+
+As you can see, before we had formula for all this great expectation.
+
+Here we have continuous. We have formula for the continuous random variable instead of sigma that we had before.
+
+We should write integral and instead of probability mass function or write probability density function.
+
+Therefore, whatever formula we had for this crate before.
+
+We want change to a formula that works for continuous random variable by.
+
+Changing sigmoid integral and changing probability mass function to probability density functions.
+
+Therefore, if I want to put this here for you. Therefore, instead of sigma you change it to integral and then is of probability mass function.
+
+You are going to change it probability to probability density function.
+
+And this will convert all your formula from.
+
+The district discreet, but I prefer discreet before to a continuous.
+
+Okay. In this case. Also we had expectation for g x before function g x.
+
+If you do the same thing that I told you above, based on whatever you had before, instead of sigma,
+
+you should put integral and then change PMF to D to pdf probability density function.
+
+Therefore, you are going to have g x. F x x d x.
+
+Also the formula for variance that you had before.
+
+Sigma two x. Is going to be.
+
+Integral. Negative infinity to positive infinity x minus.
+
+It's. To the power of two.
+
+Ethics. The ethics. These are the formula for continuous creation for normal PDF.
+
+When your random variable is a sum of many little random variables,
+
+then no matter what kind of distribution those little little random variables have,
+
+your sum or their sum will have a normal distribution that will show it like this graph.
+
+Normal PTF. Is f x x.
+
+And here x here is zero.
+
+And the graph she is will be like bill shape.
+
+That this bell shape is normal pdf f x x that.
+
+Has this formula. This is standard.
+
+Normal. Is standard normal because as you can see, the graph is symmetric and zero is in the middle of the graph.
+
+And in another word. Here.
+
+We have ethics. Ethics that we call it density.
+
+Of normal. Know for normal distributions like this.
+
+What's expectation? It's really clear.
+
+That the average of the graph or expectation of the graph will be.
+
+Zero. Because the graph is symmetric.
+
+Now what's the variance? Variance of x.
+
+The variance of x is one. Because that's normal.
+
+Centered around zero. But how about.
+
+If it's not soon, turn around zero. For example, your graph will be something like this.
+
+That the center here. Is not zero.
+
+The centers mu. This is general.
+
+Normal graphs and for general normal graph.
+
+I went. Maybe I go here and say, this is.
+
+And zero one. You should write it that way.
+
+But here is an general graph I'd like to have in.
+
+New signal to dad for this.
+
+Ever x x is going to be one over sigma radical to p e to the power of negative x minus mu, to the power of two over to sigma to the power of two.
+
+Therefore, this is General Norman. And the other one.
+
+This side. They call it standard. Normal.
+
+Now for general normal. What's expectation?
+
+The expectation. The average here is clear that will be that center mu.
+
+It's not up anymore. What's the variance?
+
+The variance is similar to. Because here we shifted.
+
+Some values from the shifted values in general from zero to nil and scale it.
+
+The scale is different than standard normal also because.
+
+The graph for general. Normal is kind of, um.
+
+Not as void as standard normal. It's a little more compressed.
+
+Let's look at normal. Random.
+
+Properties. Let y be a x plus b.
+
+This is a linear function. For this linear function.
+
+You can then write. Expectation of lions.
+
+It's going to be a new plus B.
+
+Since expected, the value of linear function is also a linear function of expectation, we can write it that way.
+
+But how about the variance? The variance.
+
+For why will be a two sigma two.
+
+We know the variance of linear function does not care about constant B.
+
+But it get. In this case it get multiplied by a dying a to the power of two.
+
+If x is normal, then y is going to be normal.
+
+Also. So linear function are random variables.
+
+That they themselves are also normal in another world.
+
+I can see why he is kind of an a sigma plus BA2 Sigma two.
+
+Let's look at Koreans. The formula for covariance is.
+
+Covariance between x and Y. Is expectation of x minus e y.
+
+Times y minus e y.
+
+In another word, when we talk about covariance,
+
+we want to know between any relation in general between having a big X and or also, are we also going to have a big Y.
+
+If random variable zero mean this, then this formula we get much easier.
+
+In that case you're going to have covariance.
+
+X, y is. X, y.
+
+And as I said, this is for then.
+
+Random variable. Has zero for me.
+
+If positive X, go with positive Y.
+
+And the negative is go with negative y, then x y is always positive.
+
+Get me to have. This grant, for example.
+
+As you can see, covariance x, y is positive here because there is a positive relation between two random variables.
+
+When one is large, the other one is also large.
+
+But for this graph. Covariance.
+
+Is negative value. When one is large, the other one is small.
+
+No. If I want to write some properties or special cases, covariance of X with itself.
+
+Is that the variance of x? Also, we can write a better formula for covariance based on the expectation.
+
+It's just simpler x y minus e x uh p y.
+
+If two random variable are independent.
+
+Get. Then.
+
+Covariance between those is going to be zero.
+
+But the opposite fact is not true.
+

@@ -1,0 +1,783 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Simple binary hypothesis testing. We have two hypothesis about distribution random variable.
+
+And we want to make decision that which distribution is correct one.
+
+Let's uh start with the first one that is.
+
+Null hypothesis. Hypothesis H0.
+
+This is default hypothesis, and we define it by x as the probability distribution of probabilities for the distribution of XH0.
+
+And if it is, uh, continuous and we have continuous variable is going to be FXXH0.
+
+And if you notice this is the um classical uh class, the classical statistic.
+
+And we want to check null hypothesis is true or not.
+
+If not then the alternative hypothesis or beta.
+
+Correct. And we define alternative hypothesis uh as.
+
+It's one. That is X list for redistribution of x.
+
+H one. Um, if you have continuous data set given if x is 2PX.
+
+Therefore, you have, uh, space of possible observation that you might obtain after experiment.
+
+You get x vector and you want to know which of these is correct.
+
+Both of these, uh. Normal distribution.
+
+And we can draw them and states. If this is x ten, I am going to have.
+
+H0 and. Actually.
+
+You may use a threshold and decide which one is true.
+
+It falls in the right side and H0 is true if the data fall in a left side.
+
+The value of x. Based on that, you can make decision.
+
+Therefore. Here is zoom on this side.
+
+Here is it on this side?
+
+And as I said, we need to define a threshold.
+
+I may put a threshold here. In this case.
+
+We have some data here that I call this area of.
+
+And also. I have some this side that I call this.
+
+Better. Um. This is our threshold.
+
+That we can call it F in this case or.
+
+Later. You call me code. Something simpler.
+
+But for now, this is good. In another word.
+
+You take a set of all possible axes and divided them into region or area, one for the one for this side h1, and the other is for each zero this side.
+
+You can all. I can also draw it this way for you.
+
+You have a threshold that this this site is the site H0 and this site is this site H1.
+
+And in general, X is a vector. In this graph.
+
+Um. In the first graph we want to talk about alpha and beta.
+
+Therefore let's look at this graph here.
+
+In this graph if. Potato falls in the green area.
+
+Based on that threshold, I will reject H0 and accept H1.
+
+But this is a mistake. This kind of false rejection.
+
+I've had zero. And we called this probability of.
+
+The probability of this happened is often also.
+
+If each one is true. But.
+
+Our date of falls in zero sight.
+
+Then I decided I decide h zero.
+
+Even even though h one is true, this is another error and we call it better.
+
+Um, because better is probability of that kind of error.
+
+Therefore better is in a red color of A is in a green color.
+
+In other word, even though. We know that.
+
+Each one is to rule by a watch and the data is full.
+
+The other side of that threshold in each zero side.
+
+Then I decided zero.
+
+Even do what is true. And this is the error.
+
+This is the false rejection in this case.
+
+And the probability of that will be better. The same thing for also.
+
+Even do I know that that data is under one?
+
+But because is the other side of that line of threshold.
+
+Then, uh, we'll call it h1.
+
+And alpha is the probability of that false rejection for h zero.
+
+Differ both or find better probability of errors.
+
+And we want the probability of error to be small.
+
+We want alpha and beta be as small as possible.
+
+We can. We can move our threshold to the right. If I move threshold to the right.
+
+Alpha can be smaller, but beta will be bigger.
+
+So this tradeoff. Also, if I move my threshold to the left side, it'll be smaller but also will be bigger.
+
+Therefore, based on this, um, kind of introduction about a zero.
+
+And it's one that they're very important because we're looking at two cases.
+
+Uh, as far as null and alternative, if I reject the null, then alternative one would get accepted.
+
+Let's look at. Likelihood.
+
+Racial. Test.
+
+Or an authority. It's probably better to put all this little capital.
+
+In Bayesian case. If you remember in in a map ruled in a P2, we choose h1.
+
+If we can say the probability.
+
+But I should again, I should mention that this is in Bayesian.
+
+Invasion case, which was H1 if.
+
+Probability of H1 such that x equal x is bigger than the probability of H0 such that x equal to x.
+
+No, it be substitute base rules for both sides.
+
+We end up to such a thing. The probability of.
+
+X equal x such that. Given.
+
+H1 times the probability of H1.
+
+Over probability of x equal x.
+
+That's just the base formula that we learned. The first session of the class.
+
+And this is will be probability of x x.
+
+Given x zero times probability of h zero over.
+
+Probability of x equal x. No.
+
+If you look at this, the both sides have the same denominator.
+
+And that's kind of constant in this case. It just for normalization we can get rid of this because it's equal on both sides right.
+
+We can get rid of that denominator and we end up.
+
+To only have whatever we have. We organize it and end up to write the formula.
+
+Like this. The probability of x equals x.
+
+Given each H1 over the probability of x or x given h zero.
+
+In another one, whatever left divide. Um, divide the first, uh, bring the probability of, um, uh, try to have probable, uh,
+
+prior probability one side and likelihood the other side, and organize it in that way and end up to such a formula.
+
+But this is coming from there at both from.
+
+Okay. No, we called these likelihood ratio tests.
+
+Therefore. This is LRT.
+
+And I can see. In this case.
+
+Sorry. I can say l x.
+
+Equal a. This side.
+
+The left side is LRT likelihood ratio test, but this this side the value of this side is just threshold.
+
+This is threshold because it has probability zero over probability of H1.
+
+This is the form when we use vision rule and show how you make decision.
+
+In Bayesian case, you calculate the likelihood ratio and compare it with thresholds.
+
+That's all. And then. You may accept it's zero or.
+
+Rejected. But we, uh.
+
+If we don't. Um. If you don't want to work with Bayesian in non Bayesian case, we do not have the prior probability.
+
+We don't have that p 0 or 1. Therefore we don't know how to set the threshold.
+
+Because 0 or 1 define as threshold.
+
+What we can keep disruption of lyrics anyway.
+
+And try to find or keep some order too short.
+
+Therefore. For Non-decision.
+
+For nine days in case. I can say.
+
+The probability I keep the right side the way it is, but write it the way we like.
+
+If we write for non Bayesian for classical statistic.
+
+Each one. Over here x equals x.
+
+Bring me half. H zero.
+
+This should be bigger than the threshold and that threshold.
+
+They usually show it bit. Sorry.
+
+Call these symbols I. To for here.
+
+The eggs that are observed. Want to know how likely?
+
+Each one is two for that. Or how logically H0 was true.
+
+If this value, the left side value is peak that probability.
+
+If this probability is a peak means that data, we are seen.
+
+Um. It's better explained if we assume each one be true.
+
+And we can calculate probability and compare it with threshold.
+
+Then make decision. We usually choose threshold by affixing value by having a fixed seeing a fixed number.
+
+Therefore, we need to have one fixed probability of error and.
+
+I want my error off one particular time to be a kitten number always.
+
+So for example, I have fixed value for alpha.
+
+Therefore, based on the alpha, I can find where thresholds should be, where the thresholds should be.
+
+And then I can find better. That's the whole idea.
+
+Because I don't know, Zoe. I don't know the threshold, but I can always have a fix after one of the error.
+
+Me a face value. Then I can base on that fixed value.
+
+I can find the threshold, and then I can find better daughter.
+
+That's the. That's the way we usually solve it.
+
+Or we look at it. Okay. Also, uh.
+
+I can write this for um continuous variable as this formula.
+
+Or continuous? I can't say.
+
+F. Thanks. H one.
+
+F x x. H0 b b at ten psi.
+
+These are the same. Because I can write this in a simple word.
+
+Uh, x is the probability of x x and one over property of x.
+
+X. H zero. Do you have that I.
+
+But usually, as I said, we want that fix. False rejection.
+
+Property offer, for example. Therefore we always want.
+
+To whom a fix.
+
+False. Rejection.
+
+Probability. Author, for example.
+
+Alpha is 0.055%.
+
+Then. Choose.
+
+Sigh the threshold. So.
+
+That the probability of reject h zero.
+
+H zero will be alpha.
+
+And as you remember, the graph in a previous page is the same graph.
+
+Also for this one is sort of all based on that graph.
+
+Then you have Zile. It means you have divided points.
+
+If you are wanted right here a little bit.
+
+And in this case this is X.
+
+You find your Z. For example, this is your desired threshold and whatever value is this side.
+
+That will be better and all the value.
+
+The other side. That will be also.
+
+And also this h zero. This is h y.
+
+If we move to Richmond? Maybe. Beta will be zero and also will be bigger, as I said, and is better zero.
+
+Um, in a maximum version of Beto is zero, then, uh, the offer can be maximum amount.
+
+The offer can be won or otherwise. Therefore.
+
+In this case, likelihood ratio test will give you the best possible way to trade off between alpha and beta for given alpha.
+
+It will minimize property error for beta, and we can decrease alpha and beta at the same time.
+
+Let's look at an example. We're going to test on normal mean and see how does it work.
+
+Test on um normal.
+
+Mean. If we have two normal distribution with different mean under each one having mean zero, therefore, and also and under zero having.
+
+Um. Mean one. Therefore, I can say for.
+
+In. Data points.
+
+Wait. Having issue zero for.
+
+IXI, then distribution is normal, which zero one and one IXI per distribution is normal.
+
+Let one one and you know that the first value is stand for mu and the second value stands for sigma two mu.
+
+Uh is mean. Um sigma two is variance.
+
+Therefore, in this case, as I said, we have two normal distribution with different means.
+
+One of them mean zero and the other one mean one.
+
+Um, we have h zero for one and h one rather than one.
+
+My question is which one is true? Which one is true?
+
+And in other word. The mean of this one is zero.
+
+And. To me now.
+
+This one is one. To answer this, we need to work with likelihood ratio test and refine refine the rejection region.
+
+Therefore, based on that likelihood um ratio test.
+
+Therefore, like. We could.
+
+Ratio tests. To find.
+
+Rejection region.
+
+We use the same formula that I put in a previous page, and we substitute to that formula based on this different distribution that we have.
+
+Therefore. I am going to use that formula.
+
+And if you remember, the formula was um, x.
+
+Probability of x. X h1 one.
+
+Over the probability of h zero.
+
+Bigger than sorry. Also, I want to remind you that general formula for normal distribution PDF is this for let's remind you, uh, formula.
+
+For normal. Distribution.
+
+PDF. Wait. NS mu and Sigma two is this.
+
+Therefore, I only need to substitute whatever I have for Mu and Sigma two in this formula.
+
+Then I'll get that by knowing all this information so far.
+
+I'm going to solve that and find the answer. Therefore, the answer will be this for this question.
+
+So we'll be. I'm substance that effects one over.
+
+Radical to try because I need to find first for each one and each one.
+
+Mu and Sigma two both are one.
+
+Therefore, if you substitute, you will end up to this.
+
+E to the power of negative sigma. Because we have a data, we have a in data.
+
+I need to find out for all the variables in my data set.
+
+That's the reason I use sigma. And that's the reason I put x I.
+
+Therefore x I minus mu and is one for h1.
+
+And that would be over two because sigma two is one.
+
+And now the same thing for H0 one over to radical to pi.
+
+To the power of an. Times e to the power of negative signal I.
+
+X. Eye to the power of two over two.
+
+This should be bigger than threshold.
+
+Zuck. Hmhm.
+
+The only thing I want mention. If this is not, probability is better.
+
+I put ethics here because.
+
+Data points are continuous and when working with density effects, and this is effects.
+
+Okay. Now we need to simplify that.
+
+Green value. Green color value. Simplify.
+
+To use. Um we need to simplify it by using algebra.
+
+And then. If you were to step steps in algebra and simplify this formula, you will end up to such a thing.
+
+You will end up to sick mom. I.
+
+If psi. But then XII.
+
+But because you simplify, you get rid of some stuff and somebody you can't stand the other side.
+
+Your Zoe will change a little bit into going to be Zoe Prime.
+
+This is a statistic. This term called this is a statistic term.
+
+And you reject if. So let's put this here and rechecked.
+
+H zero. If you have this.
+
+If you end up with such a bad you know, the problem is you need to find the Z Prime.
+
+And to find the Z prime you assume that you have of.
+
+Therefore you are saying, as I told you.
+
+Before we always work is based on a constant value.
+
+Add that or fix value for one of or relative of one of the probability, uh, of or better in this case, mostly for alpha.
+
+Therefore, you already have the probability of.
+
+Sigma I from one to n x.
+
+I figured that Cy. For H0 that the annual probability of error would be of.
+
+If you have that probability of error alpha as a value, then you can find the threshold and would like to choose threshold.
+
+That probability of incorrect decision when h zero is not true, the false rejection be equal to alpha.
+
+For example, usually one that will be 5%.
+
+Then um, you can use that normal tables to find the value.
+
+This is your. You will end up to such a thing.
+
+Sigma x, I will have a normal distribution and you have the values the probability of alpha you go to that.
+
+Uh, tables that I put a teen two session ago on a canvas, and you find whatever the value is that offer.
+
+And based on that, you will find that threshold.
+
+The value of xij in this case will be the I promise.
+
+And you find the threshold in this case therefore.
+
+That's the way you should do it. Uh, a little bit, um, of writing the formula.
+
+But at the end, when you simplify it, it will be easy.
+
+This is the way for. And then you have reverted to normal mean.
+
+Let's look for normal values and see what will happen for normal values.
+
+This is test on normal.
+
+Various. Therefore again here for.
+
+And data points. You have.
+
+H zero. To be IXI for distribution of N01.
+
+Um, you have h one. X I.
+
+With normal distribution of zero four.
+
+Therefore, in this case again you know the first divisors mu.
+
+The second value is variance sigma two.
+
+Two normal distribution with the same mean.
+
+Um. With the same mean zero in this case, but, um, different values.
+
+Okay. How you should solve such a problem.
+
+You need to use a likelihood ratio test. Uh, based on that rejection region.
+
+Therefore, I'm going based on the formula that I had in previous I wrote in previous page.
+
+Both formula overwrite only the likelihood formula again here, but already I wrote the same formula for normal distribution for f in previous page.
+
+Use the same one and substitute and you need you will end up.
+
+To such a formula. One over two.
+
+Radical two point. To the power of in.
+
+Times e to the power of negative sigma I.
+
+Excite to the power of two over us will be two times for the variance,
+
+and here one over radical to apply to the power of n times e to the power of negative sigma.
+
+I. Excited to have two more.
+
+Two. This should be bigger than sorry.
+
+Again, you need to use algebra. And, uh, you may take some logs here, logarithm here.
+
+And then you will end up with the answer as this.
+
+You will end up this time to answer of sigma I x I to the power of two bigger than side prime z prime.
+
+Because then you simplify. You divide probably both such a constant and then do your z will change to side prime and this will be a reject.
+
+It's zero. If you end up to such a teenage.
+
+No. Again we need to find so prime a threshold.
+
+And for that, as we, as I said before, we again will stick with one fixed value for alpha.
+
+If you do that, then I can say the probability of I from one to n.
+
+For x, y to the power of to be again so prime for.
+
+H0 und this is awful.
+
+Therefore, in another verse here again.
+
+Again, I have the normal distribution, but this time this is sigma x I to the power of two, and I have the value for all four.
+
+And I will go to the specific tables under.
+
+This will be um. In this case, I have the distribution of sigma r to the power of two,
+
+and there is a specific table for then also called the derived distribution tables.
+
+And you can go there and find plots.
+
+Sorry prime but you usually.
+
+1095 of distribution defined psi prime.
+
+In this case, because we give of only 5% error, 5% different kind of the same way that the same steps which we did for the previous one.
+
+We should do this for this one as well. But the only difference here we have sigma exports the power of two.
+
+And we have we need to grab the value of z prime from tables again from the tables.
+
+You know, not always is this much easy because so far we said.
+
+Well, we have this probability. We assume these probabilities, right.
+
+If it's not right, then the other probability that alternative property is right.
+
+Right. But not always. We have one alternative probability.
+
+Maybe some cases. We have so many alternative cases.
+
+Therefore we define. Composite.
+
+Hypothesis. In this case.
+
+Give you an example. If. You get if you got as if are 172/5.
+
+In an equal 1000 tosses.
+
+I want to know. Is the coin fair?
+
+I'm sure you know the meaning of having a coin.
+
+A fair coin means the probability of getting hit.
+
+The same probability of getting tail half in half.
+
+No. If I end up to such an acid as 472 heads in 1000 tosses, is my coin fair?
+
+Well, I will define two cases.
+
+I define each zero. As the probability of half.
+
+What is fair versus. It's one that poverty is not half.
+
+Therefore, here alternative hypothesis is not only one specific case.
+
+It consists of many cases.
+
+P can be. 0.6 can be 0.5.
+
+Can be 0.4. Can be 0.32.
+
+Any value. In this case, you want to know if the value of 472 head hats is possible under.
+
+Probability of half or will be lucky outlier.
+
+If it looks like outliers under that case of the probability of half hour rejected and I accept the alternative one.
+
+What does it mean then I say to be outlier.
+
+Or not. Um. And to know that you need to take, um, data first, take your data, and then try to convert your data to, uh,
+
+numbers instead of head and tail, write them as a numbers, single numbers, and then pick one dimensional or scale summary.
+
+In this case, um, it is the number of hit.
+
+Then you ask if this is outlier.
+
+Um, you say if my coin is fair or accept to see an over two heads.
+
+If number of see is far from that accepted number of heads, then it is outlier therefore.
+
+You need to pick a.
+
+Statistic. For example.
+
+Since then. Peak.
+
+Shape. Of. Rejection.
+
+Reason for.
+
+It's minus in order to be here then.
+
+So that in two is.
+
+Accepted number of hits in this case. Therefore.
+
+Also, you need to choose after that.
+
+Um. Level.
+
+For example, you need to choose a value for also 0.055%.
+
+If it appear in a region of 5% or less, then it is an outlier.
+
+Right. And also xij, um, is our threshold here.
+
+And we should choose zar at that threshold. Therefore.
+
+We need to peak. Critical value xij, so that.
+
+The probability of reject H0.
+
+H0 is alpha. Then we can go through all these steps and find the value and, um, see if it's rejected or not.
+
+Rejected. Um.
+
+Let's look at. Am.
+
+Let's look at this bit a little more details here.
+
+Okay. Since in this case is is number of heads.
+
+Therefore. Is following a binomial distribution here.
+
+The. Therefore in this case. Is is 472 and is 1000 tosses.
+
+And I'm going to have Mu is an over two.
+
+That will be 1000 over two would be 500.
+
+No, because I have binomial distribution.
+
+My sigma will be, uh, in other words, here.
+
+Um. Um, I can also say and is equal.
+
+To me. You don't find me or here or.
+
+Now for Sigma um. I can say binomial distribution and p.
+
+And then one minus P, if you remember in this case would be.
+
+1000. The probability is have to be had and also not be hit, but will be half.
+
+This will be about 15.81.
+
+Now uh using normal and write the probability.
+
+Oh sorry. I can write the probability of this s minus.
+
+500. 0.985.
+
+No, I go to you, uh, to get, uh, Z table, and we want 95% of a normal distribution from the Z table.
+
+Therefore, in my z table to z smaller than z is going to be 0.95 the total area.
+
+In two tales is going to be.
+
+This is a normal distribution. The total area of two tails will be, um, one.
+
+-0.95. That is going to be 0.05.
+
+And then divide it to two. To find for one tale.
+
+That's the value for each tale. And.
+
+I'm looking for the right side. In a right side?
+
+Um, if I go to Z tables, I will find.
+
+The value that lets me write these is this.
+
+The probability of Z smaller than C will be one -0.0 25.
+
+That is going to be 0.975.
+
+No. Insightful. You are going to find the Z as 1.96 for this probability.
+
+What this problem was. Therefore, in general I can say the probability of Z.
+
+Between -1.96 to positive 1.96 is going to be 0.95 because it's going to be between this range.
+
+So. Um.
+
+In another world 1.96 standard deviation from the mean.
+
+I can go 1.96 to the right or to left.
+
+Therefore, Sigma uh, already I have Sigma 15.81.
+
+And in this case my x will be 1.96 times sigma.
+
+That's 1.96 times 15.81.
+
+That will be 30.99.
+
+Almost 31. Therefore I can say the property of S minus five hundredths.
+
+Is converting smaller than or equal to 21, and this will be almost 0.95.
+
+In other words. If I make this simple, I can say the probability 500 minus to one.
+
+To 500 plus 31.
+
+That is the probability of 169.
+
+Croatia 521. This is almost 0.95.
+
+Therefore it's saying in 1000 for a coin flip, except expect.
+
+You expect about 469 to 531.
+
+It's. Therefore.
+
+The value. It's in this range and you will accept that h zero and it is fair.
+
+As you can see, you need to use Z tables to find out you command.
+
+That's it guys. This example.
+

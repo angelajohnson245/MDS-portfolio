@@ -1,0 +1,1857 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Here we go. Hello, everybody. So I wanted to give, um, some information about the project.
+
+And in fact, not only am I going to give some sort of general information.
+
+I am also going to be basically doing, um, the project, um, in, in front of you.
+
+Now, the project's not identical for everybody. And you couldn't just, like, redo exactly what I'm doing for yours.
+
+Um, but I did want to show kind of like, what the expectations are.
+
+And, uh, what what exactly I'm looking for.
+
+Um, so, first of all, let me go ahead and open up a whiteboard.
+
+There we go.
+
+So for the, uh, project, um, the if you look at the syllabus, the syllabus, uh, says that there is, uh, like a project proposal and all that.
+
+I've decided to kind of scale that back a bit. Um, by original intention was there would be a, uh, project proposal and then, uh,
+
+a separate like handoff where I more or less say like, oh, yeah, that's a good proposal.
+
+Um, I've decided that that was actually. Adding more work to this without any real benefit.
+
+Um, and so what I've decided to do is for the project, um, you can divide this up into different parts.
+
+Um, first, for the project, you have to, um, select a data set to work with exactly what that data set is.
+
+Doesn't particularly matter as long as you are able to hand me the data set or give me a link to the data set.
+
+Um, if it's some sort of. Proprietary information.
+
+Um. I won't use this for anything other than the course, but I can understand that there would be issues there.
+
+Um, basically, I need to be able to see that you're actually running what you're, uh,
+
+going to be running, which we'll get to that, that, um, exactly what the data set is.
+
+I don't particularly care.
+
+And the other part of this that's going to maybe sound a little bit weird is that the data set does even have to be a real data set.
+
+In fact, for, um, a number of the assignments, um, I've been showing example data that for the most part, I'm just making up numbers for that.
+
+For our purposes, that's actually perfectly fine.
+
+And the reason why that's perfectly fine for our purposes is it's still going to be the exact same skill that you're testing,
+
+uh, for a real data set versus a fake data set.
+
+Um, it's just that the take home points of the analysis are going to be different.
+
+Like, if you have a fake data set, then it's like, well, the take home point is really just like,
+
+well, the data shows these trends, but the data is made up. Um, whereas for a real data set, you could then use that for some other decisions.
+
+But all of those decisions would be beyond this course anyway. So it's perfectly fine if it's fake.
+
+Um, the only real restriction I have.
+
+Is that the data set itself should consist of at least 100 rows or 100 data points.
+
+Um, most anything you find is going to be well above that threshold.
+
+Um, the reason for putting that threshold there is if you start dealing with, like,
+
+I was looking for a whole bunch of different data sets for this, and I found one that had like ten entries in it.
+
+You can't really do that much with only ten entries.
+
+Um, and especially given that part of the reason for this project is they have to use Python and use these tools to do automation.
+
+It's hard to justify using some of these tools if your data sets real tiny.
+
+So first part of this project is just selecting a data set from there.
+
+The second part of the project is um.
+
+You have to form at least three hypotheses.
+
+Um, about the data.
+
+Um, exactly what this looks like. I'm going to speak in very abstract terms right now.
+
+Um, I will be very specific, um, when we, uh.
+
+Because I will show me going through and running through this for a real data set.
+
+What I mean by a hypothesis about the data is more or less you just kind of look at it and identify things that may or may not be trends.
+
+Um. Uh.
+
+So for example, um, one of the, um, in fact, I have, uh, some canned example projects, uh, that I'm planning to, uh, to distribute.
+
+Um, one of the canned examples I have is a data set that shows sales information over, um, cars over time.
+
+And one of the, um, hypotheses that's in there is that the color of the car doesn't have a huge impact on the number of sales.
+
+Or phrased a different way, like, say, the number of white, black, red, green.
+
+I don't know, name all the colors there. Um, the number of sales of those cars is roughly even.
+
+Um, now, is that true?
+
+I don't know.
+
+Um, but the point is, it's just something that given that particular data or given your data set, this is something that you could check in the data.
+
+Um, my recommendation with this, I'll call it like 2.5 is, um, before you,
+
+this is as you're looking at the data, but before you do the analysis of the data,
+
+before you try to actually throw this into Python and do anything, um,
+
+determine how you demonstrate that hypothesis or how you'd, um, confirm or refute the hypothesis.
+
+Um. And basically this is determining what kind of analysis do you need?
+
+Um, to do that. Uh.
+
+This tells you more or less what you're going to have to write like this says what kind of analysis you're going to have to do.
+
+Um. The other constraint I'm going to say.
+
+At least two of your hypotheses. Need a, uh, matplotlib plot.
+
+To back them up. So basically, um.
+
+So for example using the car example.
+
+A way to, uh, demonstrate that hypothesis about, um, the different the colors of the car is not having that big of an impact on, uh, the sales.
+
+Uh, um, the, uh.
+
+A plot showing a bar graph of the sales of car by color.
+
+Um, would demonstrate that very well.
+
+Um, in fact, I'm speaking in hypotheticals right now for me, just.
+
+Load that up. But I promise I will run through this.
+
+And like, how did I actually get this and all that? Um, at least with a different data set.
+
+Um, so for example. Okay, I have a plot here that's here's the different car colors.
+
+Um, here's the sales. And if you look really closely, there are slight differences in these bars.
+
+It's not totally flat. But what this is demonstrating is that in this data set, um, it's roughly the same, uh, number of sales for everything.
+
+Or at least for everything by color. Um.
+
+And the intention here. With requiring these plots is just to get comfortable with matplotlib.
+
+Um. The assignment that covers matplotlib showed histograms, um, and scatter plots.
+
+Honestly, for those those two kinds of graphs are going to get you pretty far.
+
+But if you are curious, you could look at the examples for matplotlib online.
+
+Um, and there's all sorts of other different kinds of plots you could do.
+
+Um, I'm in fact going to run through some things here.
+
+Um, but we'll, we'll get there.
+
+Um, from there, once you have some hypotheses and you kind of reason about what you would need to demonstrate those hypotheses, um, as well.
+
+And again, two of them, at least two need to be based on.
+
+Here's a plot that shows this data. From there it's actually do the analysis.
+
+Um, basically from that point. Okay.
+
+Take that data set. Um, do the analysis.
+
+And then for each one of these hypotheses, do whatever thing it is that you said that you were going to do.
+
+Um. And once you have that data, once you have those plots.
+
+Um. Uh, give some sort of, um, explanation.
+
+Of how that data, um, or how that plot.
+
+Um, I'll say analysis output. Um confirms.
+
+Refutes or otherwise.
+
+Um. I'll say or does nothing with the hypothesis.
+
+Um, so the data that you have might very clearly back whatever hypothesis you had.
+
+Um, from the chart I showed before, the sales by color didn't change much.
+
+So if my hypothesis is the color doesn't have much impact, um, on the sales numbers, then that would, um, confirm my hypothesis.
+
+Um, if, however, my hypothesis had been like, oh, red cars sell more, then the data would be showing like a bunch of flat lines.
+
+In fact, just to show this, because I'm like, realize I'm using my hands to demonstrate something that I have a picture for.
+
+Um, so if my hypothesis had been they type, the color of the car doesn't have a huge impact on sales.
+
+This plot very clearly demonstrates that if, however, my hypothesis had been like red cars, um, sell more than any other color.
+
+Well, this data refutes that hypothesis. And for our purposes here, whether the hypothesis is confirmed or refuted, I don't care.
+
+Um, it's more about your reasoning of has it been confirmed or refuted?
+
+Um, one other thing I'll show is that, um, depending on the analysis you do in the data you get, um, you might not be able to do either.
+
+Um, the results may be inconclusive or the results might indicate some other issue is happening.
+
+Um, so for example, um, I said, oh, yeah, I don't really care if you use fake data or not.
+
+Um, I wanted to show I, I did find a particular data set that, um, the explanation of the data set was a little bit murky.
+
+Um, but it's supposed to be a housing data set.
+
+A global housing data set, um, that shows different properties, how large they are in terms of square footage,
+
+what kind of, uh, property it is, what city it's in, and it's super rich in terms of the information that's in there.
+
+But when I looked at like, okay, so how where how did you get this data?
+
+It just said like the most explanation it gave is they're from realistic distributions.
+
+And I'm like, that sounds a lot like saying this is fake data.
+
+And sure enough, when I went to analyze this, um, one of the things I had, uh,
+
+1 or 1 of my hypotheses was that the price was positively correlated with a property size.
+
+That is, as the, um, property size increases, so does the price.
+
+And I did this with a scatter plot. And you can look at the results of the scatter plot.
+
+And it's like, well, wait a minute. Yeah. Yeah, I guess it's positively correlated.
+
+There's a lot of lines in here, but boy, those lines are perfect.
+
+And this pretty clearly demonstrates that.
+
+Yeah, no, this data is fake. Um, and not it's not even a particularly good fake.
+
+Um, because you would see, you would expect to see like, yeah,
+
+there might be a positive trend, but in this case it's like, oh, no, this is way too perfect.
+
+Um, I also did another scatter plot of looking at, um, does the price correlate with the number of rooms?
+
+And this is this super wonky thing. Uh, that is a scatter plot.
+
+It's not a bar graph. Um, and so.
+
+Okay. That looks bizarre. And then, um, the last one I did is that depending on the type of property that influences the price,
+
+because we this had properties anywhere from studios to, um, independent houses, um, and.
+
+Nope, they're all pretty much the same price, uh, which you would not expect a studio apartment to fetch on average,
+
+the same price as, say, a dedicated separate property.
+
+Um, so this was a case where I came in with hypotheses.
+
+I did the analysis necessary to test the hypothesis, but the data that I got back was so weird.
+
+Or the analysis was so. It was so weird that I can't really confirm or refute that hypothesis.
+
+All I could say is, no, this data is messed up. And for our purposes, that's totally fine.
+
+Um, that, in fact, is kind of an interesting result in and of itself.
+
+It's like, oops, turns out this data is fake. Um, and so basically, as long as you're running through and, uh, let me go back to the whiteboard.
+
+So as long as you are selecting some data set, you come up with these hypotheses.
+
+You do the analysis necessary to check the hypothesis.
+
+Um, two at least two of the analyzes, um, result in a plot, um, to, uh, to can demonstrate your hypothesis.
+
+And then you have some explanation of, like, what that analysis result shows or like what that plot is showing.
+
+Um, I am, uh, perfectly fine with this.
+
+Um, I will also say I will hand out, um, uh, a few of these, uh, myself, I realized I did share, uh, part of those.
+
+Yeah. Um, I guess I'm okay with that. Um, I did share part of those.
+
+Um, but what I'm going to do here is I'm actually going to do the project.
+
+Uh, so, in fact, just to be clear, um, because I know how open ended this is, and I know that not everyone is coming from like,
+
+a lot of people are coming in with just no background at all in data science, no programing background.
+
+And I realize how intimidating this can sound. Um, if you're coming from that background, for that reason, I, um, me saying that like, oh,
+
+I'm already giving some stuff to be clear of what I'm giving is there's I'm going to give,
+
+uh, handful of links to data sets, and basically I'm going to have the hypotheses formed for you.
+
+And you can also take one of those data sets and pick a different set of hypotheses.
+
+And again, you don't have to pick one of those data sets at all. Um, this is intended to kind of like help, uh,
+
+for those of you who don't have a strong background in these things to kind of help give you a jumpstart on this.
+
+Um, whereas those of you who do have more of a background, or maybe you really do want to get out of your comfort zone,
+
+then yeah, go ahead, explore around, um, find some stuff out.
+
+The other thing I'll say is exactly how you do this analysis.
+
+Basically, as long as you're using Python. I don't care how you get the result.
+
+Um, the, um.
+
+I can in fact say the last three weeks of the course get into numpy.
+
+Um, we did we did a little bit of matplotlib, uh, matplotlib, numpy and pandas.
+
+Well, you're going to have to use matplotlib for the, um, the plots.
+
+And in fact that's why we, I tried to structure it that we did matplotlib first.
+
+And the reason why was because the bare minimum would require a plot.
+
+It was like, okay, you've actually seen plots before.
+
+Now, admittedly, um, when it comes to numpy and especially pandas, I realize that that is in later of course material.
+
+I am planning to make that material. Uh, like I'm going to open it early so you can go see it, uh, sooner rather than later.
+
+Um, you do not have to use that for the project.
+
+Um, you can totally just have a data set that you read yourself using.
+
+Just normal folio. Read it line by line.
+
+Um, and then for whatever analysis you need to do, you manually, um, do that over the, uh, data set and then do everything you need for all the plots.
+
+And I can tell you that if you do it that way. Um.
+
+I'd expect that for each hypothesis, you're probably looking at writing somewhere between 10 and 20 lines of Python for each hypothesis.
+
+Um, depending on how you structure your code, you might be able to reuse some of it.
+
+Like you could potentially check all three hypotheses at once and like have code that's intermixed,
+
+that does the analysis for all three of them at once.
+
+Um, but I would expect there to be like code that's like, oh, you have to open the file.
+
+You have to have a loop. Um, the loop has to read in the data as a string.
+
+Um, and then we I realize we didn't really cover it, but you would have to then figure out how do we extract the actual data out of the strings.
+
+Um, which for where we are in the course, that's something that I could I could give a little bit of help on that if you needed it.
+
+Um. But, uh, it should be at the point where you can start to Google around.
+
+And, um, particularly if you look at the textbooks the textbooks do have.
+
+The all the readings on the textbook collectively cover how to do all this.
+
+All that said, um, if you do opt to use pandas for this or numpy.
+
+In fact, I'm kind of merging the two in my head. I can say this pandas will make your life so much easier when it comes to this project.
+
+Um, the.
+
+Pandas gives you a lot of functionality out of the box.
+
+And I can say that for. Um, I've, I've gone through and I actually did four projects with this this morning.
+
+Um, and I fully apologize. I had planned to get this out yesterday, and, um, I'm behind.
+
+Um, I can say in almost every single case, doing, uh, there was basically one, one line to import pandas.
+
+There was one line to read in the data, and then each hypothesis was one.
+
+Generally only one line in pandas. Um, like using pandas.
+
+Um, so you can do a lot of work with pandas.
+
+Um, so it might actually be worth going ahead first.
+
+Looking at later, of course, material with pandas and then going back to the project, because it will make your life a whole lot easier.
+
+Um, and I in fact will do that, um, on this video.
+
+Um, in fact, with that, um, what I'm going to do is I'm going to copy all this.
+
+Make sure I have that saved. And now what I'm going to do is I'm going to basically do this project, um, on camera from scratch.
+
+Um, and I can say I'm truly doing it live.
+
+Um, I intentionally wanted to put myself in a scenario where I didn't, like, know what the results were going to be ahead of time.
+
+I didn't know what the data set was going to be ahead of time, because if I did that,
+
+that's not giving you an accurate portrayal of like how to go about this.
+
+Um, because that it's like, oh, there's secret knowledge that I have.
+
+Um, so all I have now is the same knowledge that you have with here's the steps of the project.
+
+Go. And. I'm, uh, going to do this on the heart mode,
+
+and that I'm not going to pick an existing project because that or the existing data sets that are up there with the existing hypotheses,
+
+because I've already gone through those. Um, I want to pick something from scratch.
+
+So towards that end, um, towards picking something from scratch.
+
+Um, where I'm going to go is.
+
+Uh. Kaggle. So Kaggle is, um.
+
+This website you can register for free.
+
+Um, but basically this is a, uh, site that has all sorts of, um, data sets available.
+
+Now, one caveat I will say is that, yeah, there's all these data sets.
+
+They're freely available. And I click data sets over here. And so there's a lot of stuff in here.
+
+It's like oh trending data sets of just okay. So let me see.
+
+Just all the trending um, and yeah there's a lot of stuff in here.
+
+Um, not every data set is going to be, uh.
+
+In fact, many of these data sets I found are fake. Um, but again, for our purposes, that's perfectly fine.
+
+Um, so what I'm going to do. Oh, this is very meta data science job posting with salaries.
+
+Uh, I'm just looking through the data sets, and this one jumped out at me.
+
+Just because it is data science. In fact, just scanning through this, I can tell you that this is probably at least somewhat fake.
+
+And the reason I say that is because the use of emojis for the columns that makes me feel like that, and lemon, touch this.
+
+Um, and if they're using an LM to figure out that information, then they're probably willing to use it, um, to make data on it.
+
+Um, but I don't know for sure. Um, it says it contains data science job postings with salary information collecting process 2025.
+
+But that doesn't tell me where they actually pulled the data from.
+
+Uh, which makes me think that this is probably fake. Um, but that's good enough for our purposes.
+
+Um, so let's see, looking at here, there's all these columns.
+
+In fact, this is part of the description that this person provided.
+
+Um, I'm actually going to scroll down here, um, for this information.
+
+Um, and the reason I'm scrolling down past that is because not everybody describes this.
+
+But if you are taking a data set from Kaggle, this table here shows what the data actually is.
+
+And so looking at this, it's like, okay, there's a job title.
+
+Um, where okay. Data scientists and machine learning engineer.
+
+Um, in fact, just to read this, this is showing, like common values that are in here.
+
+Um, and so 91% of the entries are data science, 8% are machine learning.
+
+Um, other there's apparently eight other entries, uh, or eight other.
+
+Yeah. Uh, that count for 1%, uh, seniority level status.
+
+Uh, um. Uh, what company they're coming from?
+
+Job locations, post state. Um, I realize how detailed this is.
+
+Makes it sound like maybe this is real, and maybe it could be. I don't know, but there's not enough information to.
+
+Basically, what I was looking for is enough information that I. If I wanted to, I could replicate the data myself.
+
+And there wasn't, uh, um. Which, if you're making your own data set, it's strange not to give enough information for someone to do that.
+
+Um. In any event, uh, let's see, we have company size, and this is only showing me ten of 13 columns.
+
+I want to see all columns. So I'm going to hit select all there.
+
+Now it's showing me all columns. And now yeah salary.
+
+That's the one I wanted. Um. Oh.
+
+And the salary looks like these are strings.
+
+Uh. That's annoying. Um.
+
+I really want numbers. And know I could take these and convert them into numbers.
+
+Um, maybe I'll do that. Oh, that's going to be a harder one to do.
+
+Yeah, I'm just deciding. Yeah, I'll try it out.
+
+Whatever. Um. Well, even that I say that.
+
+So, in fact, to give a sense of, like what I'm looking at right now, I'm just looking at the data to see what's in here.
+
+Um, and, like, what sort of hypotheses I could form about this.
+
+So this says, okay, so there is the company size, number of employees in the company.
+
+Oh, okay. Here's a fun thing. Looking at the data for company size, you can see that, um.
+
+Oh, I forgot what currency that is. Is that pounds? Um, no, it shouldn't be pounds.
+
+Oh, man, this is going to bother me. What currency is that? Euros.
+
+I should have known that. Um. So for company size, there is an entry in here that has, uh, euros in it.
+
+Like the mark for euros before that. Um, additionally, I can see that some of these entries have commas and some have periods.
+
+Um, and I can tell you that this looks like a dollar amount that doesn't look like a size.
+
+Um. And so what this is telling me is that this data set is going to require some cleaning in order to, uh, work with this.
+
+Um, now, cleaning is actually the very last assignment.
+
+Uh, covers cleaning a bit. And at the very least, the company size is going to have to be a number.
+
+So I would like to strip out anything that's not a number in this, uh, column.
+
+Um, I'd also like to, uh, reduce these numbers down to a single number instead of a range.
+
+Um, because I can't really compare ranges very easily.
+
+Um, if I were to use these columns in an analysis.
+
+Anyway, um. If you wanted to do data cleaning as part of the project, that's perfectly fine.
+
+You can do that. Um, however, I'm going to say that this data set is probably a little bit much.
+
+This is more work than I'm expecting you to need to do.
+
+Um, so I'm actually going to just say, no, I don't like that data set, and I'm going to go back.
+
+Um. You are welcome to do that.
+
+You don't like I said, this doesn't have to be, um.
+
+It's the hardest thing that you ever do. Um. And I, as I'm saying that out loud, I selected another, and I started looking at it.
+
+Let me just kind of, like, get a sense of why I jumped to that earthquake alert prediction data set.
+
+I like disasters, but they interest me. Um, not in a like I like to watch the world burn kind of way, but I like my.
+
+My research is in software testing. I study system failure, uh, failures of systems and disasters.
+
+It's more man made disasters that I'm interested in. But, um, for anything, uh, like that, it just tends to be, uh, something that I'm drawn to.
+
+Um, whereas maybe you looked at this and you're like, ooh, coffee sales.
+
+And then I'm just like, oh, earthquakes. Um, but, uh, I'm just open and open this up.
+
+Uh, and I'm taking a look at it.
+
+So just to show this, like, going in detail, something I said with the other data set is there had been a pretty lengthy description,
+
+but this one does not have a lengthy description on it. Um, let's see.
+
+This file contains pre-processed earthquake data set designed for research and machine learning applications.
+
+So pre-processed. Meaning somebody already did the cleaning on it.
+
+Um, it says 1300 structured records with key seismic features.
+
+Um. I wish there had been more information about where the data actually came from.
+
+Um, maybe this is fake. Maybe not. I don't know.
+
+Um, it makes me. It gives me not a good feeling about that.
+
+But for our purposes, it doesn't have to be real. Um.
+
+Now looking at this data, I am not an expert in the area, so I don't really know what these columns mean.
+
+Uh, maximum reported intensity. I'm sure there's realistic meanings behind this.
+
+Um, this is something that if I really wanted to dive into it, you could probably figure it out.
+
+But again, that's more work than you need to do. So I'm gonna take that away.
+
+Let's look at coffee sales. Um. So let's see.
+
+Coffee sales. This is a data set that.
+
+There is basically no description for that. Um, it looks like there at least are a good number of rows.
+
+There's in fact ten of 11 columns. I want to see everything. Um, and so what this is showing is.
+
+Uh. Oh, yeah.
+
+That's fake. That's super fake.
+
+Uh, this is so fake that I am actually going to not even bother because I can just look at this.
+
+It's like number of money. Like, that's not really how that works.
+
+And you see 38.7 keeps popping up and it's for different items.
+
+And also if you're paying $38 for a latte I the.
+
+Yeah I know. Um, so maybe not this one either.
+
+Um, and that's one. That was a case where it's like, okay, it is, uh, fake data, but it's like in that case, it's like, not even good fake data.
+
+Uh, salary data, uh, uh, salaries across different industries.
+
+Let's look at this. Okay. We have age of the employee.
+
+Education level, job title.
+
+Um, for different kinds of jobs, there's six columns total.
+
+There's. Looks like a decent number of rows.
+
+I'm not exactly sure how many, but we'll figure that out a bit.
+
+Um, years of experience and salary. Okay, so this one.
+
+Now, these are nice numbers that I'm seeing. These are nice numbers here.
+
+There's some job titles. It looks like. Oh, yeah. There's a ton of rose in here.
+
+Um. Education level.
+
+Okay. Okay, you know what? I'm gonna go forward with this one. Um, so we have salary data.
+
+Um, and so, in fact, me choosing go forward with this.
+
+It's basically, this data is pretty straight forward with what it is.
+
+Now, admittedly, in fact, maybe I jumped the gun there a little quick.
+
+Um, I need hypotheses, and I need to come up with three different hypotheses for this.
+
+Um, one hypothesis is that, uh, there is a positive correlation between age and salary.
+
+In fact, I'm going to write this down. Um, basically, the older you are, it tends to be the case that you make more money.
+
+Um, my reasoning for that is that that means you.
+
+Uh, if someone is younger, they've probably not been in the field as long,
+
+and therefore they're more likely to be and more like an entry level position.
+
+And therefore they, um, aren't making as much money.
+
+Is that true? I don't know, but it is something that we can at least use this data to figure it out.
+
+Um, towards figuring that out. Um, I want to plan out what exactly it is I want to show here.
+
+Um, one way I could do that is with a scatter plot.
+
+Um. And have the age on the x axis and salary, um, is um, on the y axis.
+
+And if you have a scatter plot, if there is a positive correlation with this,
+
+you should see kind of a pattern in the dots where they generally go up and to the right of the graph.
+
+Um, so that that's one hypothesis out here.
+
+Um. Another hypothesis.
+
+Um. Well, okay.
+
+We have gender information. Uh, the gender gap is a very real thing in many, many different fields.
+
+And sure, let's see if that applies to this data set.
+
+Um, I would be willing to bet, um, that.
+
+Due to a variety of reasons which are primarily sexist in nature and have to do with institutional sexism,
+
+um, that um males on average make more than females.
+
+Um. In terms of how to show that that can just be a simple bar graph of averages.
+
+Uh, it is unfortunate. And how many fields you see that happening?
+
+Uh, the another hypothesis.
+
+Well, looking at job titles, there's a lot of different job titles here.
+
+A lot of different education levels to actually education levels. Looks like we have bachelors, masters and Ph.D.
+
+There might be other values in there too, until I go to load this up.
+
+I don't really know for sure. Um.
+
+And with that in mind, um, I'm going to say.
+
+Uh. Those with a bachelor's degree on average,
+
+are making less than those with a master's degree and those with a master's degree, um, make less than those with a PhD.
+
+Um. Uh, and with that, uh, in order to show that, I'll do a bar graph of average, uh, salaries by education level.
+
+Um, so what I'm going to do is I'm going to take these hypotheses.
+
+I'm going to copy these elsewhere. And.
+
+Uh, let's see what I need to do. Uh, so I did copy them elsewhere.
+
+You can't see it, but I did. Um, I'm going to hit download.
+
+And although it is actually possible to do this directly through, uh, Python.
+
+Um, honestly, my recommendation is just download it yourself, um, as a zip file,
+
+which I'm going to do here, and then I'm going to do I'm going to get a folder for this.
+
+Put everything in one folder. Do your salary comparisons.
+
+And then I'll just save that file archive. Dot.
+
+Sit there. Um, what I'm going to do now.
+
+Is. Stop sharing this.
+
+And actually, I think it makes the most sense to, uh, yeah, I can just do the entire desktop.
+
+Let me do that. So, um, I did save that data.
+
+And what I'm going to do is go to where I have that data.
+
+And so that did, um. Uh, basically what I'm doing here, I'm doing this in the terminal, and I'm realizing that I'm broken.
+
+But basically all I did is I'm. I'm navigating to, uh, where we downloaded this archive dot zip.
+
+And in that location, I am unzipping it.
+
+Um, I am used to doing that from the terminal. And so I just very instinctively did that.
+
+But, um, just to show this, I did unzip it, and now I have salary data dot csv.
+
+Um, next thing to do. Uh, is.
+
+You know, load up cheaper. And now I'm in here and I'm going to do new, uh, Python three inside Jupyter.
+
+So this is admittedly something a little bit different than what you've done for the assignments up until this point.
+
+Um, what I'm going to be doing here is making a whole new Jupyter notebook from scratch.
+
+Um, and so I'm in the folder here.
+
+Um, I'm on files. I'm going to hit new Python three.
+
+And um, you can see this gives me an untitled IP, and B I'm going to name this, um, salary analysis exactly what you name.
+
+It doesn't matter. You could even leave it untitled. I just I hate having things with the default name.
+
+Okay. Now, how am I going to do this? Um, first of all, what I'm going to do is I'm going to take.
+
+Actually, I'm going to leave these hypotheses in this file for a moment.
+
+Um, first thing I want to do is load the data. Um, I'm going to use pandas to do this analysis.
+
+Like I said before, you do not have to use pandas if you don't want to.
+
+Um, I'm going to use pandas because I can tell you that for each one of these hypotheses, they it's probably going to be one line.
+
+So, um, I'll do import pandas as PD.
+
+And now what I want to do is load.
+
+The file. And I think that's called load CSS for.
+
+Um. Uh.
+
+I already forgot it. Um. Read CSV.
+
+That's what I want. And the specific CSV file I want to read.
+
+Um is the salary data dot csv. Like basically when I unzipped this file that made the salary data dot CSV appear.
+
+The dot CSV is a comma separated value file.
+
+Um, that does get into one of the later assignments. Uh, but basically I'm going to copy that over.
+
+And that's the name of the file I want to read. And in fact, what I'm going to do is just go ahead and print that out afterwards.
+
+We're going to do a little exploration of this data here. Um, for one, we do have the constraint that your data has to have at least 100 rows.
+
+I've definitely satisfied that constraint. Um, and just to show this, if you do try to print a really big data frame, it won't print the whole thing.
+
+It's it's giving me the first, uh, it's showing me all the columns here,
+
+but it's only giving me the first several entries in the rows and then the last several entries in the roots.
+
+Um. Now.
+
+Now that I have this data, I'm going to take my first hypothesis and I'm actually going to just throw this in here.
+
+Oh, and one thing I'll mention. Um, I ran this and then a new cell ended up getting automatically created at the bottom here.
+
+And I'm just in this new cell now, I'm going to copy paste that hypothesis and commented out,
+
+this is basically okay, here's what I want to come up with.
+
+So the hypothesis is I have a positive correlation between the age and salary.
+
+And um, I showed how to use, uh, matplotlib.
+
+That was in one of the assignments. You can actually call in the matplotlib directly through pandas.
+
+I unfortunately don't have an assignment that shows that. But there is a plot method on data frames.
+
+And in fact, just to show this, um, if I go to and do like pandas plot.
+
+Pandas that data frame dot plot. This is the documentation for what?
+
+And you can see it's it's nowhere near as expressive as what matplotlib gives you.
+
+But for doing a quick plot of something, this is very good.
+
+And not only that, um, for our purposes with this project, this is going to be good enough.
+
+If you really wanted to get into customization, there's more things that you could do here.
+
+Or maybe you would want to call it the matplotlib yourself. Um, but this is going to be good enough.
+
+And for this first hypothesis, I already forgot what it is that we want.
+
+We wanted a scatter plot. Um, can plot do a scatter plot?
+
+It can, um, and if I have a scatter plot, I have to say what the x axis is going to be and what the y axis is going to be.
+
+Um, so I'm going to go back to here.
+
+The particular kind of plot this log correlates the kind that's supposed to be a scatter plot.
+
+So I'll say this is a scatter plot. The X values on here are going to be, uh, the age which is capital age.
+
+And then the Y values are going to be salary, which is capital s salary.
+
+And I go to run this and.
+
+Oh, you do see. That's a pretty nice positive correlation there.
+
+Um, now, if I really wanted to be, uh, fancy with this, I could do something like make a trend line.
+
+Um, basically do logistic regression, uh, over this.
+
+That's beyond our scope. Um, this is a case where I'm just eyeballing it, but this this is a pretty clear, positive trend.
+
+Um, and so towards that analysis, um, because I said one thing you need is the data set.
+
+We did that. I have my three hypotheses. Um, in fact, all three hypotheses.
+
+I ended up reasoning it about a plot that would do that.
+
+Um, I've done the analysis for the first hypothesis.
+
+Now I need an explanation of what this, uh, shows, basically.
+
+Um, I mean, say the hypothesis.
+
+Seems confirmed, there is a clear positive trend.
+
+Uh. The other thing.
+
+Uh, and there's a clear positive trend upwards. So age, uh, and salary seem positively correlated.
+
+Um, if that's all you put there or something like that, basically saying like, yeah, there, you see, the dots are trending upwards.
+
+Uh, yeah. That's fine. Um, the other thing I'm going to note is just me eyeballing this data.
+
+There's a lot of like, columns that you see that are popping up.
+
+I mean, this is something I love data visualizations for this because the human mind looks at numbers and just goes,
+
+uh, but, uh, human mind can look at this and then suddenly see all sorts of patterns pop up.
+
+Um, you can see there's all these, like, columns of numbers, like you don't see any like, overlap between columns, which looks a little bit weird.
+
+But if we consider that age is on the x axis, everyone's age here is a whole number.
+
+And so yeah, we don't have any, but we have people who are 30 and 31 in our data set.
+
+We don't have anybody who's 30.5. Um, and so just because that is jumping out at me, I'm going to mark this as well.
+
+Um. The apparent columns, uh, that we see are from.
+
+Ages are whole numbers. Cool.
+
+Okay, so that's our first hypothesis down. Now, when I went to run that, that, uh, Jupiter already created a cell at the bottom here for me.
+
+So I'm going to go ahead and, uh.
+
+Take our second hypothesis. I'm going to copy paste that in here and throw it in a comment.
+
+Uh males on average make more than females. Uh, and then this was supposed to be a bar graph of averages.
+
+Uh, so what I'm going to do is for this, uh, this is pet peeve.
+
+That should be sex, not gender. Um, the, uh, so that's a gender column.
+
+And so I'm going to access the gender column. Um.
+
+And. Well, actually, if I want to do this, here's a better way to do this.
+
+Um, I'm going to actually group the data. I'm going to break the data into two groups.
+
+Specifically, I'm going to group by gender.
+
+And so this is going to break the data into one group, which is all everyone who's listed as male.
+
+And the other group is going to be everyone listed as female.
+
+Um from their. I'm going to calculate.
+
+Uh, specifically, I want the salary.
+
+I'm going to grab the salary for everyone and calculate the mean of that salary.
+
+And because I did a group by it's counting, it's going to compute the mean for each individual group.
+
+And then I'm also going to print this out. I'm not going to plot it just yet because I'm not confident that I did that right.
+
+Um. Oh, okay.
+
+That's a fun thing. Uh, not everyone is listed as male or female.
+
+There's actually an other column. Um, so what I'm going to do there.
+
+I mean, there's still enough data for the original hypothesis. It's just that there's a lot of, uh, data that I didn't originally account for.
+
+Um, so what I'm going to do, I'm going to take this data.
+
+I'm going to plan it as originally planned, and then I'm going to.
+
+Uh, look at.
+
+Uh. Let's see.
+
+I wanted a bar graph. Yep, there's bar graph. Let's say plot time equals bar.
+
+If I do that. Okay, cool. Um, and there's my averages for each group, and unfortunately, it looks like that.
+
+Yep. Women make less than men in this data set.
+
+Uh, who? Gender gap. Um, any of that?
+
+Um, so, uh, that is my second hypothesis.
+
+Um. Data shows average salary is, uh, least for women.
+
+Um. It's interesting to me that other is higher.
+
+I'm actually kind of curious about this. This is beyond what we have to do here, but I'm, uh.
+
+I want to know how big these groups are.
+
+I'm going to do a second. Because at least be quickly scanning through it.
+
+Um, I didn't see anybody listed as other.
+
+And what I'm wondering right now is maybe there's only a small portion of other that are throwing off the average.
+
+Um, and so what I'm going to do, I'm going to group by gender.
+
+And then. Um, there is a method that we didn't talk about, uh,
+
+called apply that exists on the individual groups and apply can take a function, and that function can take a data frame.
+
+And specifically. I think this is what I want to do.
+
+We're going to find out. That's actually what I want to do. Okay.
+
+That is what I wanted to do. Um, it wanted me to add an additional parameter here.
+
+This include groups equals false. I'll be honest, I don't know what that does.
+
+Um, but basically, uh, what this did is this grouped everyone by gender and then applied this given
+
+function to every data frame or the data frames corresponding to each group.
+
+And this particular function just gets the size of the data frame, like how many elements are in that data frame.
+
+Um, and you can see this was um, admittedly, this isn't a hypothesis.
+
+I could change my I like, create a new hypothesis at this point, but this was me.
+
+Just kind of curious, exploring the data a little bit. Um, just because there was that other column that is higher, um,
+
+what I was thinking was perhaps there's a much smaller portion of data in there, and it's just kind of throwing off all the data.
+
+Um, because this, this did seem a fair bit higher.
+
+And what this is showing is that. Yeah. No, there's not actually that many people listed as other in this data set.
+
+Um, and because of that, um, the numbers of people listed as female or male are very high.
+
+And so those numbers are likely very robust for the means.
+
+They're assuming this data set is real. That's the other thing.
+
+Um, but other there's very few people listed as that.
+
+And even though yeah, it's still 70, that's a decent number of people compared to, you know, how many other entries we have in the data set.
+
+70 is hardly anything. Um, and all this means is that it's possible that that group is not a good sample of the entire data set.
+
+And so the the mean of that group is higher.
+
+Um, or it could have been lower. Basically, it's not necessarily a representative sample of the whole data set.
+
+Um, that wasn't part of the that wasn't part of the project.
+
+If you want to do something like that. Absolutely. Go. By all means, go nuts.
+
+This was a case where the analysis that I did, I saw something else and that was just going to bother me.
+
+And that was a good excuse to show apply anyway. Um, and I will also mention with apply.
+
+I'll be completely honest. Um, early this morning I did not know what apply was.
+
+This was something that I went and learned about.
+
+Um, this was a case where I knew I wanted to apply a given function to every element of, uh, each data frame in here.
+
+And, um, ideally, you do that with vector operations.
+
+Uh, but this was something I the particular problem I had earlier was something that I couldn't do it with a vector operation.
+
+And so I dug down deep, I googled around, I found some examples and then oh yeah, there's this apply function.
+
+Um, that does that. Um.
+
+Okay. Anybody? So that's my second hypothesis.
+
+Now let's look at the third hypothesis.
+
+So third hypothesis, um, looking at the education level.
+
+Uh, those with bachelor's degrees make less with than those with master's degrees.
+
+And those with master's degrees make less than those with PhDs.
+
+Um, and what I'm going to do here, this is actually going to look pretty similar as how I did hypothesis two.
+
+Uh, basically, I want to lump people together by their education level.
+
+Um, first of all, I that education level is not a great column name.
+
+Um, I could change the name of the columns.
+
+And if I were accessing this a lot and I had many more axes to do, I might actually just change it.
+
+But what I'm instead going to do. Uh, is print out the columns and then I'm just going to copy paste that education level.
+
+Um, I'll. Then I'll do this on the next cell.
+
+Over. It's okay if you have stuff intermixed.
+
+Um, basically, I just want to see a comment in there that says, like, okay, here's where I'm doing stuff towards testing hypothesis.
+
+And the whole part of the whole advantage of Jupyter notebooks is that we can do this sort of exploratory stuff pretty easily.
+
+Um, and so I'm, I'm basically this doesn't have to be well formatted, like I'm kind of intermixing stuff in here, if that's perfectly fine.
+
+Um. Let's see. So education level I want to group by education level.
+
+And I already had the quote in there, so we'll get to that. Uh, and now I want the.
+
+Mean salaries. So get the salaries out of their compute the means.
+
+I never trust myself with that. And so. Oh.
+
+Oh. Revenge of the Data Cleanup.
+
+I'm glad I printed that out before plotting it. So what I just did is I looked at the education level and I looked at, uh, the salary,
+
+uh, column, and I asked for the average salary of everybody with that education level.
+
+So here's a fun thing with this column. There are people who have bachelors listed, and then there's people who have bachelors degree listed.
+
+Interestingly enough, the means of those two groups are very different.
+
+And I add one possibility for that is that, um, there's not actually a lot of people who have one versus the other listed.
+
+And so similar to the male female other,
+
+this might be a small number of data points that are having a disproportionate impact on the the whole average.
+
+Um, for our purposes.
+
+I mean, I for one, I'm about to say I don't see any other way to interpret this.
+
+I'm going to say that bachelors and bachelors degree are both supposed to be the same kind of degree.
+
+Master's and master's degree are both supposed to be the same kind of degree.
+
+And Ph.D. with a capital P is supposed to be the same kind of degree as PhD with a lowercase p.
+
+Um, so what I'm going to do with this is I want all these to be consistent.
+
+And I'm going to say that, um. Bachelors or bachelors degree.
+
+I'm going to just call that BS. Um, short for bachelor's degree.
+
+That's what I want that to be called for education level and then master's or master's degree.
+
+I mean call that. I miss.
+
+And then, uh, d. Or lowercase FD.
+
+I want that to be just to be consistent with how I'm doing. And Ms.
+
+I'm going to say that's all caps PhD. And now I need to modify the data.
+
+So the education level, um, matches these descriptors.
+
+Now one thing I'll say, um, for your purposes, you could look at this and say, uh, okay, this is going to require more work.
+
+Uh, let me just change my hypothesis. And because there isn't a separate, um, I the syllabus says there's a separate proposal.
+
+We're not going to go through that. Um, you could just change what your hypothesis is to minimize the amount of work that you have to do.
+
+I'm honestly okay with that. Um, in this case, I'm going to plow forward and say, nope, I want this.
+
+And plus, this is a good excuse for me to show off, um, some things that we can do here.
+
+So towards doing this renaming, um, what I'm going to say is, um.
+
+How do I want to do this? Uh.
+
+What I want is first, let me just look at.
+
+Uh, I want everybody who. Okay, here's how I'm thinking about this.
+
+Um, this is a small enough.
+
+Like, if I were if I had a ton of ton of cleaning to do, I would not do it the way that I'm about to show.
+
+But because there's really only three things I need to change in here.
+
+Um, how I'm looking at this is for any entry in education level that's bachelor's.
+
+I want to replace that with B.S. and so what I'm going to do for that, if I were to access, um.
+
+Uh, CSV and education level. That's all that.
+
+Um, specifically, I want the positions here that are, um.
+
+Uh, bachelors. So let me copy paste that. Um, I do have to do use double quotes here because there's a single quote.
+
+And now if I do that, that gets me. I did hit, um.
+
+Enter shift. So that's everything that has a bachelor's.
+
+Um, and so what I'm going to say is. For those positions.
+
+Now, this is everybody with a bachelor's or bachelor's listed for these positions.
+
+I want to say. That, um.
+
+The education level. Is equal to just.
+
+Yes. And let me just make sure that that actually did what I wanted.
+
+Uh, values trying to be set on a copy of a slice instead of a data frame.
+
+Uh. Um. Okay.
+
+Let me. Oh, you know what I can do.
+
+Uh, I don't be better if I worked on a copy anyway, so I kind of, uh, basically, this is mad because I'm not allowed to assign, um.
+
+To this and this way. Um.
+
+Okay, well, here we go. Uh.
+
+So it gave me a warning. Actually, now I'm curious.
+
+Maybe that actually did do what I wanted. Um, let's see what's in here.
+
+First. So if I do that.
+
+Nope, that did not actually modify it.
+
+So what I did is I was trying to modify, um, this to be because I thought that would do it, and that clearly did not do that.
+
+Um. What I want to do then.
+
+Okay, we're diving in. Um. Copy and write becomes.
+
+The new default pad is 3.0. Uh.
+
+So basically I'm trying to assign to this column.
+
+And this is something that once I figure it out, it's going to be so super easy I know.
+
+But. Um. In fact, fairly straight to be sent a copy of slides.
+
+Try losing using that low. Sorry.
+
+I'm like trying to think through what the best way to do this would be.
+
+Whoops. Um.
+
+So if that's a slice. So basically, um, this is saying I have I'm working with a copy of a slice instead of a data frame.
+
+Um. This is something I feel like I should already know what this is doing here, but I honestly do not.
+
+Did that? Wait a minute. Okay.
+
+Sorry. I thought this was running out. Um.
+
+Yeah. No that doesn't. And that doesn't actually assign. Me and.
+
+Okay. Hold on. We're going to do this piece by piece.
+
+So this is giving me everybody who's education level is bachelors.
+
+Um. And that works just fine.
+
+The issue is I'm not allowed to set that.
+
+Which, uh, CSV itself is a data frame.
+
+I do want dataframe dot plot up. Let's figure this out.
+
+Uh, overwrite. Pandas overwrite.
+
+Column. Say that.
+
+Oh, is that just. Oh my goodness. Oh, wow.
+
+That's embarrassing. Yep. This is directly from an assignment, isn't it?
+
+I can take that. And call replace on it.
+
+Actually, I should be able to call replace on the whole thing. Can I?
+
+First. Okay, so I haven't modified the original CSV.
+
+Uh, um, can I call replace over a whole data frame?
+
+Let's find out. So replace is used in the last assignment.
+
+Uh, to replace some data in there.
+
+And really the only difference with what we're doing here.
+
+Uh, and there's actually another version of replace that. You can take a list of things and then I want to replace it with this.
+
+Let's see if that works. That is what I want.
+
+Replace is what I want. Okay. Perfect. Oh, that's a teaching moment.
+
+So, uh, that's a good point. So technically we have covered replace the.
+
+That's in assignment 30. Um, I didn't even think to use replace for this.
+
+Basically, what I wanted to do is every time you see a bachelor's or bachelor's degree, you replace it with, um, bias.
+
+Uh, what I'm going to do here, I'm actually going to chain calls to replace.
+
+Um. Well, I could do it with a chain, but.
+
+Yeah, quite. Um. Uh, well. Yeah. Sorry.
+
+Um, keep going back and forth. So basically, replace can be used to replace one value with another value.
+
+Um, and I was so used to seeing that with numbers, I didn't even think that I could do that with strings.
+
+Um, this is a perfect use case for replace.
+
+Um, so what I was trying to do before, um, is I was trying to basically set up a mask that I was referring to,
+
+just the education level column that I wanted to replace for that data.
+
+And then I was trying to replace it with base, just a string base, and that was not working.
+
+Um, and I was getting a warning and basically with a lot of these manipulations, um, they don't necessarily return new data frames.
+
+They can return data frames that are actually views of other data frames.
+
+And so basically I wasn't I was likely modifying something that wasn't the actual data frame itself.
+
+Um, but this is really the use case of replace.
+
+And now if I like do this clean version and in fact let me.
+
+Just show this. Um. And.
+
+Sorry. Okay, so now I did this. Now there's only RBS listed.
+
+I still have to do the replacer. Master's degree in PhD. Uh, so let's go ahead and do that.
+
+Um. So master's degree and, uh, master's and master's degree.
+
+I want to be placed with Ms. And then you see, what I'm doing here is I'm like, I called the CSV proper place on this to get cleaned,
+
+and then I'm just, like, chaining along calls to replace here.
+
+Um, I'm going to do the same thing or whenever I see P, D and D.
+
+I get just all caps. You. And I'll run that cell.
+
+It didn't look like it did anything. Uh, because there's seldom print anything.
+
+And the last, uh, last thing in the cell wasn't an expression.
+
+But now, if I rerun this next cell, now you can see.
+
+Okay, I do get education level by degree, and you do see averages here.
+
+Um, and if I go ahead and plot these averages, and this is a bar plot.
+
+But see that? Oh, I wrap that around the print.
+
+That's not going to help anybody. Uh, there we go.
+
+Now, for each education level, you can see, um, the, uh, average salary.
+
+Probably the only thing here that looks weird to me is that high school ideally should be listed first,
+
+then B.S., because these degrees are going higher up.
+
+Um, for our purposes, that's fine. I'm actually kind of curious how much of this I can tweak by calling.
+
+Um. Use index to church.
+
+Values to use for the x ticks x label.
+
+Well, now I want to change the order, not just the labels.
+
+Yeah. Oh, so here's actually a nice thing.
+
+Uh, the plot method on Panda's data frames does take additional keyword arguments, and those get passed directly to that plot lib.
+
+Um. Okay.
+
+In fact, I'm going to do two things here. Um, strictly speaking, this plot works for what we wanted to show.
+
+Um. Uh, so basically the further up you go for the degree or like the higher the level, the degree, that's a better way to say that.
+
+Three, the higher the average salary.
+
+Or that degree. Higher the average salary, I should say.
+
+Um. I am going to now.
+
+Okay. So from. From the standpoint of the project.
+
+Um. If I were to just save this file right now and, uh, basically take the IP and B file that we have, uh, which is the salary analysis to ipynb.
+
+If you were to turn in that file for this project, this would get 100.
+
+Um, I'm not looking for anything super fancy.
+
+Um, basically, all I what I did is I found a data set.
+
+Um. Oh, actually, I take that back one quite good 100. Um.
+
+There should be a comment saying where you actually pulled the data from.
+
+If you're taking from Kaggle. You can just link to it.
+
+Okay, now we get 100. Um. Ideally, uh, you'd also submit the CSV file as well.
+
+In fact, I'll say you should submit the CSV file as well. Um.
+
+So basically what I'm looking for is there's some, uh, data.
+
+There's a data set that you're picking. The data set at least has 100 rows.
+
+Um, the you have at least three hypotheses about that data.
+
+At least two of the hypotheses or all the hypotheses.
+
+You have some thing that you want to check to test the hypothesis.
+
+Um, and then at least two of those checks have to result in a plot.
+
+Um, and I will say I said a matplotlib plot. Um, pandas, when you call plot in pandas, you are making like it's calling matplotlib.
+
+So at this point I have a file that does have some plots in there.
+
+Um, I also the other last thing that you need is once you have the analysis result, um, be it a plot or otherwise,
+
+you have something in the come in a comment that says, like, you know, is the hypothesis confirmed?
+
+Is it refuted or did you get something weird coming out?
+
+Um, or maybe it's just inconclusive and it's, again, whatever the result is there, it's it doesn't matter what the particular result is.
+
+It's your specific analysis of that result of like instead of just being, here's a plot.
+
+It's like, okay, so what is the plot show? And it's easy enough to say like as shown by the dots, there's a positive correlation.
+
+Um, what I'm going to do here.
+
+So if you now where to turn this in, um, everything in this file, including where you got the data from as well as the data itself.
+
+Um, if you I guess if you get it from Kaggle, you don't have to turn the data itself.
+
+Um, if it's freely available. Uh, but basically.
+
+Yeah, that would get hunted. That's that's really all I'm looking for for the project.
+
+This required you to interact with things in terms of the sheer amount of code.
+
+This wasn't much code. And I'll also add that this was, um, likely a more difficult one.
+
+But I gave myself, at least in terms of, like where the bar is.
+
+Um, because I had to do some sort of data cleanup with this, uh, that, um, took some extra work.
+
+Plus, I'm not happy with this plot. I'm actually going to mess with this a bit more.
+
+Um, and I'll do that on camera, too. You can watch me struggle.
+
+Um, to try to get this plot to be what I really want it to be.
+
+Because I want high school to be listed first. Um, but, uh, the point being, it doesn't have to be a lot of code.
+
+It's in. You see, there isn't a ton of code in here. Um.
+
+Part of me, the better of what I'm trying to get at by me recording myself going through this.
+
+Because truly, I had didn't walk into this. I didn't know I was going to pick this data set for this.
+
+I wanted to show the whole process and be very honest about it.
+
+Um, it's expected that a fair amount of this project is just going to be hitting your head against the wall.
+
+Me with trying to replace these columns with trying to clean up the data.
+
+That made me stumble for a bit. Um, I was started to look in the direction of like, can I assign?
+
+Um, and it was clear that I didn't really want me to do that.
+
+How did I get to replace. Oh, yeah. And then I Google.
+
+It's like, okay, I just want to overwrite the values in this column.
+
+How do I do that? And then um, the first Google result was to replace and it's like, oh wait a minute.
+
+I know replace I've used replace. Yeah. This is replace okay.
+
+Um, and so yeah, it's expected that there's going to be a fair amount of stumbling around.
+
+And because there wasn't enough of that, uh, with me,
+
+because I will say I do have a very unfair edge because at this point I have been using pandas for a little bit.
+
+Um, but I right now I can't I can tell you, I don't know how to make this, uh, plot be the thing I want it to be.
+
+So I'm going to record myself doing that.
+
+But you don't have to get that nit picky. These don't have to be pretty.
+
+Um, this is already enough. This plots of good enough to prove the hypothesis.
+
+Um. And so if you were to turn this in, it'd be all good.
+
+Um, so from here on out, the rest of this video is going to be me figuring out how to make this plot look the way I want it to look.
+
+Um, and towards that end, uh, I am calling plot on data frame, and.
+
+Plot does take a bunch of keyword arguments.
+
+And some of these keyword arguments are used by plot itself.
+
+But the rest are passed to matplotlib. So what that tells me is I should really look at matplotlib to figure out how to order this.
+
+So I'm just going to Google matplotlib.
+
+Uh, bar graph order. Um.
+
+X axis that is, the x axis. How do I order my x axis on a pandas bar plot?
+
+Um. Disable sorting.
+
+Okay. So it's sorted in a particular way by default.
+
+That's great, but I want to.
+
+So I guess one way to do this would be I could define a custom sword over that.
+
+Um. Is that really the way I'm going to have to do it?
+
+I was kind of hoping that I could just manually say, this is the order.
+
+Okay, so I can define a custom sort. Uh.
+
+Um. How to determine the order of bars.
+
+Spark's data comes from this data frame.
+
+Yeah. Data equals DF.
+
+Sorted. Okay, so I can make the data frame itself be in a particular.
+
+Order. It looks like. Okay, let's go back here.
+
+Um, so. Okay, here's my original one.
+
+I'm going to leave that in place because that does work. That does produce a graph.
+
+It's just not quite the way I want it formatted. Um, so what I'm going to do.
+
+So I'll call it means by add like means by education level.
+
+Um. And just. Do that.
+
+So now I have this basically what I just read.
+
+It's I want high school to be before boys in here.
+
+Um. Which.
+
+Just to make sure that means. At zero.
+
+We have that one. We have that. I mean, I could always.
+
+Oh, this seems like thought. So what I just did there is I wanted the numeric index of these values, um, which does give me that.
+
+The problem is it's the keys themselves, like the string name of the index that I want to reorder.
+
+Um. I suppose one way to do this.
+
+Which would be very. I could make a new data frame manually.
+
+Uh, okay. Mrs. This is a case of I know this will work.
+
+Uh, I could make a data frame. And just put these in the order I want.
+
+And there's few enough values here.
+
+That. That's not that bad to do that.
+
+Um. Okay.
+
+Okay. I can think of a cleaner way to do this. Uh, first, let me make sure that I'm like, oh, yeah, this will work.
+
+Like. Oh, really? It will. Uh, do I trust myself that much?
+
+No, I don't. So let's let's actually do this manually because I can think of a much cleaner way to do this.
+
+Um. Because basically what I wanted to say is like, here is the specific ordering, like here is a list of the keys I want you to use.
+
+And what I'm doing here is building a custom data frame.
+
+That puts. These values in the order that I want.
+
+Like. Like now I have high school B.S., MSC, PhD, and now because these are in the value that I want, I can plot this.
+
+That's kind equals. That's my name kind of equals.
+
+Bah! Fun fact my hands like my with muscle memory, my fingers will autocomplete things.
+
+Um. And you just got to witness that. Okay. Um, so.
+
+Ooh. And that didn't even. Yeah.
+
+That was by, um. Why did that happen?
+
+Now they're in the right order anyway, but I don't have the right key names.
+
+Which seems to be because I did create them myself.
+
+And now we have this extra like, oh, here's the row identifier.
+
+But here I didn't want that. Um.
+
+So okay, let's just go to data frame itself.
+
+Like how do I make a data frame? And.
+
+I don't want it to include the the actual, um.
+
+Oh, I didn't say index, did I? I sure didn't know.
+
+These are indices. Oops.
+
+Yeah, that's what the problem is. Um.
+
+Yeah. Okay. So that should be. The index.
+
+Is going to be. While the index should be these, but I want that to be called education level.
+
+Hold on. I copied it. That are doing it that way.
+
+It's just one of those things. It's like, yeah, I can change how I call this, but I really don't feel like I should.
+
+And to. I basically want to say the education level is the index.
+
+Uh. Pretty sure. Yeah. And you have to follow.
+
+I'm just curious with this guy. Do I know this isn't going to be right? I just want to see what this is going to do.
+
+Uh, when you have keyword arguments in Python, they have to be after any positional arguments.
+
+And the still isn't quite right. This ended up, um.
+
+Because I don't have education level. Here.
+
+Um. It plotted it just fine.
+
+That's what that is what I wanted with the plot. But, um, now I'm wondering how I get that to be, like.
+
+I want it to look like this. Like, here's the education level. Um.
+
+Is it? Columns editor for the. Something tells me.
+
+What happens if I do this? Aw, that's.
+
+That's messed up. Okay. Hold on, hold on, hold on.
+
+For. Okay.
+
+I'm not using it. Right? I know you think I was, but to be fair, um.
+
+Oh, yeah. All that stuff. Yeah. Do you want the celery in there?
+
+Like? What am I? Mess it up. So now I have education level I want that to actually be.
+
+Wait a minute. Okay.
+
+I was actually hoping that that would work because I was like, oh, well, if that's my my reasoning,
+
+there was, um, oh, if it starts with high school, can I just like, throw an extra value there?
+
+Um. Yeah, I got so used to the rows being numeric.
+
+Uh, that now that I'm looking at this, I'm like, oh, wait a minute.
+
+No, this is different. Um, I picked what I'm going to do.
+
+Actually. Wait a minute. If I know that. No.
+
+So what in? There's been bad.
+
+Okay. Is that not columns?
+
+Can I not access columns? What's on there. So I'm hitting Tab right now to try to see what's on there.
+
+But unfortunately that's not giving me much. It's there.
+
+Uh, it's. What's going on? What is means by Ed?
+
+Wait a minute. Oh my gosh, that's a series.
+
+No wonder why I've been struggling with this. Okay, it's not a data frame, it's a series.
+
+It's a theory. It's, uh.
+
+Okay, so just to show this, I've been struggling. I'm like, man, I cannot make a data frame that looks like this.
+
+How is it that the rows are these?
+
+And I'm just, like, was getting screwed up? This is a series object.
+
+It's not a data frame. And the way I figure that out is I printed the type of beans by Ed here.
+
+And yeah, that's series. So this whole time I've been trying to make a data frame with this information in it,
+
+and I got something that like, did I got a plot that, like, looked what?
+
+I basically like what I wanted, although it did say salary up in the corner.
+
+And now I see okay, the reason why. Because this is a series object.
+
+Which means that now. Um, I should be able to say for effect.
+
+This point, it's like, okay, do I know what's going on? So let's go ahead and.
+
+Uh, series. How do I make a series?
+
+Just want to make sure I got that right before I throw stuff in there.
+
+Yeah. Is index okay? Um.
+
+Oh, I need the actual data, which is going to be this.
+
+So high school offered by BHS, followed by Ms.
+
+And that I'm going to say the index is means by add.
+
+This is supposed to be new means by Ed. And this is going to be the same index.
+
+Is that what you. Perhaps I forgot a comma.
+
+Perhaps I did. Yes I did. There's a comma there. And yay!
+
+Okay, now that. Oh, wait. Name. Salary. Okay.
+
+Where is name and coming from? Oh, you can give a series a name to.
+
+Okay. Okay. Yay!
+
+Okay, now it's in the right order. I did basically manually put that in order myself.
+
+Um. But what I'm going to do now.
+
+Uh, there's my bar chart. This is what I've wanted. Okay.
+
+Now, admittedly, this isn't super clean,
+
+because what I more or less did is just created a new series object that had everything that the series object before had.
+
+Um, but I manually put it in the order I wanted. Um, I can clean this up.
+
+In fact, I'm going to comment this out. Well, I can clean up a little bit either anyway.
+
+Um, does PD Dot series allow you to get another series?
+
+It does. The problem is I need the ordering.
+
+Well, in fact, I'll just show what I was thinking of doing.
+
+The index equals let's do this one bit at a time. Um, so I can make another series object.
+
+But then I'm keep repeating means by add.
+
+What I can do here. Is to like means by AD.
+
+Uh index for index and and then just have the list.
+
+High school. Yes.
+
+Miss and PhD here. And basically say like, yep, go through those.
+
+And now the index is means by index.
+
+And the name is um. Means by that name.
+
+And actually wait a bit. No, I have the, uh. I changed the labels, though.
+
+It's not quite the right plot. Um. Here's the new index.
+
+Hold on. I'll say to her like I in knew index instead of calling it index because it's quite confusion.
+
+And now the index is supposed to be new index. Uh, and, uh.
+
+I sure did. Forgot to close that. Okay, now. High school B.S., MSC, PhD.
+
+In the right order. Cool. That's what I wanted.
+
+Um. In this case.
+
+Now, basically what I had to do is create a new index for this series, like the, um, so I put high school first, then BHS, then P and then PhD,
+
+and I did copy over the values from the other series for those,
+
+each of those given indices, and then just said the index is whatever this new index is.
+
+I made a mistake before where I said, oh, the index is the old index, which made it look like, um, high school ended up having like,
+
+oh yeah, if you only have a high school degree, it looked like you were getting paid more then with a bias.
+
+But, uh, now I have fixed that if you, um.
+
+And with that, in fact, the comment that our code didn't even work quite right because I missed that before where I was putting,
+
+uh, it was it, it had the labels for high school and BHS swapped.
+
+But okay, now this plot is in the actual order I want.
+
+Um, that was a little bit uglier than I was hoping. I was hoping I could just call like, there is, uh, with making a bar plot.
+
+Um. I was hoping that there was a method that I and I some argument I could pass to matplotlib that would say,
+
+here's the order in which I want the bar plot. And you know what? I googled around here and asking, you know, bar graph order x axis and.
+
+There are a bunch of things that are out here. Specifically wanted.
+
+Something that would give me.
+
+It. Order.
+
+Is it really that? Okay. Hold on. Boxplots have an order parameter.
+
+Okay, this works. So I'm going to leave that one there. But I can't leave well enough alone.
+
+So let's go ahead and.
+
+Going to try this a different way. Um, let's see if the order thing is actually sorry.
+
+If you can hear that. I quite, like, hit something.
+
+Um, so means by and by plot.
+
+If I just plot the original data. And yes, these are out of order.
+
+But if I pass, order equals.
+
+Now this works for box plot. This might not work for, uh, bar graph.
+
+It's. I need to be consistent with using single quotes or double quotes.
+
+See if that actually works. It doesn't.
+
+Oh, that would have been so nice. Um, okay, let's go straight to matplotlib.
+
+Um, because I realized I never actually went to the documentation for matplotlib itself.
+
+And that's at the very least I should check.
+
+That to see if there is. Uh, would this be a reference?
+
+Um. And this would be. Our chart.
+
+And a bar chart is a hot bar.
+
+Uh. So now I'm looking at directly at the documentation for.
+
+Bar charts. Hey, so Bart Boxplots apparently had an order parameter, but doesn't look like.
+
+Uh. Does.
+
+Oh, wait a minute. Okay.
+
+Hold on. Data.
+
+Oh, but I want that passed. The matplotlib.
+
+But I think pandas. Ate it.
+
+Yep. Pandas ate it. Uh, okay.
+
+So I'm going to take that as you probably.
+
+There might be a way to do it, but it's probably not that much better than what I ended up doing in the end.
+
+So I will just leave this in here. I'll call this method Mission Success.
+
+I did basically, I was able to do this by making a different series that had the values in the correct order.
+
+And given that a series is supposed to be representing an ordered series of things, that's about as fundamental as you can get.
+
+Um, so it does make, I guess in some sense, it does make sense to me that this would be hard to like,
+
+reorder them because like, that's basically all a series has going for it is that it has an ordering.
+
+Um, so okay, I'll call that mission success. Um, in fact, I'll clear that out.
+
+But yeah, what I'll do, um, and that looks like that took me about a half hour, um, to go through that.
+
+So that was bonus. Um, so I will go ahead and, uh, save this.
+
+I'll post this so you can access it. Um, and if you're watching this, obviously I did that with that recording as well.
+
+Uh, but with that, I will see you next time.
+

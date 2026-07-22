@@ -1,0 +1,849 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Inference and probabilities. We can observe the real world.
+
+And this will give us data based on the data.
+
+We try to come up with a model, um, of what exactly is going on.
+
+Then you can use that model for prediction about the reality or find hidden patterns.
+
+Therefore, in this case. They're going to have.
+
+The reality that based on reality, we gather data.
+
+And then from that data, we can create a model.
+
+And this model will be helpful to find hidden patterns.
+
+If I want to give you an example for this, um, imagine you watch a movie from Netflix.
+
+Um, after you finish watching the movie, it'll recommend some other movies to you based on similarities.
+
+Well, it often say. Other people that watch this movie also watch the movie the movies X, Y, and Z as well.
+
+This is a recommendation system and it is working based on the model.
+
+And it just. I suggest you, um, a movie based on the similarity, as I said.
+
+Also, another example can be predict a bad stock market.
+
+Um, that is based on the model that they find for stock market.
+
+And then, um, it can give you some idea that what would happen in one our next summer or next day.
+
+Now let's look at the type. Type.
+
+Um. Um. Inference.
+
+In France. Models. Or.
+
+Approaches like if you have a signal.
+
+S for example, signal S and you give it to an amplifier.
+
+Amplifier. Hey, this amplifier is just like your model.
+
+Then in between. Also you get some noise as well.
+
+Then. You're going to have, um.
+
+Uh, you will receive X and then as a receiver.
+
+Therefore your input, um, signal is S and the receiver will get x and you have a model of the fire A.
+
+It's just like the model okay.
+
+In this case sometimes you have s and x.
+
+Then you can find your model or you have is an A.
+
+Then you can find X to for I can write for this x is a S.
+
+Plus noise. If I want to make it better.
+
+Maybe I put a variable inside of Norway's.
+
+For example, W that's standing for noise in his case, and he look for stereo.
+
+No. I just said, as I said, if you want create the model in this case, you know,
+
+signal X and you have observed X, then you can infer A your model A after inferring your model.
+
+You need estimation, uh, and see how your model is good because um, in this case you have noise also.
+
+Right. And that noise it maybe or it will probably affect your output.
+
+Therefore, um. That's a part of a building.
+
+After create a model, we need a destination. Now we're going to need your, um.
+
+No way to answer this question or find a solution the first way.
+
+Now, whether I should say one way is classical statistics that let's look at a classical statistic first briefly,
+
+and then we'll talk about that more later in classical.
+
+Statistic. In classical statistic we have tighter and tighter is a constant.
+
+And then. We can have the probability of x x theta.
+
+Well here maybe I have nodes. Let's say this diagnosis with w of it in front of us.
+
+And then you have the output here each x and then use x for estimator.
+
+And then you can predict that will be tied to a hat.
+
+In this case, tittle hat is a random variable, but this is a random variable.
+
+You are able. But this titter that you start fitted is just a constant.
+
+You can have a discreet problem, um, that you need to choose a case from several possible answers.
+
+Uh, like the airplane that we. The airplane problem that the airplane in the sky that we solved for in the first session.
+
+That was a district. We can use that as a classical statistic example.
+
+Uh, and therefore, in this case, you want to make decision based on your data, and you want to find out the probability of making a correct decision.
+
+And also you want, um, that probability to be the highest, uh, possible probability then is going to be more accurate.
+
+That is what has classical statistics. But we'll come back to classical statistics later.
+
+But let's talk about another thing that is Bayesian.
+
+In Bayesian, we use priors and Bayes rule.
+
+In session one, also, I mentioned Bayes in the Bayes rule, if you remember, but in this case for Bayesian, I can define the system like this.
+
+You have title, but this is a big text.
+
+Or in this case um, this title is random variable.
+
+Here is not constant the classical statistic.
+
+And because you have random variable you can find the probability of.
+
+X comma title. Conditional probability.
+
+If you remember from session one. X given to.
+
+Um, add to it, probably some noise.
+
+Then you get an output x from here. Then here you need an estimator.
+
+And you're going to predict I need to get tittle hat in this case words tittle hat on to a tutor boat or random variable.
+
+When you have title random variable as inputs. Um, in this case, uh, we have some information about that.
+
+Right. And that will call that um probability of theta.
+
+And we'll call it prior distribution.
+
+We know the prior distribution. Right.
+
+And based on that we can find the conditional probability that it's in a box.
+
+And the output will be x.
+
+And uh let's look at this better. Therefore, for Bayesian inference, we use Bayes rule.
+
+But there is two cases for that. It may be be this for be discrete data or not.
+
+Let's go to next page. Bayesian inference.
+
+Views. Bayes rule for this.
+
+No. Case one. Maybe we have discrete.
+
+Data. If you remember from Bayes rules, I can say the probability of titer given x.
+
+Rated this way. Um. This is smaller total.
+
+Well, we have two version of Twitter. One is capital, one is small.
+
+This one is capital. This is capital T to capital X.
+
+As you remember this is small total given small x.
+
+And we're going to say Bayes.
+
+And based on Bayes rule I'm going to have probability of tittle tattle times probability of x given to x given to two over probability of x x.
+
+Okay. In this case this is.
+
+This is posterior probability.
+
+Um this denominator is like evidence.
+
+That this um this is just evidence. The information about the data, um, that this one is.
+
+Priors. What information do you have about data?
+
+And then based on that information, you can and maybe write it here.
+
+P to to to to is progress its initial belief.
+
+Initial beliefs about what. Title.
+
+What big title actually might be? Before an experience.
+
+Before to experience. Um.
+
+Before doing any, I should say, experiment.
+
+Experiment. In this case, no.
+
+Also you are having probability of x slash titter.
+
+Thanks so much. Ditto. So this is likelihood.
+
+That is a model of experiments. Model.
+
+Experiment. In.
+
+Another word is saying if Twitter is true, I will see likes of that kind.
+
+If that is not, I see, uh, another kind of ex.
+
+That's the meaning of this likelihood now.
+
+Well, the this is about discrete data.
+
+Um, now, how about if I have. Continuous data.
+
+Data. Uh, data. Sorry. Continuous. Data.
+
+In that case, the formula will be this.
+
+I'm going to have to probably see the same title, but because it's continuous, I'm going to have a density here.
+
+And if you remember, we defined this student F is the um, p.
+
+This is for uh defined with f f x to top, uh next to to here.
+
+And then the nominator is also going to be density.
+
+Of data. Okay.
+
+In what case? We find this. And also we should deal with estimation, especially in continuous data.
+
+We need to deal with estimation after that.
+
+And for estimation um, for continuous data um we have this formula.
+
+There's continuous data. I don't like to write because it's under attack.
+
+Okay. Therefore, this would be if.
+
+Title X, title X.
+
+It's going to be. In this case F.
+
+Ta da! It's all going to be f because it's estimation, but it continues to, um, data.
+
+After you, um, use the other formula that is above in the black, then you need to estimate.
+
+Well, this is the formula for estimating. And in some in most cases, title and IX are victors.
+
+Therefore, you are going to have to to zero, 2 to 1, 2 to 2, and also going to have x1, x2 to x in okay.
+
+Now. If we want go back to, uh, see an estimation for discrete data.
+
+We are going to use this formula. I may go ahead here.
+
+To have it be a title IX, title IX, and then.
+
+Yeah. Here we're going to have probability of x to top because we work with PMF.
+
+And in this case, we may love to define p x t this.
+
+Whatever the green color is. Estimation for this trick data set.
+
+And. These are the former can revenues for that one.
+
+Okay. For example for estimation with estimation with discrete data.
+
+If we have a coin with unknown parameter store and flipped a coin many times, what can you tell about the true value of theta?
+
+If no, um, we observe x hits in n tosses.
+
+Um, let's go to next page and explain this.
+
+Differ in the example. Is. We have a coin with unknown parameter.
+
+Title coin. Uh.
+
+Wait. Unknown parameter title.
+
+And you flipped a coin. Flip it. Many times.
+
+What can you tell about the value of the. What?
+
+Is, um, baked into actually tetter.
+
+Um, in this case, if.
+
+We observe. Ax heads.
+
+In n tosses in classical statistic.
+
+In classical statistics, tipto is constant, and we see that we can use an estimator which is uh, like this to tau hat n is going to be x over n.
+
+That X is standing for number of hits, and the N is standing for total trails that we do know.
+
+This Ted thahatt n is my estimate of bias of my coin, right?
+
+But I that's all I can say in class, uh, in, um, classical statistic.
+
+But in a Bayesian approach, we can start by assuming a prior distribution and distribution.
+
+Therefore this is. That's all I can say in a constant, uh, I'm sorry.
+
+In classical. Statistics.
+
+But in Bayesian. Uh.
+
+I can do I can solve this differently.
+
+And. We start by assuming a prior distribution.
+
+Buy for [INAUDIBLE] for tat. Because the flirtation the know that the tick tick tock is a random variable.
+
+Therefore. We can pick a randomly a distribution.
+
+Your assume a distribution rate um usually is.
+
+The easiest way is you can assume a uniform distribution, for example.
+
+You can assume that this distribution is half, you know.
+
+Therefore the probability of this is half.
+
+Again, this is prior um distribution.
+
+Therefore assume. A prior.
+
+UN title, for example. Uniform.
+
+In another word, it means when you flip a coin. Distribution and division between its uniform is half and half.
+
+You may get half. A forehead and a half for the tail.
+
+Right. That means it's uniform in each.
+
+And. Uh, fully for the coin.
+
+By knowing this, the prior distribution probability.
+
+Then you can use Bayesian rule to find the probability of different values of theta.
+
+And therefore you can find what you want to find.
+
+Well, this was awesome. But you want to find. F tetter given x.
+
+Therefore, based on data and data you have observed.
+
+You can find this and therefore that's the difference.
+
+This is just a example. You see the difference by using classical statistic or using Basia.
+
+That's the difference, because in Bayesian you assume a prior probability for theta, and based on that you want to find.
+
+The value for f title is given x.
+
+That's for all the inputs, and you find the answer and then use it.
+
+The formula for f to talk given x. I wrote that one in the previous page, if you remember.
+
+Okay. Uh, and you are going to have a project based on this example.
+
+Now. Let's go a little bit, um, more specific.
+
+Be a little more, um, a little more bit specific about this Bayesian inference and see what else can we define for it.
+
+They're going to look at. Output.
+
+Of. Bayesian inference.
+
+For output of Bayesian inference. Um, you know that our goal is to find posterior distribution that will be posterior.
+
+Distribution. Therefore it depends.
+
+If you have district or continuous. For district you use PMF that you calculate probability of title.
+
+You and X for all the value of title. There's this dot for all the value of title by given x estimate to topics.
+
+You calculate this or for continuous you go b.
+
+It's um. Density. That will be p d f um.
+
+You calculate f Tik-Tok given x little x.
+
+Therefore, for this trick, you're going to have such a graph, for example.
+
+And each one. As a probability.
+
+This is tip top for different tips on like even x you'll find the probability,
+
+but for continuous that you use density you're going to have continuous.
+
+Grass protector. Okay.
+
+That will be your output, the final output. But in some cases you are maybe interested about a single answer, not a graph.
+
+In this case, the best single answer that can define your output is going to be maximum.
+
+A posterior. Probability.
+
+That briefly required in a, uh.
+
+Maximum in a, uh, posterior P.
+
+In a p m map. Now for this script to find the maximum.
+
+Uh, you can easily choose, um, the most likely value of tetra.
+
+Um, given this card as the probability for that letter is maximum.
+
+Therefore the one for this tree, the one has the highest probability.
+
+Um, is the answer right? Because the one has the highest probability, it minimizes the probability of incorrect inference.
+
+Correct. That's the point. The one has the highest probability.
+
+It actually minimized the probability of incorrect inference.
+
+Therefore, in this case. This is for this example.
+
+This is title of Mac.
+
+This is the answer. This is MP.
+
+This is Opie. The phone has the highest probability. No for continuous.
+
+It's a little bit tricky because I'm.
+
+Sorry if I choose this title as title map because I look at instead I have the highest value.
+
+For example, here, uh, if I want to be less specific and make it.
+
+Look good. Let's do it.
+
+Therefore, in this case. Like this.
+
+Be correct. Correct. This case, you see that you have the maximum probability for that title.
+
+Can I call that title title map? Because I choose the one that has.
+
+The highest. Um. Value.
+
+The answer is no, because in the continuous.
+
+We know that for each value the probability will be zero.
+
+Because this is continuous. This is not discrete. Therefore, that's not the right answer to it.
+
+But I can tweak it a little bit and say, how about I choose the probability around that neighborhood,
+
+as in as a highest, not only for just one point of chapter,
+
+but I give it kind of a range and say, for example, from this one, this area to this area,
+
+I define it this way because your answer for continuous probability is just misleading.
+
+It's better to. Define a neighborhood of that and say that standard that will be denser.
+
+In other words, it's better to report the conditional expectation, you know, average for the certain neighborhood.
+
+Then we work with continuous um, continuous version, the um, uh version.
+
+Therefore, we are going to help. Expectation of title given x x is equal to x, and I define it as title f.
+
+Title given x. The title.
+
+Okay. But remember, as far as output for posterior distribution, the best option is to, um,
+
+take the whole entire plot because it will give a distribution a probability distribution for different points.
+
+But if you want only one answer for to one answer that, um, represent the output posterior distribution, but it's district.
+
+You choose the one title that define a state on the map that has the highest probability.
+
+But when it's continuous, you need to take average of the probability of that neighborhood of that.
+
+Um, want the highest, the highest um.
+
+Probability value, because you cannot define it only for 1.1 is continuous.
+
+No. Let's look at least mean.
+
+Squares. This commission.
+
+In other words, what's the mission in the absence of some information?
+
+If we look at this example. You have f to to.
+
+Because it's estimations if tittle tattle is on Twitter.
+
+And if the estimate of one over six for the value of 4 to 10.
+
+Want to find estimate. For this question.
+
+Uh. Find an. Estimate.
+
+Value c. Name it c. Estimate c.
+
+Estimate value for theta. Nimitz. Fine estimate C to.
+
+Minimize. To minimize error in another word, but we wrote it this way.
+
+Expectation of title minus C to the power of T.
+
+Now the question is how should I find optimal?
+
+To find optimal C. We can say, um.
+
+Let's look at this. Um, better because we can find optimal C, then error is minimum, right?
+
+Let's look at this. E to two minus C to the power of two.
+
+And. In this case.
+
+We can. Say, um.
+
+When we look at this and insert this, we can see.
+
+Expectation of 2 to 2 minus to.
+
+See estimation of total. If you remember from the maths high school math class C supporter two.
+
+In a lot of what you have, you're going to, uh, you're expanding the.
+
+Linearity of expectation by using the general formula for in a match that a minus b to the power of two is a two minus two,
+
+a people must be to the father of two. No.
+
+My goal is to minimize this, right.
+
+This value uses this kind of error to minimize this value.
+
+Um, winning a game from high school that you need to get derivatives, right?
+
+Um, but in this case derivatives with respect to C, therefore.
+
+D, e, d, c directives will be for the first term will be zero because I don't have any C for the second term will be.
+
+Negative two in total, and then for the third one to be two.
+
+See our. Minimize this by getting directive and making derivative equal to zero.
+
+That's the idea. Okay. Therefore this means.
+
+And that's right it better to e teta plus two C equals zero.
+
+And then you find C from here. That's c would be e.
+
+Tuttle. This is optimal estimates.
+
+This is optimal. Estimate that we can do here and is telling me that C is in total.
+
+And in this case what is it ETA to expectation of teta.
+
+That will be the value in the middle of four and ten.
+
+That is going to be here for example. That is, that is C and the value is seven.
+
+The mean between the mean for this video from 4 to 10 would be seven, right?
+
+That expectation value ITR is seven.
+
+Therefore c seven. Each item is seven.
+
+Then C is going to be seven.
+
+That's that I do foresee. No.
+
+We if you look at this picture exactly here because remember I told you point estimate.
+
+See for this graph by minimizing e what the question was telling you.
+
+Minimize this to minus c to the power of two.
+
+Right. And I proved that c is equal to.
+
+Therefore I can say e tittle minus e substitute is.
+
+This is substitute for c into term.
+
+To the power of two. And this is going to be, if you remember this, a what does this define this definition for Ratter.
+
+Right. Therefore this is.
+
+Optimal mean square error. Optimal.
+
+Maybe a little with blue color. The same.
+
+Different uses. Optimal. Mean.
+
+Square. No.
+
+Also, we defined, um. Um, least mean square.
+
+Least mean square. Um, well, this mean square.
+
+Also, I can write here. Um, you can show it with l m s.
+
+Estimation of titer based on X, no.
+
+When we have data means we can compute a posterior distribution or conditional distribution, right?
+
+Therefore, in this case it means E.
+
+To minus C to the power of two.
+
+That is error. We can define this for.
+
+Conditional probability when x is equal to x.
+
+Sorry. This is minimized.
+
+Minimized by. See.
+
+That C is E.
+
+Expect a sharp texture when x is equal to x.
+
+Another word is saying if you want to minimize the LMS LMS, the least mean square report the conditional estimation based on data you have.
+
+Remember that we said we have a title random variable.
+
+And then we define. We can define the probability distribution for that.
+
+And then we define x. And then we define estimator.
+
+Calculate estimator. And at the end I want the error here be the minimum amount.
+
+In another word, conditional expectation that we define here this.
+
+We want to define a C somehow that um we have minimum error.
+
+But again in reality we are not going to have only one x because x is a vector and can be X1X22XN and.
+
+Also, Twitter can be a big draw to Tipto wanted to to settle in and this will create multi-dimensional um.
+
+Problems. Um. It will be a little bit more complicated.
+
+Okay, now, I told you all about the Bayesian. Now we go back to classical statistics that we cite briefly at the beginning.
+
+Right. Prosthetic got no status as a classical statistic.
+
+I told you that Tito is going to be a constant.
+
+And when you have that constant, you can find the probability of x.
+
+For that certain title. And remember here there is no conditional probability because we will remove the classical statistic.
+
+Then you're going to output x. You're going to have estimator.
+
+And you're going to predict tip top hat to top hat is going to be a random variable.
+
+And you'll put let's put some noise also here. Therefore in this case we have unknown parameter that's small data as an input.
+
+And in a measuring device that um also has um some noise to it.
+
+And we get observation of x that um, the observation of x that x value, it depends on that input data.
+
+Um, here the input data is just a number.
+
+Um, it is not like Bayesian. Even for Bayesian the input is random variable.
+
+Therefore here for classical statistic.
+
+We don't have conditional probability. And Tito is not a random.
+
+And. But the only thing is again we can have vectors of x and Chittoor.
+
+Therefore, in general I can write that probability like this.
+
+Probability of x one to x n.
+
+Or x one to x n. But here is a semicolon is not conditional to to one to it.
+
+And again, these are small data. Now they have different problem types that we are going to talk about it.
+
+The first one is. No, sorry.
+
+The first one is. Hepatitis testing.
+
+In some case, we have to choose only a small number of models.
+
+For example, you have a coin with an unknown biases.
+
+You may say half or 3 or 4.
+
+You flip the coin several times, and you want to decide that the true bias is going to be half, or is it going to be?
+
+Whose uncle turtle is half or tetra, can be 3 or 4.
+
+Therefore, as I said, you flip the coin several times and you want to decide which one of these is correct.
+
+That's it. But not all of is this. Is this much.
+
+Easy. You may have. Composite.
+
+References. You have a coin?
+
+And you have to talk. Call that the bias half or.
+
+Maybe you say the boy is not half.
+
+Is not half. This is more complicated because.
+
+When you say it's not have. What's the number is one over 6145314.
+
+Right. The first there is so many cases behind that title is not have.
+
+Therefore you do experiment and you want to decide which one is true.
+
+But. As I said, it's a little bit more complicated than you look at.
+
+You need to look at more cases. In both cases after that, you have, you're going to have.
+
+Estimation. With design estimator that the output is set to a hat to keep estimation error small and as small as possible.
+
+And in this this means error t to hat.
+
+Minus tiptop should be really small. Remember to try just random.
+
+Since x is random. But Peter Small, the input is a number.
+
+Um, distribution of data, that is, depend on the distribution of x and they will get affected.
+
+But that small tipped off. Na based on whatever we set here we can define I think I explained a little bit before, but we can look at it better.
+
+Let's look at the maximum. Likelihood.
+
+Destination. Maximum likelihood is excellent estimation.
+
+Remember the, the data that, um, we observed that x.
+
+Um. We observe each eggs for a specific small titter, right.
+
+And then based on that we can calculate probability of etc. and it will tell us.
+
+Under specific title. Um, that x that we observe have certain probabilities.
+
+Probability. For each theta there's one x and then x has a certain probability.
+
+Therefore in another word here we want to say.
+
+Model. With.
+
+Unknown. Permettre.
+
+Yes. It's going to be something like x is almost the probability of x for.
+
+Different X's for different titles. It means pick data that makes that of most likely.
+
+Picked it up that. Make.
+
+Detour. Most likely.
+
+As. Theta hat.
+
+Email. That is the argument of min max.
+
+Um, Max Teter.
+
+Of the probability of x x.
+
+Title. In another word.
+
+It just telling you that. You picked title that that title will for that certain title, you will end up to max probability,
+
+and that max probability will bring the error law lower right.
+
+And that will be the best. And that will be the output to to hats for your um.
+
+Max likelihood that tipped your hat to max likelihood would define it as argument of max probability or small tip to.
+
+This email. This email is stunning. For max likelihood estimation.
+
+Well this is this formula is when you work with discrete data set.
+
+But remember if you work with continuous data set instead of this p x you're going to have f x right f of x.
+
+That's the difference. No. If you compare this to Bishan, remember trapezium.
+
+In previous page we talk about map estimation.
+
+If you compare it to that list, look at that and see.
+
+If you can compare them. For that one.
+
+We had him because it's Bayesian.
+
+We're going to work with conditional probability. Um, for Bayesian.
+
+We define it as map. If you remember.
+
+Therefore, in this case. I'm going to have.
+
+To to hats. Map.
+
+Uh, and actually, this is a small detail. That is equal to.
+
+Hard max to turn probability off.
+
+Beta to ace. To text.
+
+That will be tater hat map. And if I want to write the formula is of that probability, I will write it this way.
+
+We had the formula. We had the formula for this from the base year.
+
+Right? Uh, this is right.
+
+The two prior firsts, the Priory, uh, Coletti and then times.
+
+P x. Title X Ted.
+
+Over. Clicks. Clicks.
+
+Therefore here we want max this value.
+
+Um, the whole, the value. Uh, we want to max this value for all theaters, small theaters, and we end up to,
+
+because we have prior distribution to calculate posterior distribution in a Bayesian.
+
+Right. And if you look at this because we want to max that, um,
+
+the term is in the denominator p x x is going to be constants because it's not dependent to Twitter.
+
+Right. Therefore easily I can cross it and say let's get rid of this term.
+
+Then I want to fine to to Max, since I should find this value r circle with the green color,
+
+the max value of that, the denominator p x x is not dependent to top.
+
+Therefore I can just cross it. I said don't don't bother with that.
+
+To only look at prior distribution P to to to stop times a probability of x given theta and.
+
+If you look at it better and want to compare it, or compare this to together, this one is for.
+
+Bayesian um, this one, the maximum likelihood estimation that we have up here, we can compare this together and see what can I say?
+
+I must say, um. Just look at it carefully as see if Priya Peteter Teter.
+
+In Basia. Bus constant.
+
+Then to to have to to head map for position is like ta ta had one maximum likelihood estimation.
+
+Therefore, if you are in a Bayesian and you assume.
+
+Um. Because you assume a priors on Twitter that is uniform.
+
+Then all two doors are going equally likely, and then maximum likelihood estimation that I had now is going to.
+
+The singer of TikTok had not. I think that's it.
+

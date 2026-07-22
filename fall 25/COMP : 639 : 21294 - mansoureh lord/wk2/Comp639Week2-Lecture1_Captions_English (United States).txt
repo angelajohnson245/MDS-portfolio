@@ -1,0 +1,409 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Random variables. Random variable is an assignment of a value to every possible outcomes.
+
+If experiment happened and I am going to have the outcome of that experiment.
+
+For example, if this is the outcome of my experience as this.
+
+Uh. These are the students of the class that I create and sample space of the student of the class that are named Omega.
+
+No experiment happen as I said.
+
+Now I can choose random student and measured, for example, the height of that student, and in this case I'm going to have height.
+
+In inch. I randomly choose this student to height, for example 60, 41, 72.1, and so on.
+
+Therefore, I'm going to end up to a number, in this case in interest.
+
+Right. We have um, in this case, we have a function from sample space to real numbers that each edge edge is the random variable.
+
+For right. When you have a single poverty experiment.
+
+You may have multiple random variables.
+
+For example, here I also can find the weight of the students.
+
+Therefore, in that case. The way the student I chose this student.
+
+To wait is to student find the weight of the students.
+
+Therefore, I can choose students. Any student and measure the rate.
+
+The whole point is, as I said, we may have multiple random variables for a single probability experiment.
+
+Also I can define object like.
+
+H4. US 2.5in.
+
+Default definition for a random variable.
+
+Mathematically. Is not a variable.
+
+It is a function from the sample space omega to a real number, because in this case I can define unknown.
+
+You can find a h bar here, that h bar for this value here for this 60, who would be uh, 150, because 2.5 times 60 will be 150.
+
+You can do 72.1 times 2.5 and find the value here and so on.
+
+Therefore, as you can see. Random variable is a function from sample space omega to a real number.
+
+Random variable can be discrete or continuous, like 60 is random in a district variable, but 72.1 is continuous.
+
+There is difference between random variable and numerical variable here.
+
+We usually show random variable with capital letters capital X and numerical variable with small x.
+
+Therefore, capital X is random variable and is a function.
+
+This is random variable.
+
+It is a function. That this function.
+
+Is from only the sample space to real numbers.
+
+To real numbers. No small x is numerical value of function.
+
+Therefore small x belong to that or real value.
+
+The random variables can take different values.
+
+Let's look at this example.
+
+If I have Omega as this sample space.
+
+Omega. I can.
+
+Find p x x.
+
+That is, capital x, as I said, is random variable probability of the random variable capital X for each numerical value small x, a small x is here.
+
+I want to know how. How likely particular value will happen here.
+
+For example. Here. If. I take a subset here and the probability of all of this.
+
+Out of here. To this probability.
+
+And for this one, for example, I have.
+
+This much probability for these two.
+
+Right hand up, for example, for this probability.
+
+We can calculate probability of numerical value and we present that probability using a ball.
+
+As you can see right. And.
+
+In this case we are going to have a bar graph.
+
+In some case is going to be to talk about total probability of different outcomes that end up to the probability of value.
+
+Therefore, p p x x is probability that a random variable takes on the numerical value x.
+
+Let me write it for you. X x is.
+
+Probability. That random variable.
+
+Random. Right that it takes.
+
+And the numerical. Value.
+
+Small lakes. That random variable is capital X.
+
+In another word, I can write it this way. P x r x.
+
+Is equal to probability of random variable.
+
+Takes on a numerical value a small x.
+
+I can write it this way. The probability off that you belong.
+
+Omega. It means. All outcomes.
+
+All outcomes such that. X w.
+
+Is going to be small likes. With this definition.
+
+And by looking at that bar graph, you should recognize that probability of random variable x.
+
+For a numerical X, isn't it? Is never will be a negative number, right?
+
+Because all bar graphs are showing you a positive value.
+
+Therefore, probability cannot be -0 or bigger than zero.
+
+Also. If you add up all the probability of random value for different numeric, um, numbers values, you should end up to one.
+
+Let's look at an example. Example.
+
+In this example, I want to flip a coin over and over until we get hit for the first time.
+
+Therefore, flip a coin.
+
+Until. You get.
+
+Had. For first time.
+
+Or until you get the first head right.
+
+There is many possibilities here.
+
+Let's look at all possibilities. Look at all possible outcomes.
+
+You may flip the coin the first time you get hit.
+
+Right. In this case, it's a quote one. You may flip the coin twice.
+
+The first time get tail and then get had access to.
+
+You may flip the coin so many times.
+
+But eventually you would get hit.
+
+If in this case x is k. You're going to have k minus one tail.
+
+And then after all those you get the first head.
+
+No, I want to know what's the probability of.
+
+Okay. The probability of x k.
+
+Based on definition that we saw in a previous page.
+
+Is going to be. Probability of x equals k. Means the probability of t t t until eventually you get het.
+
+What's the probability of this? If the probability of getting hit is p.
+
+Therefore, the probability of getting tail is one minus p, and in this case.
+
+I have chain minus one. Of those.
+
+Please. Therefore, one more time, the probability of if the probability of getting a head is p.
+
+That's with BP and this side are going to have.
+
+So many times that the probability of each one is one minus p.
+
+How many of those t do I have? K minus one.
+
+It's one that will be the answer for k equal 1 to 2.
+
+As many as you want. This is the formula for geometric PMF probability mass function.
+
+It's geometric. Geometric PMF.
+
+If you want to draw it. You can write this way.
+
+P, x, k or x.
+
+If X is one you are going to have. If x is one, it means you flipped a coin once and you got hit.
+
+You got hit the first son. Look at here talking about this.
+
+Therefore the probability of that would be p.
+
+Remember. If you flip the coins twice and then not the first time, the second time you get hurt.
+
+I'm talking about this one. Then in this case, probability of getting hit is p and probability of tail is one minus p.
+
+I'm in the right place. For three.
+
+I'm going to have t t and therefore p one minus p to power two.
+
+And you continue. As many times you want, you can see that each bar is smaller than the previous one, because getting one minus p each time,
+
+each time you get one more one minus p, and this make the bar will be kind of smaller.
+
+Okay? No. If I want to know, how should I calculate?
+
+A PMF. There are steps.
+
+And you should go through these steps. How to compute.
+
+A p m. Finally, I told you the PMF is probability.
+
+Mass function. Three steps.
+
+Step one. Collect all possible.
+
+Outcomes. For.
+
+Forest X. Is equal.
+
+To variable small x, then.
+
+At. Their probabilities.
+
+And eventually repeat this.
+
+For all small axis.
+
+You still get an example. I'm just used to.
+
+Consider. To.
+
+Dependent. To assess.
+
+After. Foresight.
+
+The ice. If.
+
+If is standing for outcome.
+
+Off first. To.
+
+S is standing for outcome.
+
+Uh. Second. Row.
+
+And. I'm looking for X to be the minimum of f s.
+
+Each of these f s x are random variable.
+
+For example, if I throw that in the dice and the first time.
+
+At home of the first time I get to. Again, iterate, I get three.
+
+Therefore x is the minimum of these two will be two, right?
+
+Therefore, you may notice that you should calculate p x1 x2 x3 x4.
+
+Right. Let's do it for one.
+
+At least one case. Then you see.
+
+Arrested for criminal. This is stunning for f first round S second round.
+
+For side one, two, three, four and make it one, two, three, four.
+
+In each one. And I want to know what's the probably at least to get one case where the probability of x two.
+
+It means get the minimum to poverty, minimum of two terms that give me number two.
+
+Okay. Therefore mature.
+
+Sure it the first time. There's different cases in here.
+
+Let's look at one case. I tried the first time I got to.
+
+The second time I got to. Therefore.
+
+I'm going to have these cases right now.
+
+As you can see, the answer for this case will be to the minimum will be two.
+
+Therefore, I will end up to five times one over 16 because the probability of each cell is one over 16 over five.
+
+Five over 16 would be five over 16.
+
+But I think you should go through all those steps that I'm not going to.
+
+But you should go and you should find the probability of X1X2.
+
+Probability of x three. Probability of x four. And follow all those steps.
+
+Okay. Binomial.
+
+Panic. If X is number of hits.
+
+In. An independent.
+
+Coin tosses.
+
+Then. Let's define.
+
+P. Uh. Um. H.
+
+Hit the probability of hit B.
+
+P smoking. I want to know what's random number of.
+
+Total number of head. That is, each case head is that each case has hit.
+
+But in this example here, let's define in to be four, because here I'm saying x is number of head in an independent coin tosses not.
+
+I'm saying let and be four to make it simple.
+
+I want to know what's the probability. Of x two.
+
+Probability of x two means. I have two hits.
+
+What's the probability of having two hits then?
+
+An equal four. An equal four means four independent coin tosses.
+
+Let's look at it. If I need.
+
+If I should. Toss the coin four times, and I want to know how much is the probability of having two heads?
+
+It may be different. Jesus happened.
+
+Let's look at different cases I may have had had tell tale or.
+
+At tale tell. Him.
+
+Tale. To head for.
+
+Tail had his tail. Or.
+
+Tell her. Mhm. Take that. Or.
+
+T t t h s. Therefore, as you can see, there is six different outcomes I may have and I need to know the probability of each one.
+
+And then do addition. Right.
+
+That's the first step again p x2.
+
+It means what's the probability of random variable that takes value two.
+
+And in this case value two means having two hits.
+
+Okay. Remember, the question is telling us that the probability of getting ahead is P.
+
+And in each of these cases I have two hits.
+
+Therefore I'm going to have to do one of two.
+
+If the probability of getting hit is p, therefore, the probability of getting tail is should be one minus p.
+
+And I have two tails in each of this. One minus P to the bottom of two.
+
+How many do I have? Six different cases.
+
+Can I write this better? I guess. I can't write it.
+
+I can define the coefficient of binomial PMF as this way.
+
+As a combination that because order does not matter.
+
+Here is the six I can say for to combination to.
+
+P21 minus P to the power of two. That combination comes.
+
+To choose two items. From his set of four.
+
+When, um. Or that it doesn't matter.
+
+And I'm sure you know that the combination formula based on core two, it will be.
+
+This formula. Two factor of two factorial and this is equal to six.
+
+No. In general. Can I say p probability of x.
+
+It's less mutilated persons in general.
+
+In general. If I have any tosses.
+
+And she hits. This formula would be.
+
+Probability of x k is going to be in k.
+
+Probability of k one minus p.
+
+To the power of n minus k that k can have any value 012N.
+
+That this has a shape.
+
+If you if you graph this one. It's great to have this shared.
+
+A little bit awkward. Bell curve. You know, shape when n is big.
+

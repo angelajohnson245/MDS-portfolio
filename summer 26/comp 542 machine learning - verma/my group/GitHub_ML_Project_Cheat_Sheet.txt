@@ -1,0 +1,180 @@
+
+# GitHub + ML Project Cheat Sheet
+Repository:
+https://github.com/naeem-chaudhry-476/melancholy-modeling
+
+========================
+NAVIGATION
+========================
+
+Go to home folder
+cd ~
+
+Go to project
+cd ~/melancholy-modeling
+
+Go to Desktop
+cd ~/Desktop
+
+Current location
+pwd
+
+List files
+ls
+
+List hidden files (.git, .gitignore, etc.)
+ls -la
+
+========================
+GIT BASICS
+========================
+
+Check repository status
+git status
+
+See connected GitHub repository
+git remote -v
+
+Download teammates' newest changes
+git pull
+
+Stage all changes
+git add .
+
+Stage one file
+git add filename
+
+Commit changes
+git commit -m "Describe your changes"
+
+Upload commits
+git push
+
+========================
+BEFORE EVERY WORK SESSION
+========================
+
+1. cd ~/melancholy-modeling
+2. git pull
+3. git status
+4. Start coding
+
+========================
+AFTER EVERY WORK SESSION
+========================
+
+1. git status
+2. git add .
+3. git commit -m "Meaningful message"
+4. git push
+
+========================
+VIEW HISTORY
+========================
+
+See commit history
+git log --oneline
+
+See what changed
+git diff
+
+See staged changes
+git diff --staged
+
+========================
+IF SOMETHING GOES WRONG
+========================
+
+Cancel current command
+Ctrl + C
+
+Discard changes to ONE file
+git restore filename
+
+Discard ALL unstaged changes
+git restore .
+
+Unstage a file
+git restore --staged filename
+
+========================
+IF SOMEONE PUSHED BEFORE YOU
+========================
+
+Always run:
+git pull
+
+If there are merge conflicts:
+- Read the conflict markers.
+- Keep the correct code.
+- Save the file.
+- git add .
+- git commit
+- git push
+
+========================
+CREATE NEW FILES/FOLDERS
+========================
+
+Create file
+touch filename.py
+
+Create folder
+mkdir foldername
+
+========================
+PYTHON ENVIRONMENT
+========================
+
+Create virtual environment
+python3 -m venv .venv
+
+Activate (Mac/Linux)
+source .venv/bin/activate
+
+Install packages
+pip install -r requirements.txt
+
+Save installed packages
+pip freeze > requirements.txt
+
+========================
+JUPYTER
+========================
+
+Launch notebook
+jupyter notebook
+
+Launch JupyterLab
+jupyter lab
+
+========================
+COMMON PROJECT COMMANDS
+========================
+
+Find project
+find ~ -type d -name "melancholy-modeling"
+
+Clone repository (only once)
+git clone https://github.com/naeem-chaudhry-476/melancholy-modeling.git
+
+Open VS Code (if enabled)
+code .
+
+========================
+GOOD TEAM HABITS
+========================
+
+✓ Pull before you code.
+✓ Commit small changes often.
+✓ Write descriptive commit messages.
+✓ Push after finishing a logical task.
+✓ Avoid editing the same notebook as someone else at the same time.
+✓ Communicate before reorganizing folders or renaming files.
+
+Example commit messages:
+- Add CatBoost baseline model
+- Clean NHANES dataset
+- Add EDA visualizations
+- Update README
+- Fix preprocessing bug

@@ -1,0 +1,30 @@
+digraph Q3_UML_University {
+	nodesep=1.0 rankdir=TB ranksep=1.1 splines=polyline
+	fontname=Helvetica
+	STUDENT [label="{STUDENT|student_id : String (PK)\lfirst_name : String\llast_name : String\lemail : String (unique)\lphone : String\l|enroll(course)\lgetGrades()\lgetEnrollments()\l}" fontsize=11 shape=record]
+	DEPARTMENT [label="{DEPARTMENT|dept_id : String (PK)\ldept_name : String\lbuilding : String\lphone : String\l|getProfessors()\lgetCourses()\laddProfessor()\laddCourse()\l}" fontsize=11 shape=record]
+	PROFESSOR [label="{PROFESSOR|prof_id : String (PK)\lfirst_name : String\llast_name : String\lemail : String (unique)\lrank : String\l|getCourses()\lgetDepartment()\l}" fontsize=11 shape=record]
+	COURSE [label="{COURSE|course_num : String (PK)\lsection_num : String (PK)\lsemester : String (PK)\ltitle : String\lcredits : Integer\l|getEnrollments()\lgetTA()\lgetProfessor()\l}" fontsize=11 shape=record]
+	ENROLLMENT [label="{ENROLLMENT|student_id : String\lcourse_num : String\lsection_num : String\lsemester : String\lgrade : String\l|setGrade()\l}" fontsize=11 shape=record]
+	{
+		rank=same
+		DEPARTMENT
+		PROFESSOR
+		STUDENT
+	}
+	{
+		rank=same
+		COURSE
+	}
+	{
+		rank=same
+		ENROLLMENT
+	}
+	DEPARTMENT -> PROFESSOR [arrowhead=none headlabel="0..1" labeldistance=1.5 taillabel="0..*" xlabel=employs]
+	DEPARTMENT -> COURSE [arrowhead=none headlabel=1 labeldistance=1.5 taillabel="0..*" xlabel=offers]
+	PROFESSOR -> COURSE [arrowhead=none headlabel=1 labeldistance=1.5 taillabel="0..*" xlabel=teaches]
+	STUDENT -> COURSE [arrowhead=none headlabel="0..*" labeldistance=1.5 taillabel="0..*" xlabel=enrolls]
+	STUDENT -> COURSE [arrowhead=none constraint=false headlabel="0..1" labeldistance=2.0 minlen=2 taillabel="0..*" xlabel=TA]
+	ENROLLMENT -> STUDENT [arrowhead=none style=dashed]
+	ENROLLMENT -> COURSE [arrowhead=none style=dashed]
+}

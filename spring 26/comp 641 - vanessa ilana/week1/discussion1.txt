@@ -1,0 +1,103 @@
+Stage 1: Business Understanding 
+    Question: 
+    How can a bike-share company increase the number of of casual riders who convert into annual members?
+
+    Analytics problem: 
+    To indentify behavioral differences between casual riders and annual members to understand which usuage patterns are related to membership conversion. 
+
+    Stakeholders:
+    * Marketing team
+    * Business strategists 
+    * Operation Managers
+
+    Goal:
+    To analyze ride behavior to determine how casual riders use the service differently from annual memebrs and indentify oppurntunites for targeted marketing strategies that can encourage membership sign-ups. 
+
+    Constraints:
+    * Only historical ride data to be used 
+    * No perosnally identifiable information 
+    * Look at most recent 12 months to reflect the current usuage trends
+
+
+Stage 2: Data Understanding
+    Data source: 
+    A historical trip data from a bike-share program, where each row represents a single bike ride.
+
+    Key variables include:
+    * Ride type (casual vs. member)
+    * Ride duration 
+    * Start and end times of ride
+    * The day of week and month 
+    * Start and end station location 
+    * The bike type 
+
+    Data issues identified:
+    * Ride durations with negative or extreme value service
+    * Missing station names or IDs
+    * Inconsistent formatting across monthly 
+
+    Summary metrics:
+    * Average ride length by rider type 
+    * Number of rides by day of week 
+    * Seasonal trends within the casual vs. member usage 
+
+Stage 3: Modeling 
+    Analytics goal:
+    To classify rides based on rider type and indentify which features most strongly distinguish between causal riders from members,
+
+    Modeling approach:
+    * Two classes: 
+        * Casual rider
+        * Annual member 
+
+    Feature examples:
+    * Ride duration 
+    * Time of day 
+    * Day or week
+    * Bike type 
+
+    Initial model:
+    * Logistic Regression or Decision Tree 
+        * Why?
+            * These models allow for interpretability, which makes it easier to explain which factors have an infelicne on membership behavior and could be possibly converted.
+
+Stage 4: Evaluation 
+    Success criteria:
+    * Model should indentifybehavior patterns that differntiate casual riders from memebers
+    * Reuslts should show consistency with exploratory data analysis findings 
+
+    Evaluation metrics:
+    * Accuracy 
+    * Precision and recall 
+    * Feature importance or coefficient analysis 
+
+    Business evaluation:
+    * The analysis is successful if it provides clear inputs that can inform marketing campaigns, like when and how casual riders are most likely to convert.
+
+Stage 5: Deployment 
+Deployment actions:
+* Target the casual riders with promotions during the hihg-usage periods, could be weekends, summer weekends, etc. 
+* Offer a trial membership based on ride duration or frequency 
+* Adjust pricing or messaging based on the identified usage patterns
+
+##################################################
+Reasoning as to why this is a good data science question:
+
+
+This is a strong data science question because it starts with a clearly defined business objective of understanding how to increase membership conversions. It also ties that objective directly to measurable behavioral data. It is focused on patterns that can be extracted realistically from historical ride logs. This approach helps prevent the use of unobservable factors such as individuals' personal motivations. The question also works with the CRISP-DM framework by connecting the business needs to available data, which makes sure the analysis is actionable, appropriate, and grounded in real functional decisions. In all, the approach demonstrates how data science can inform targeted strategies that support membership growth for the business. 
+
+
+
+
+
+#############
+
+
+Hi Janeth, 
+
+I loved reading your response in 'Domain: Dental Healthcare.' I thought it was really cool how you linked each step of CRISP-DM to the dental field. You did a great job of framing the no-show problem. You made it very clear how to separate factors at the meeting level from factors at the patient level. I think that depending on only one forecast makes a complicated issue too simple. To move forward, it would be smart to use a model that makes daily planning easier. This can help turn expectations into real changes in the way things work. You could include a feature that allows the clinic to monitor the model and make modifications as necessary. This allows you to account for how the amount of no-shows may vary over time when seasons or restrictions change. Another issues to look out for is the overbooking predicted no-shows might translate to strain on staff if the model overestimates cancellations.
+
+
+
+
+

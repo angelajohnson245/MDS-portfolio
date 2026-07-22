@@ -1,0 +1,309 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Expectation. Let's start with an example.
+
+Example. If you play a game.
+
+That has. $1.
+
+With probability. Of one over six.
+
+$2 with probability of one over two and $3 with probability of one over three.
+
+Then how much will you get? If you play.
+
+Taking on so many times.
+
+Okay. As you can see.
+
+For example, one we have the probability of one over six.
+
+For two. We have.
+
+Probability of one over two. And for three.
+
+Yeah. That's probably. Denver is only a start for one.
+
+You get $1. Probability of one six times one plus half times.
+
+Um. Two plus one, two times three.
+
+It will be equal to 2.9.
+
+This is the average pay. If you take those probabilities.
+
+Her log frequency. With some payments, with some pay off.
+
+Therefore this means. The sigma x p x x times the x.
+
+I wrote this Bayesian PMF probability mass function.
+
+And this is just give us something new that we call it expectation.
+
+In another word, this is probability of different numerical variables.
+
+Values times numerical values.
+
+That equality expectation. Therefore, if I want to write.
+
+The definition for expectation. Put your expectation.
+
+Definition. By definition, expectation will be E.
+
+X in a bracket of sigma x x that probability p x x.
+
+In other words, this is telling you that is the center of gravity of the graph that we have or center of the gravity of.
+
+In this case, it give you an example.
+
+The other side, it gives you the center of this graph that is 2.5.
+
+2.5 is the center of this graph center of, uh.
+
+Should I set the graph study? Center of gravity.
+
+Center of gravity. Therefore.
+
+Expectation gives you the center of gravity and gravity of objects.
+
+Since a center of gravity is when you put a pin there.
+
+And the graph is stable and does not fall from one side to another side.
+
+Let's look at another example. Therefore this is definition.
+
+Look at our example. If I have this graph.
+
+P x x f x.
+
+Uh huh. For each value zero, 1 to 2 and minus one and.
+
+For each one, the probability is one over n plus one.
+
+They have the same probability. That's the power of reaction.
+
+Right. This kind of uniform, they're uniform, uh, on their uniform on zero 1 to 2 N.
+
+What's the expectation for this group? The expectation.
+
+Pretty will be. Each one based on a formula x small x first is zero times the probability one over n plus one,
+
+the last because the formula says sigma one times the probability of that plus two times the probability of that, and so on until.
+
+N times one over and plus one.
+
+Therefore I can say one or and plus one.
+
+Character from this. And then I'm going to have zero, one, two, two.
+
+Then. If I want to solve this, I know that if I add all these values zero, one to to n,
+
+the answer will be n times n plus one over two should have that from the previous math class.
+
+Therefore, in this case I'm going to end of n over two.
+
+While I solved it, I get the answer in over two, but it's really obvious when you look at the graph, because for all the.
+
+Um, x is from zero to n, you have the same probability.
+
+It's really obvious that the gravity of this object is going to be here, and the value is in order to.
+
+Therefore, the center of gravity is in the middle. Since the graph is symmetric and the answer is and were to.
+
+Okay. Let's look at. Properties of expectation.
+
+If I have a sample. Omega.
+
+This is one of the. As we learned before, capital X is a function that maps points to the real um.
+
+Line of the values x. In this case, I'm going to have an example for this to one value like this.
+
+This one. Here and here.
+
+No. I can define why it's a function.
+
+A previous random variable. Therefore, I say y is equal to j x.
+
+And this is why. In this case, I may say this to come here and this to relatives.
+
+Come here. Amen.
+
+Use definition, whatever we know so far to calculate why.
+
+But remember, this is capital Y. Like we had capital X before.
+
+Now we have capital Y. As I said, x is a random variable.
+
+Therefore. Uh, necklace.
+
+Noctis can't touch X. Okay now.
+
+In this case, I can write e.
+
+Of the VI, chapter VI expectation of the VI.
+
+Based on a formula, I should say Sigma VI.
+
+Why? Multiply to probability of y capital y.
+
+Yeah. More complex. This is a little bit hard.
+
+It will be easier if I write it this way.
+
+Capital wise. Expectation. Capital Y is the sigma of X instead of y.
+
+I would say. G x.
+
+Probability of x x.
+
+This is much easier to calculate.
+
+Then you have y equals x. And then in general.
+
+We're going to have to fix the expectation of G6.
+
+Is not going to be equal with expectation with a G.
+
+Expectation of x. The only time these two will be equal are Vin Jesus linear.
+
+Therefore, the first one is this one. This side.
+
+And say e.g. E. Expectation of GFS.
+
+It means the average of a function.
+
+Um has random variable. The average of a function and monitor.
+
+But this side is saying the function of the average.
+
+These are different and the only way they both can be equal only if G is linear.
+
+Let's look at some properties. Oh, actually, property is not the whatever I said so far.
+
+I just first introduction. Okay, let's look at some properties.
+
+If. Alpha and better.
+
+Uh, constant. Constance.
+
+Then I can say. Expectation of also.
+
+His offer. An example of that is like when I say expectation of two.
+
+Equal to why? Because the expectation of two will be two times the probability of two.
+
+And in this case, probably of two is one. Because two.
+
+Here is a random variable. Is a random variable if all outcomes go to two.
+
+Therefore this random variable if all outcomes go to two.
+
+Then the probability of two automatically will be. Because probability of x two is one and the value is two.
+
+Therefore being. Substitute in the formula. Um, I'm going to have two times one, actually.
+
+Therefore, from now, the expectation of the constant value is that constant.
+
+That's all you need to know. Okay, this goes one thing.
+
+Next, the expectation of alpha X is going to be alpha.
+
+Expectation of x. For example.
+
+Expectation of 2.5.
+
+At. Is equal to a point five expectation of each.
+
+In another world if you multiply. Number by 2.5.
+
+Then the average also get multiply by 2.5.
+
+Right. Okay. And you can also prove this.
+
+This is easy. If you want to prove it just say expectation of for x is going to be based on formula checks m t x p.
+
+X. Then in this case, we'll be.
+
+Mhm. Easter eggs and grapes.
+
+Right. Uh. For eggs. Time.
+
+Probability of x x. I can bring the offer out of that.
+
+Sit more. Right.
+
+And then this is going to be our alpha here eggs.
+
+Because in the finish we proved it.
+
+Next one expectation of alpha x plus beta.
+
+Will be the expectation of. Uh, for X.
+
+Hospital. Guest.
+
+Simpler parties are setting up for expectation of X.
+
+Positive. It's expected value of linear function is the linear function of expected value.
+
+Okay. That's as far as properties for expectation.
+
+Let's look at the variance. Names.
+
+Okay. We know that expectation of g x right is sigma x c x.
+
+Yeah. Quality of x x. In this case I can say expectation of esophagus.
+
+I said X to pop up to increase sigma x x to the power of 2XX.
+
+But I want to know what's the distance from mean and then square that distance.
+
+Therefore, I can define variance to their x.
+
+That is the expectation of.
+
+X minus x.
+
+To the power of two. Therefore, in this case this x is a random variable, right?
+
+If x is a value, random variable minus value would be a random variable to the power of two.
+
+Again, I will end up with a random variable. Therefore.
+
+I can say x minus. X.
+
+To the power of two is a random variable.
+
+For example, if I have such a graph.
+
+X is here. With each of these has a value for x.
+
+Therefore we know that here x expectation is log mean.
+
+Therefore. Maybe expectation is here.
+
+Right now, the virus is kind of saying, what's the difference between the value and the mean?
+
+And then ten to the power of two. I want to find the expectation of that average of that.
+
+Distant from. Mean square. Let's write it.
+
+Okay. Behind this here I can say this is equal to sigma x.
+
+X minus x. X minus x um, to the power of two.
+
+Please excuse. And you can prove it that this will end up to such a formula.
+
+Devotees stand for variance.
+
+X2 minus x the whole thing to the power of two.
+
+Okay. What are various properties necessary to various properties?
+
+The first one is variance of. X always is a positive number.
+
+Based on formula. The variance of X is always a positive number, and then the variance of alpha x plus beta is going to be alpha two, where x.
+
+Beta does not affect the um the spread of the data.
+
+Because when you are talking about the variance, we want to know how the distribution of data is.
+

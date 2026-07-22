@@ -1,0 +1,767 @@
+GITHUB + MACHINE LEARNING PROJECT FULL CHEAT SHEET
+Project: Melancholy Modeling
+Repository: https://github.com/naeem-chaudhry-476/melancholy-modeling
+
+==================================================
+1. PROJECT LOCATION
+==================================================
+
+Your project folder is located inside:
+
+Desktop
+└── CSUN
+    └── summer 26
+        └── comp 542 machine learning - verma
+            └── my group
+                └── melancholy-modeling
+
+To open the project in Terminal, use:
+
+cd ~/Desktop/CSUN/"summer 26"/"comp 542 machine learning - verma"/"my group"/melancholy-modeling
+
+You can also use backslashes instead of quotation marks:
+
+cd ~/Desktop/CSUN/summer\ 26/comp\ 542\ machine\ learning\ -\ verma/my\ group/melancholy-modeling
+
+EASIEST METHOD:
+1. Open Terminal.
+2. Type: cd
+3. Add one space after cd.
+4. Drag the melancholy-modeling folder from Finder into Terminal.
+5. Press Enter.
+
+Check that you are in the right folder:
+
+pwd
+
+List the files in the folder:
+
+ls
+
+List all files, including hidden files:
+
+ls -la
+
+
+==================================================
+2. OPENING THE PROJECT
+==================================================
+
+Open the current folder in VS Code, if the code command is installed:
+
+code .
+
+If that does not work:
+1. Open VS Code manually.
+2. Click File.
+3. Click Open Folder.
+4. Select melancholy-modeling.
+
+
+==================================================
+3. NORMAL GIT WORKFLOW
+==================================================
+
+BEFORE STARTING WORK:
+
+git pull
+git status
+
+AFTER FINISHING WORK:
+
+git status
+git add .
+git commit -m "Describe what you changed"
+git push
+
+Example:
+
+git add .
+git commit -m "Add CatBoost baseline model"
+git push
+
+
+==================================================
+4. COMMON GIT COMMANDS
+==================================================
+
+Check current changes:
+
+git status
+
+Download teammates' newest changes:
+
+git pull
+
+Stage all changed files:
+
+git add .
+
+Stage one specific file:
+
+git add notebooks/06_catboost.ipynb
+
+Create a commit:
+
+git commit -m "Add CatBoost model"
+
+Upload commits to GitHub:
+
+git push
+
+See the connected GitHub repository:
+
+git remote -v
+
+See the current branch:
+
+git branch
+
+See all local and remote branches:
+
+git branch -a
+
+See commit history:
+
+git log --oneline
+
+See a visual commit history:
+
+git log --oneline --graph --all
+
+See unstaged changes:
+
+git diff
+
+See staged changes:
+
+git diff --staged
+
+
+==================================================
+5. WORKING WITH BRANCHES
+==================================================
+
+Only use branches if your group agrees to use them.
+
+Create and switch to a new branch:
+
+git switch -c angela-catboost
+
+Switch to an existing branch:
+
+git switch angela-catboost
+
+Return to the main branch:
+
+git switch main
+
+Upload a new branch to GitHub:
+
+git push -u origin angela-catboost
+
+Update your branch with the newest main branch:
+
+git switch main
+git pull
+git switch angela-catboost
+git merge main
+
+
+==================================================
+6. UNDOING MISTAKES
+==================================================
+
+Cancel the current Terminal command:
+
+Control + C
+
+Discard changes to one file:
+
+git restore filename
+
+Example:
+
+git restore notebooks/06_catboost.ipynb
+
+Discard all unstaged changes:
+
+git restore .
+
+Unstage one file:
+
+git restore --staged filename
+
+Unstage everything:
+
+git restore --staged .
+
+IMPORTANT:
+git restore permanently removes uncommitted changes from the selected file.
+Use it carefully.
+
+
+==================================================
+7. TEMPORARILY SAVE UNFINISHED WORK
+==================================================
+
+Temporarily save your uncommitted changes:
+
+git stash
+
+Pull the newest team changes:
+
+git pull
+
+Bring your unfinished work back:
+
+git stash pop
+
+Common sequence:
+
+git stash
+git pull
+git stash pop
+
+
+==================================================
+8. MERGE CONFLICTS
+==================================================
+
+A merge conflict can happen when two people edit the same file.
+
+If Git reports a conflict:
+
+1. Open the conflicting file in VS Code.
+2. Look for conflict markers such as:
+
+<<<<<<< HEAD
+Your version
+=======
+Teammate's version
+>>>>>>> branch-name
+
+3. Choose the correct code or combine both versions.
+4. Delete the conflict markers.
+5. Save the file.
+6. Run:
+
+git add .
+git commit -m "Resolve merge conflict"
+git push
+
+TIP:
+Avoid having multiple people edit the same notebook at the same time.
+
+
+==================================================
+9. FILE AND FOLDER COMMANDS
+==================================================
+
+Create a folder:
+
+mkdir foldername
+
+Create several folders:
+
+mkdir data notebooks models figures report presentation
+
+Create a file:
+
+touch filename.py
+
+Create several files:
+
+touch README.md requirements.txt .gitignore
+
+Rename a file with Git:
+
+git mv oldname.py newname.py
+
+Delete a tracked file:
+
+git rm filename.py
+
+Find the project folder:
+
+find ~ -type d -name "melancholy-modeling"
+
+
+==================================================
+10. CLONING THE REPOSITORY
+==================================================
+
+Only clone the repository once.
+
+Clone command:
+
+git clone https://github.com/naeem-chaudhry-476/melancholy-modeling.git
+
+If the folder already exists, do not clone it again.
+Use cd to enter the existing folder instead.
+
+
+==================================================
+11. RECOMMENDED PROJECT STRUCTURE
+==================================================
+
+melancholy-modeling/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+│   ├── raw/
+│   └── processed/
+├── notebooks/
+│   ├── 01_data_cleaning.ipynb
+│   ├── 02_eda.ipynb
+│   ├── 03_random_forest.ipynb
+│   ├── 04_xgboost.ipynb
+│   ├── 05_svm.ipynb
+│   └── 06_catboost.ipynb
+├── models/
+├── figures/
+├── report/
+└── presentation/
+
+
+==================================================
+12. PYTHON VIRTUAL ENVIRONMENT
+==================================================
+
+Create a virtual environment:
+
+python3 -m venv .venv
+
+Activate it on Mac:
+
+source .venv/bin/activate
+
+When activated, Terminal usually shows:
+
+(.venv)
+
+Deactivate it:
+
+deactivate
+
+Install packages from requirements.txt:
+
+pip install -r requirements.txt
+
+Check installed packages:
+
+pip list
+
+Save installed packages:
+
+pip freeze > requirements.txt
+
+
+==================================================
+13. INSTALLING COMMON ML PACKAGES
+==================================================
+
+Install common packages:
+
+pip install pandas numpy matplotlib seaborn scikit-learn xgboost catboost jupyter
+
+Install from requirements.txt:
+
+pip install -r requirements.txt
+
+Recommended requirements.txt entries:
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+catboost
+jupyter
+
+
+==================================================
+14. JUPYTER NOTEBOOK COMMANDS
+==================================================
+
+Start Jupyter Notebook:
+
+jupyter notebook
+
+Start JupyterLab:
+
+jupyter lab
+
+Stop Jupyter:
+
+Control + C
+
+In VS Code:
+1. Open the .ipynb file.
+2. Select the Python kernel.
+3. Run cells using the play button.
+
+
+==================================================
+15. BASIC PYTHON DATA COMMANDS
+==================================================
+
+Import packages:
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+Load a CSV file:
+
+df = pd.read_csv("data/raw/filename.csv")
+
+View the first rows:
+
+df.head()
+
+View the last rows:
+
+df.tail()
+
+Check rows and columns:
+
+df.shape
+
+See column names:
+
+df.columns
+
+Review data types and missing values:
+
+df.info()
+
+Summary statistics:
+
+df.describe()
+
+Count missing values:
+
+df.isna().sum()
+
+Count duplicate rows:
+
+df.duplicated().sum()
+
+Remove duplicate rows:
+
+df = df.drop_duplicates()
+
+Drop rows with missing values:
+
+df = df.dropna()
+
+Fill missing values:
+
+df["column_name"] = df["column_name"].fillna(df["column_name"].median())
+
+Save cleaned data:
+
+df.to_csv("data/processed/cleaned_data.csv", index=False)
+
+
+==================================================
+16. TRAIN/TEST SPLIT
+==================================================
+
+Basic setup:
+
+from sklearn.model_selection import train_test_split
+
+X = df.drop(columns=["target"])
+y = df["target"]
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y
+)
+
+IMPORTANT FOR TEAM CONSISTENCY:
+Everyone should use:
+- The same cleaned dataset
+- The same target column
+- The same train/test split
+- The same random_state
+- The same evaluation metrics
+
+
+==================================================
+17. SCALING FEATURES
+==================================================
+
+SVM usually needs scaled features.
+
+from sklearn.preprocessing import StandardScaler
+
+scaler = StandardScaler()
+
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+Never fit the scaler separately on the test data.
+
+
+==================================================
+18. MODEL EXAMPLES
+==================================================
+
+RANDOM FOREST:
+
+from sklearn.ensemble import RandomForestClassifier
+
+model = RandomForestClassifier(random_state=42)
+model.fit(X_train, y_train)
+predictions = model.predict(X_test)
+
+
+XGBOOST:
+
+from xgboost import XGBClassifier
+
+model = XGBClassifier(random_state=42)
+model.fit(X_train, y_train)
+predictions = model.predict(X_test)
+
+
+SVM:
+
+from sklearn.svm import SVC
+
+model = SVC(random_state=42)
+model.fit(X_train_scaled, y_train)
+predictions = model.predict(X_test_scaled)
+
+
+CATBOOST:
+
+from catboost import CatBoostClassifier
+
+model = CatBoostClassifier(
+    random_state=42,
+    verbose=0
+)
+model.fit(X_train, y_train)
+predictions = model.predict(X_test)
+
+
+==================================================
+19. MODEL EVALUATION
+==================================================
+
+Import evaluation metrics:
+
+from sklearn.metrics import (
+    accuracy_score,
+    precision_score,
+    recall_score,
+    f1_score,
+    classification_report,
+    confusion_matrix
+)
+
+Accuracy:
+
+accuracy = accuracy_score(y_test, predictions)
+
+Precision:
+
+precision = precision_score(y_test, predictions)
+
+Recall:
+
+recall = recall_score(y_test, predictions)
+
+F1-score:
+
+f1 = f1_score(y_test, predictions)
+
+Full classification report:
+
+print(classification_report(y_test, predictions))
+
+Confusion matrix:
+
+print(confusion_matrix(y_test, predictions))
+
+Print metrics:
+
+print("Accuracy:", accuracy)
+print("Precision:", precision)
+print("Recall:", recall)
+print("F1-score:", f1)
+
+
+==================================================
+20. SAVE MODEL RESULTS
+==================================================
+
+Create a results table:
+
+results = pd.DataFrame({
+    "Model": ["Random Forest", "XGBoost", "SVM", "CatBoost"],
+    "Accuracy": [0, 0, 0, 0],
+    "Precision": [0, 0, 0, 0],
+    "Recall": [0, 0, 0, 0],
+    "F1 Score": [0, 0, 0, 0]
+})
+
+Save results:
+
+results.to_csv("data/processed/model_results.csv", index=False)
+
+
+==================================================
+21. SAVE FIGURES
+==================================================
+
+Create a figure:
+
+plt.figure()
+plt.plot([1, 2, 3], [2, 4, 6])
+plt.title("Example Plot")
+
+Save it:
+
+plt.savefig("figures/example_plot.png", bbox_inches="tight")
+
+Show it:
+
+plt.show()
+
+
+==================================================
+22. SAVE A TRAINED MODEL
+==================================================
+
+Using joblib:
+
+import joblib
+
+Save model:
+
+joblib.dump(model, "models/catboost_model.pkl")
+
+Load model:
+
+loaded_model = joblib.load("models/catboost_model.pkl")
+
+
+==================================================
+23. GOOD COMMIT MESSAGES
+==================================================
+
+Good examples:
+
+git commit -m "Add CatBoost baseline model"
+git commit -m "Clean NHANES depression dataset"
+git commit -m "Add EDA visualizations"
+git commit -m "Update README with project overview"
+git commit -m "Fix missing-value preprocessing"
+git commit -m "Add model comparison table"
+git commit -m "Save confusion matrix figures"
+
+Avoid vague messages such as:
+
+git commit -m "stuff"
+git commit -m "changes"
+git commit -m "update"
+
+
+==================================================
+24. TEAM WORKFLOW RECOMMENDATIONS
+==================================================
+
+Before working:
+
+git pull
+git status
+
+While working:
+- Work mainly in your assigned notebook.
+- Avoid renaming team files without discussing it.
+- Avoid moving folders without discussing it.
+- Do not upload very large raw datasets unless the team agrees.
+- Keep confidential or private data out of GitHub.
+- Use descriptive filenames.
+
+After working:
+
+git status
+git add .
+git commit -m "Describe your work"
+git push
+
+
+==================================================
+25. .GITIGNORE SUGGESTIONS
+==================================================
+
+Useful .gitignore entries:
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+.env
+
+Optional, if raw data should not be uploaded:
+
+data/raw/*
+
+To keep the empty raw folder:
+
+!data/raw/.gitkeep
+
+
+==================================================
+26. QUICK DAILY CHECKLIST
+==================================================
+
+START:
+
+cd ~/Desktop/CSUN/"summer 26"/"comp 542 machine learning - verma"/"my group"/melancholy-modeling
+git pull
+git status
+source .venv/bin/activate
+
+WORK:
+- Open VS Code
+- Open your assigned notebook
+- Run the notebook from top to bottom
+- Save your work
+
+FINISH:
+
+git status
+git add .
+git commit -m "Describe what you completed"
+git push
+deactivate
+
+
+==================================================
+27. IMPORTANT REMINDERS
+==================================================
+
+- Pull before starting work.
+- Do not clone the repository again if you already have it.
+- Use your own GitHub username when signing in.
+- GitHub may require browser authentication or a personal access token.
+- Do not enter sensitive passwords, keys, or private data into project files.
+- Check git status before every commit.
+- Do not use git restore unless you are sure you want to discard changes.
+- Coordinate before editing the same notebook as a teammate.
+- Run notebooks from top to bottom before pushing.
+- Keep the same dataset split and metrics across every model.
